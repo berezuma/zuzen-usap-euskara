@@ -228,7 +228,7 @@
    {
     "kind": "berridazketak",
     "title": "Berridazketak",
-    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
     "items": [
      {
       "sentence": "Gazteek ez dute logurarik sentitzen gauerdia igaro arte.",
@@ -466,6 +466,12 @@
       "words": [
        "ohitura"
       ]
+     },
+     {
+      "suffix": "-kuntza",
+      "words": [
+       "hizkuntza"
+      ]
      }
     ]
    },
@@ -532,7 +538,10 @@
        "ikaragarrizko",
        "sekulako",
        "itzelezko",
-       "aparteko"
+       "itzel",
+       "aparteko",
+       "oso handi",
+       "guztiz handi"
       ]
      },
      {
@@ -558,6 +567,7 @@
       "accepted": [
        "asko",
        "franko",
+       "anitz",
        "hamaika",
        "pila"
       ]
@@ -582,7 +592,7 @@
      {
       "sentence": "Gazteek kontsumitzen dituzten bideo gehienak beste hizkuntza batzuetan daude.",
       "element": "gutxi",
-      "proposal": "Gazteek kontsumitzen dituzten bideo gutxi daude euskaraz."
+      "proposal": "Gazteek kontsumitzen dituzten bideoetatik gutxi daude euskaraz."
      },
      {
       "sentence": "Euskaraz aritzen diren youtuberren kopurua hazten ari da, eta jarraitzaile gazte ugari dituzte.",
@@ -1003,8 +1013,19 @@
      {
       "suffix": "-le",
       "words": [
-       "erosle",
+       "erosle"
+      ]
+     },
+     {
+      "suffix": "-gile",
+      "words": [
        "langile"
+      ]
+     },
+     {
+      "suffix": "-mendi",
+      "words": [
+       "hondamendi"
       ]
      }
     ]
@@ -1012,7 +1033,7 @@
    {
     "kind": "berridazketak",
     "title": "Berridazketak",
-    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
     "items": [
      {
       "sentence": "Kamiseta baten prezioak ez du jasotzen haren benetako kostua.",
@@ -1335,7 +1356,8 @@
      {
       "suffix": "-tzaile",
       "words": [
-       "parte-hartzaile"
+       "parte-hartzaile",
+       "hartzaile"
       ]
      },
      {
@@ -1366,6 +1388,12 @@
       "suffix": "-aldi",
       "words": [
        "belaunaldi"
+      ]
+     },
+     {
+      "suffix": "-bide",
+      "words": [
+       "lanbide"
       ]
      }
     ]
@@ -1410,7 +1438,7 @@
    {
     "kind": "berridazketak",
     "title": "Berridazketak",
-    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
     "items": [
      {
       "sentence": "Haurrek, nahi gabe, ipuinak eta kantak jasotzen zituzten.",
@@ -1683,7 +1711,7 @@
    {
     "kind": "berridazketak",
     "title": "Berridazketak",
-    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
     "items": [
      {
       "sentence": "Turismoak ekonomia biziberritu du hiri askotan, baina arrakastak bere itzalak ere baditu.",
@@ -1893,7 +1921,8 @@
      {
       "suffix": "-kuntza",
       "words": [
-       "aurkikuntza"
+       "aurkikuntza",
+       "hezkuntza"
       ]
      },
      {
@@ -1931,6 +1960,12 @@
       "suffix": "-tsu",
       "words": [
        "ospetsu"
+      ]
+     },
+     {
+      "suffix": "-bide",
+      "words": [
+       "eskubide"
       ]
      }
     ]
@@ -1994,8 +2029,7 @@
       "w": "porrot",
       "accepted": [
        "huts egite",
-       "hutsegite",
-       "frakaso"
+       "hutsegite"
       ]
      },
      {
@@ -2019,9 +2053,8 @@
       "w": "eraginkor",
       "accepted": [
        "efikaz",
-       "emankor",
-       "egoki",
-       "baliagarri"
+       "efiziente",
+       "emankor"
       ]
      }
     ]
@@ -2415,7 +2448,8 @@
       "suffix": "-keta",
       "words": [
        "murrizketa",
-       "irakurketa"
+       "irakurketa",
+       "kontaketa"
       ]
      },
      {
@@ -2430,13 +2464,43 @@
        "elkarbizitza",
        "jakintza"
       ]
+     },
+     {
+      "suffix": "-kizun",
+      "words": [
+       "eginkizun"
+      ]
+     },
+     {
+      "suffix": "-kin",
+      "words": [
+       "etorkin"
+      ]
+     },
+     {
+      "suffix": "-era",
+      "words": [
+       "jarduera"
+      ]
+     },
+     {
+      "suffix": "-kuntza",
+      "words": [
+       "hizkuntza"
+      ]
+     },
+     {
+      "suffix": "-gile",
+      "words": [
+       "langile"
+      ]
      }
     ]
    },
    {
     "kind": "berridazketak",
     "title": "Berridazketak",
-    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
     "items": [
      {
       "sentence": "Herri txiki askotan, liburutegia da ezer erosi gabe egon daitekeen toki bakarra.",
@@ -2799,7 +2863,9 @@
      {
       "suffix": "-tza",
       "words": [
-       "laguntza"
+       "laguntza",
+       "bizitza",
+       "etxebizitza"
       ]
      },
      {
@@ -2831,6 +2897,12 @@
       "suffix": "-zio",
       "words": [
        "frustrazio"
+      ]
+     },
+     {
+      "suffix": "-kada",
+      "words": [
+       "hamarkada"
       ]
      }
     ]
@@ -2875,12 +2947,12 @@
    {
     "kind": "berridazketak",
     "title": "Berridazketak",
-    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
     "items": [
      {
       "sentence": "Gure inguruan, batez besteko adina hogeita hamarretik gertu dago.",
       "element": null,
-      "proposal": "Hemen, gazteek ia hogeita hamar urterekin alde egiten dute etxetik, batez beste."
+      "proposal": "Hemen, gazteek hogeita hamar urte inguru dituztela alde egiten dute etxetik, batez beste."
      },
      {
       "sentence": "Arrazoi nagusia ekonomikoa da.",
@@ -3150,7 +3222,7 @@
    {
     "kind": "berridazketak",
     "title": "Berridazketak",
-    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
     "items": [
      {
       "sentence": "Bideojokoek ospe txarra izan dute aspalditik.",
@@ -3206,8 +3278,8 @@
      },
      {
       "sentence": "Adituek debekuak baino gehiago elkarrizketa gomendatzen dute.",
-      "element": "ordez",
-      "proposal": "Debekuen ordez, elkarrizketa gomendatzen dute adituek."
+      "element": "nahiago",
+      "proposal": "Adituek nahiago dute elkarrizketa debekuak baino."
      }
     ]
    }
@@ -3362,14 +3434,16 @@
      {
       "suffix": "-lari",
       "words": [
-       "txirrindulari",
-       "pilotari"
+       "txirrindulari"
       ]
      },
      {
       "suffix": "-ari",
       "words": [
-       "futbolari"
+       "futbolari",
+       "pilotari",
+       "kirolari",
+       "txirrindulari"
       ]
      },
      {
@@ -3395,6 +3469,19 @@
       "suffix": "-dun",
       "words": [
        "txapeldun"
+      ]
+     },
+     {
+      "suffix": "-aro",
+      "words": [
+       "nerabezaro"
+      ]
+     },
+     {
+      "suffix": "-bide",
+      "words": [
+       "hedabide",
+       "komunikabide"
       ]
      }
     ]
@@ -3476,14 +3563,14 @@
        "ageriko",
        "nabari",
        "bistako",
-       "argi",
-       "handi"
+       "argi"
       ]
      },
      {
       "w": "jasan",
       "accepted": [
        "pairatu",
+       "nozitu",
        "sufritu",
        "eraman"
       ]
@@ -3941,13 +4028,25 @@
       "words": [
        "konponbide"
       ]
+     },
+     {
+      "suffix": "-kizun",
+      "words": [
+       "etorkizun"
+      ]
+     },
+     {
+      "suffix": "-kunde",
+      "words": [
+       "erakunde"
+      ]
      }
     ]
    },
    {
     "kind": "berridazketak",
     "title": "Berridazketak",
-    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
     "items": [
      {
       "sentence": "Ura beti hor egongo dela pentsatzeko joera dugu.",
@@ -4289,7 +4388,9 @@
       "suffix": "-tza",
       "words": [
        "eskaintza",
-       "jakintza"
+       "jakintza",
+       "bizitza",
+       "etxebizitza"
       ]
      },
      {
@@ -4301,7 +4402,8 @@
      {
       "suffix": "-era",
       "words": [
-       "aldaera"
+       "aldaera",
+       "joera"
       ]
      },
      {
@@ -4342,7 +4444,7 @@
       ]
      },
      {
-      "def": "Baratzean jateko lantzen den landarea.",
+      "def": "Jateko, baratzean lantzen den landarea.",
       "accepted": [
        "barazki"
       ]
@@ -4352,7 +4454,7 @@
    {
     "kind": "berridazketak",
     "title": "Berridazketak",
-    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
     "items": [
      {
       "sentence": "Eguneroko bizitza zailagoa da autorik ez dutenentzat.",
@@ -4629,12 +4731,12 @@
    {
     "kind": "berridazketak",
     "title": "Berridazketak",
-    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
     "items": [
      {
       "sentence": "Duela urtebete hasi zen boluntario, eta harrezkero ez du hutsik egin.",
       "element": null,
-      "proposal": "Urtebete darama boluntario-lanean, eta egun guztietan joan da."
+      "proposal": "Urtebete darama boluntario-lanean, eta ordutik ez du behin ere kale egin."
      },
      {
       "sentence": "Boluntariotza ez da berria Euskal Herrian.",
@@ -4681,7 +4783,7 @@
      {
       "sentence": "Boluntariotzak ezin du ordezkatu administrazioak bete beharko lukeen zerbitzua.",
       "element": "ezinezkoa",
-      "proposal": "Ezinezkoa da boluntariotzak administrazioaren zerbitzua ordezkatzea."
+      "proposal": "Ezinezkoa da boluntariotzak administrazioak bete beharko lukeen zerbitzua ordezkatzea."
      },
      {
       "sentence": "Erakunde batzuek boluntarioak erabiltzen dituzte langileak kontratatu ordez.",
@@ -4849,7 +4951,8 @@
      {
       "suffix": "-ari",
       "words": [
-       "sukaldari"
+       "sukaldari",
+       "janari"
       ]
      },
      {
@@ -4862,13 +4965,26 @@
       "suffix": "-tza",
       "words": [
        "jakintza",
-       "sukaldaritza"
+       "sukaldaritza",
+       "eskaintza"
       ]
      },
      {
       "suffix": "-dura",
       "words": [
        "elikadura"
+      ]
+     },
+     {
+      "suffix": "-tura",
+      "words": [
+       "ohitura"
+      ]
+     },
+     {
+      "suffix": "-aldi",
+      "words": [
+       "belaunaldi"
       ]
      }
     ]
@@ -4926,23 +5042,20 @@
       "accepted": [
        "makaldu",
        "indargabetu",
-       "moteldu",
-       "gutxitu"
+       "moteldu"
       ]
      },
      {
       "w": "erosotasun",
       "accepted": [
-       "erraztasun",
-       "komoditate"
+       "erraztasun"
       ]
      },
      {
       "w": "ordain",
       "accepted": [
        "prezio",
-       "kostu",
-       "truke"
+       "kostu"
       ]
      },
      {
@@ -4983,10 +5096,10 @@
      {
       "sentence": "Sukaldatzen jakiteak, osasunaz gain, beste onura batzuk ere baditu.",
       "element": "ez ezik",
-      "proposal": "Sukaldatzen jakitea osasunerako ez ezik, beste gauza batzuetarako ere ona da."
+      "proposal": "Sukaldatzen jakiteak, osasuna ez ezik, beste onura batzuk ere ekartzen ditu."
      },
      {
-      "sentence": "Sukaldatzea ez da emakumeen zeregina.",
+      "sentence": "Sukaldatzea ez da emakumeen zeregina soilik.",
       "element": "dagokie",
       "proposal": "Sukaldatzea ez dagokie emakumeei bakarrik."
      },
@@ -5379,7 +5492,7 @@
    {
     "kind": "berridazketak",
     "title": "Berridazketak",
-    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
     "items": [
      {
       "sentence": "Mugikorrak milaka irudi gordetzen ditu, eta egunero ehunka gehitzen ditugu.",
@@ -5765,7 +5878,7 @@
      {
       "suffix": "-ari",
       "words": [
-       "albaitari"
+       "janari"
       ]
      },
      {
@@ -5812,7 +5925,7 @@
       ]
      },
      {
-      "def": "Zerbait egiteko norberak hartzen duen betebeharra.",
+      "def": "Norbaitekin edo zerbaitekin, hitza emanda, hartzen den betebeharra.",
       "accepted": [
        "konpromiso"
       ]
@@ -5822,7 +5935,7 @@
    {
     "kind": "berridazketak",
     "title": "Berridazketak",
-    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
     "items": [
      {
       "sentence": "Askorentzat, txakurra familiako kide bat gehiago da.",
@@ -6105,7 +6218,7 @@
    {
     "kind": "berridazketak",
     "title": "Berridazketak",
-    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
     "items": [
      {
       "sentence": "Nahikoa da adimen artifizialeko txat bati eskatzea.",
@@ -6130,7 +6243,7 @@
      {
       "sentence": "Erantzuna «nota bat lortzeko» bada, makinak irabaziko du beti.",
       "element": null,
-      "proposal": "Notak beste helbururik ez badugu, makina beti izango da gu baino hobea."
+      "proposal": "Notaz beste helbururik ez badugu, makina beti izango da gu baino hobea."
      }
     ]
    },
@@ -6343,6 +6456,12 @@
       "words": [
        "zuhurtzia"
       ]
+     },
+     {
+      "suffix": "-garri",
+      "words": [
+       "ikusgarri"
+      ]
      }
     ]
    },
@@ -6400,7 +6519,8 @@
        "gehikuntza",
        "hazkunde",
        "gehitze",
-       "ugalketa"
+       "ugaltze",
+       "gorakada"
       ]
      },
      {
@@ -6416,9 +6536,12 @@
       "w": "abiatu",
       "accepted": [
        "hasi",
+       "hasten",
        "irten",
+       "irteten",
        "atera",
-       "joan"
+       "joan",
+       "joaten"
       ]
      },
      {
@@ -6434,9 +6557,7 @@
       "accepted": [
        "zentzu",
        "zuhurtasun",
-       "kontu",
-       "ardura",
-       "prudentzia"
+       "ardura"
       ]
      }
     ]
@@ -6851,7 +6972,8 @@
       "words": [
        "entzunaldi",
        "emanaldi",
-       "jaialdi"
+       "jaialdi",
+       "ekitaldi"
       ]
      },
      {
@@ -6877,13 +6999,19 @@
       "words": [
        "elkarte"
       ]
+     },
+     {
+      "suffix": "-keta",
+      "words": [
+       "aldaketa"
+      ]
      }
     ]
    },
    {
     "kind": "berridazketak",
     "title": "Berridazketak",
-    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
     "items": [
      {
       "sentence": "Inoiz ez da hain erraza izan musika entzutea.",
@@ -6893,7 +7021,7 @@
      {
       "sentence": "Enpresa gutxi batzuek antolatzen dituzte ekitaldi gehienak.",
       "element": null,
-      "proposal": "Ikuskizun ia guztiak enpresa-talde txiki baten esku daude."
+      "proposal": "Ikuskizunik gehienak enpresa bakan batzuen esku daude."
      },
      {
       "sentence": "Haien helburua irabazia da, ez kultura.",
@@ -6903,7 +7031,7 @@
      {
       "sentence": "Herri askotan, jaietako kontzertuak doakoak dira.",
       "element": null,
-      "proposal": "Herri askotan, ez da ezer ordaindu behar jaietan musika ikusteko."
+      "proposal": "Herri askotan, ez da ezer ordaindu behar jaietan musika entzuteko."
      },
      {
       "sentence": "Zuzeneko musikak ez luke luxua izan behar.",
@@ -7292,7 +7420,7 @@
       ]
      },
      {
-      "def": "Zaratarik edo hotsik ez dagoeneko egoera.",
+      "def": "Zaratarik edo hotsik ez dagoen egoera.",
       "accepted": [
        "isiltasun"
       ]
@@ -7302,7 +7430,7 @@
    {
     "kind": "berridazketak",
     "title": "Berridazketak",
-    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
     "items": [
      {
       "sentence": "Galdera arraroa dirudi, baina gazte askok ez dakite erantzuten.",

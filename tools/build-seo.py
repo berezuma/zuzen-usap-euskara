@@ -240,7 +240,7 @@ def model_page(m, banks):
                     "<p>Egin testuko ideien eskema: lehen mailako ideiak zenbakiekin, eta, bakoitzaren azpian, bigarren mailakoak marratxoarekin. Labur, zure hitzekin.</p>")
     if 'lab' in combo:
         a2_opts += (f"<h3>Laburpena{pts(num(combo['lab']) + ' p · 50-60 hitz')}</h3>"
-                    "<p>Zure hitzekin. Ez kopiatu testuko esaldiak, eta ez erabili «egileak dioenez» erako egiturarik.</p>")
+                    "<p>Zure hitzekin. Ez kopiatu testuko esaldiak hitzez hitz.</p>")
     sim = f"/#/azterketa/{esc(m['id'])}"
     qr = qr_svg(m)
     qr_html = (f'<div class="qr"><img src="{qr}" alt="">'

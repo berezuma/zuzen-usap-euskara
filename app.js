@@ -1,7 +1,7 @@
 import {
   SECTIONS, RUBRIC, PENALTY_BANDS, norm, countWords, fmt, round, loose, synonym, exact, wordPenalty, conventions,
   usedConnectors, copiedChunk, textNormOf, gradeA3, score, emptyAnswers, picks, keyScore,
-  ESSAY, CONV_PENALTY, OPEN, ATT_VERSION, blocksOf, blockFactor, parts11, openQuestion, migrate,
+  ESSAY, CONV_PENALTY, OPEN, ATT_VERSION, blocksOf, blockFactor, openMax, parts11, openQuestion, migrate,
 } from './grading.js';
 
 const EXAM_MS = 90 * 60 * 1000;
@@ -427,7 +427,7 @@ function sectionHtml(m, att, sec) {
       <textarea id="a2-esk" rows="12" data-path="a2.esk" placeholder="1. Lehen mailako ideia&#10;- Bigarren mailako ideia&#10;- Bigarren mailako ideia&#10;2. …">${esc(a.a2.esk)}</textarea>
       <div class="chips" id="esk-live"></div></div>` : ''}
     ${P.lab ? `<div class="q">${qhead('1.1 Laburpena', `${fmt(P.lab)} p · 50-60 hitz`, 'a2-lab')}
-      <p class="instr">Zure hitzekin. Ez kopiatu testuko esaldiak, eta ez erabili «egileak dioenez» erako egiturarik.</p>
+      <p class="instr">Zure hitzekin. Ez kopiatu testuko esaldiak hitzez hitz.</p>
       <textarea id="a2-lab" rows="7" data-path="a2.lab">${esc(a.a2.lab)}</textarea>
       <div id="lab-live" style="display:flex;flex-direction:column;gap:10px"></div></div>` : ''}`;
   } else if (sec === 's21') {
@@ -528,10 +528,9 @@ function live(m, att) {
   const lab = document.getElementById('lab-live');
   if (lab) {
     const n = countWords(a.a2.lab);
-    const egile = /egile(ak|aren)?\s+(dio|dioenez|arabera)|egilearen\s+ustez/i.test(a.a2.lab);
     const copy = copiedChunk(a.a2.lab, src);
     lab.innerHTML = meterHtml(n, 60, n > 60 ? `<div class="chips">${chip(false, `${n - 60} hitz gehiegi: 60. hitzetik aurrerakoa ez da kontuan hartzen`)}</div>` : '')
-      + (n ? `<div class="chips">${chip(!egile, egile ? '«Egileak dioenez» erako egitura: kendu' : 'Ez dago «egileak dioenez» egiturarik')}${chip(!copy, copy ? `Testutik hitzez hitz: «${copy}»` : 'Ez da kopiatutako zatirik aurkitu')}</div>` : '');
+      + (n ? `<div class="chips">${chip(!copy, copy ? `Testutik hitzez hitz: «${copy}»` : 'Ez da kopiatutako zatirik aurkitu')}</div>` : '');
   }
   const b1 = document.getElementById('b1-live');
   if (b1) {
@@ -588,6 +587,7 @@ function viewResult(m) {
           <span class="ring ${first ? 'draw' : ''}" aria-label="Nota orientagarria: ${fmt(sc.total)} 10etik">${ringSvg}<span>${fmt(sc.total)}<small>/10</small></span></span>
           <p>${sc.pending ? `<b>Partziala.</b> ${sc.pending} zati falta zaizkizu ebaluatzeko. Jarraitu behean, eta nota eguneratu egingo da.` : 'Ebaluazio osoa. Idazlanaren eta galdera irekien puntuak zuk erabaki dituzu, errubrikarekin.'}</p>
         </div>
+        ${att.v1 ? `<p class="note">${icon.info}<span><b>Lehengo egituran eginda.</b> Azterketa hau 2027ko egitura sartu aurretik amaitu zenuen: 2.1 atalak ariketa bakarra zuen, eta literaturak galdera bakarra. Nota egitura haren arabera kalkulatuta dago. Berria probatzeko, sakatu «Berriz egin».</span></p>` : ''}
         <div class="row" style="margin-top:28px">
           <a class="btn primary" href="#/">Azterketak</a>
           <button class="btn ${ui.confirm === 'restart' ? 'red' : ''}" data-act="restart">${ui.confirm === 'restart' ? 'Ziur? Erantzun guztiak ezabatuko dira' : 'Berriz egin'}</button>
@@ -705,6 +705,7 @@ function resB1(m, att, s, p) {
     }).join('')}</div>`).join('');
   const learn = BANKS.ikasi.idazlana.find((x) => norm(p.genre).includes(x.id.slice(0, 5)));
   return secHtml(`1.2 Idazlana · ${esc(p.genre)}`, scoreSpan(p.pending ? null : p.pts, 2), `
+    ${p.old ? `<p class="note">${icon.info}<span><b>Lehengo errubrikaren puntuak.</b> Idazlan hau azaroko irizpideekin ebaluatu zenuen: ${fmt(p.pts)} / 2. Nahi baduzu, ebaluatu berriro 2027ko errubrika ofizialarekin; errenkada guztiak betetzean aldatuko da nota.</span></p>` : ''}
     ${s.rub && p.pending ? `<p class="note">${icon.info}<span><b>Irizpideak aldatu dira.</b> Idazlan hau lehengo errubrikarekin ebaluatu zenuen. Ebaluatu berriro, 2027ko errubrika ofizialarekin.</span></p>` : ''}
     <div class="receipt">
       <div class="leader"><span>Hitz-kopurua: ${p.words}${p.words > ESSAY.max ? `<em>${ESSAY.max}etik gorakoa ez da zuzentzen</em>` : ''}</span><span class="${p.wp ? 'minus' : ''}">${p.wp ? '−' + fmt(p.wp) : '0'}</span></div>
@@ -716,14 +717,16 @@ function resB1(m, att, s, p) {
     <p class="muted">Kokatu zure idazlana errubrika ofizialean. Testua ulertezina bada, 0 puntu ditu; gainerako akatsak behean zenbatzen dira, «Zuzentasuna» atalean.</p>
     ${rows}
     ${p.off ? '<div class="bandbox bad"><b>0 puntu</b><span>Eskatutakoari erantzuten ez dion idazlana ez da puntuatzen.</span></div>'
-      : p.pending ? '<p class="muted">Ebaluatu errenkada guztiak puntuazioa ikusteko.</p>'
+      : p.old ? '' : p.pending ? '<p class="muted">Ebaluatu errenkada guztiak puntuazioa ikusteko.</p>'
       : `<div class="bandbox ${p.pts >= 1 ? '' : 'bad'}"><span>Errubrika ${fmt(p.base)}${p.wp ? ` − ${fmt(p.wp)} (hitzak)` : ''}${p.convPen ? ` − ${fmt(p.convPen)} (elementuak)` : ''} = <b>${fmt(p.pts)}</b> / 2</span></div>`}
     ${learn ? `<a class="linkbtn" href="#/ikasi/${learn.id}" style="align-self:flex-start">Ikasi genero hau: ${esc(learn.izenburua)}</a>` : ''}
     ${norm(p.genre) === norm(m.b1.genre) ? `<details class="more"><summary>Txantiloiaren oharrak</summary><p style="padding-bottom:8px">${md(m.b1.notes)}</p></details>` : ''}`);
 }
 
 function resOpen(m, att, s, id) {
-  const { max, label, name: nm, words: [lo, hi] } = OPEN[id];
+  if (att.v1?.lit && id !== 's22' && id !== att.v1.lit) return ''; // azaroko bertsioan ez zegoen bigarren galderarik
+  const { label, name: nm, words: [lo, hi] } = OPEN[id];
+  const max = openMax(id, att);
   const name = `${label} ${nm}`;
   const text = att.ans['t' + id] || '';
   const q = openQuestion(m, BANKS, att.ans, id);
