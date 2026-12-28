@@ -2,6 +2,8 @@
 // Irizpideak: EHUren 2026ko urriko gida orokorra, idazlana zuzentzeko errubrika,
 // testu-generoen irizpideak eta 2027ko azterketa-eredua.
 
+import { ATZIZKIAK } from './atzizkiak.js';
+
 // 2027ko egitura.
 export const SECTIONS = [
   { id: 's11', label: '1.1', name: 'Ulermena', max: 2 },
@@ -14,12 +16,16 @@ export const SECTIONS = [
 /** Eredu bakoitzari 2.2 eta 3. ataletako A eta B aukerak esleitzen zaizkio.
  *  3. atalean, aukera bakoitzak irakurgai bat (3.1) eta gaitegiko galdera bat (3.2) ditu.
  *  tools/build-seo.py-n kopia bat dago: aldatzekotan, biak batera aldatu. */
-export function picks(m, banks) {
+export function picks(m, banks, noTst) {
   const i = parseInt(m.num, 10) - 1;
   const g = banks.gizartea, gt = banks.literatura.gaitegia, ir = banks.literatura.irakurgaiak;
   const p = (i % Math.floor(g.length / 2)) * 2;
   const lit = (di, dg) => ({ ir: ir[(i + di) % ir.length], gt: gt[(i + dg) % gt.length] });
-  return { s22: [g[p], g[p + 1]], s3: [lit(0, 0), lit(2, 10)] };
+  const s3 = [lit(0, 0), lit(2, 10)];
+  // B aukeran, 3.2 galderak testu bat du abiapuntu, EHUren ereduan bezala (noTst: hori baino lehenagoko saiakerak)
+  const ts = banks.literatura.testuak;
+  if (ts && !noTst) s3[1].gt = ts[i % ts.length];
+  return { s22: [g[p], g[p + 1]], s3 };
 }
 
 /** 2.1: aukera bakoitzak hiru ariketa ditu, 0,5 puntu bakoitza, EHUren ereduan bezala (A: 0, 1 eta 4; B: 2, 3 eta 5).
@@ -44,7 +50,7 @@ export const OPEN = {
   s32: { label: '3.2', name: 'Gaitegia', max: 2, words: [100, 120] },
 };
 export function openQuestion(m, banks, ans, id) {
-  const pk = picks(m, banks);
+  const pk = picks(m, banks, ans.noTst);
   if (id === 's22') return pk.s22[ans.chs22] || null;
   const o = pk.s3[ans.chs3];
   return o ? (id === 's31' ? o.ir : o.gt) : null;
@@ -151,6 +157,25 @@ export function gradeAkatsak(block, rows) {
   });
 }
 
+/** Asmatutako bi adibideak: atzizki berarekin, testuko hitzaz bestelakoak eta elkarren desberdinak. */
+export function gradeAdibideak(block, row) {
+  const s = norm(row.suf), suf = '-' + s.replace(/^-/, ''), w = norm(row.word);
+  const opt = block.options.find((o) => norm(o.suffix) === s);
+  const known = [...(ATZIZKIAK[suf] || []), ...(opt ? opt.words : [])];
+  const same = (a, b) => !!a && !!b && (a === b || known.some((k) => loose(a, k) && loose(b, k)));
+  const seen = [w];
+  return [row.ex1, row.ex2].map((x) => {
+    const e = norm(x);
+    if (!e) return { state: 'empty' };
+    let reason = null;
+    if (seen.some((y) => same(e, y))) return { state: 'bad', rep: true, reason: 'hitz bera errepikatuta' };
+    seen.push(e);
+    if (!s || !e.includes(s.replace(/^-/, ''))) reason = 'ez du atzizki hori';
+    else if (!known.some((k) => loose(e, k))) reason = 'ez dago gure zerrendan; begiratu hiztegian';
+    return reason ? { state: 'bad', reason } : { state: 'ok' };
+  });
+}
+
 /** A.3 eratorpena: atzizkia zerrendan egon, hitza atzizki horren hitzetako bat izan (deklinatuta ere bai), ezer ez errepikatu. */
 export function gradeEratorpena(block, rows, textNorm) {
   const used = new Set(), words = new Set();
@@ -248,7 +273,7 @@ export function textNormOf(m) {
 }
 
 /** A.3ko bloke baten zuzenketa: item bakoitzaren egoera eta puntuak (0,1 itemeko, gehienez 0,5). */
-export function gradeA3(m, bi, ans, self = {}) {
+export function gradeA3(m, bi, ans, self = {}, att = null) {
   const block = m.a3[bi];
   const ov = self[bi] || {};
   let items;
@@ -256,6 +281,11 @@ export function gradeA3(m, bi, ans, self = {}) {
     items = gradeAkatsak(block, ans).map((r, i) => (r.state === 'bad' && ov[i] === true ? { state: 'ok', override: true } : r));
   } else if (block.kind === 'eratorpena') {
     items = gradeEratorpena(block, ans, textNormOf(m)).map((r, i) => (r.state === 'bad' && ov[i] === true ? { state: 'ok', override: true } : r));
+    // hitza eta atzizkia 0,06; asmatutako adibide bakoitza 0,02
+    if (!att?.noEx) items = items.map((r, i) => {
+      const ex = gradeAdibideak(block, ans[i]).map((x, j) => (x.state === 'bad' && ov[`e${i}${j}`] === true ? { state: 'ok', override: true } : x));
+      return { ...r, ex, pt: r.state === 'ok' ? 0.06 + 0.02 * ex.filter((x) => x.state === 'ok').length : 0 };
+    });
   } else if (block.kind === 'berridazketak') {
     items = block.items.map((it, i) => {
       const a = ans[i] || '';
@@ -272,13 +302,19 @@ export function gradeA3(m, bi, ans, self = {}) {
       if (!norm(a)) return { state: 'empty' };
       const ok = block.kind === 'sinonimoak' ? (acc) => synonym(a, acc, it.w) : (acc) => match(a, acc);
       if (it.accepted.some(ok)) return { state: 'ok' };
+      // sinonimoaren ordez esanahia azaldu badu, ikasleak berak ebaluatzen du
+      if (block.kind === 'sinonimoak' && !att?.noAzal && norm(a).split(/\s+/).length >= 3) {
+        return ov[i] === true ? { state: 'ok', self: true, azal: true } : ov[i] === false ? { state: 'bad', self: true, azal: true } : { state: 'todo', azal: true };
+      }
       if (ov[i] === true) return { state: 'ok', override: true };
       return { state: 'bad' };
     });
   }
   const ok = items.filter((x) => x.state === 'ok').length;
   const pending = items.filter((x) => x.state === 'todo').length;
-  return { items, pts: Math.min(5, ok) * 0.1, pending };
+  for (const x of items) if (x.pt === undefined) x.pt = x.state === 'ok' ? 0.1 : 0;
+  const pts = block.kind === 'eratorpena' ? round(Math.min(0.5, items.reduce((n, x) => n + x.pt, 0))) : Math.min(5, ok) * 0.1;
+  return { items, pts, pending };
 }
 
 /** 2026ko azaroko errubrikarekin egindako ebaluazioa (4 puntutik 2ra), edo null osatu gabe badago. */
@@ -337,7 +373,7 @@ export function score(m, att, banks) {
   // 2.1: aukeratutako hiru ariketak, 0,5 puntu bakoitza
   {
     let pts = 0, pend = 0;
-    for (const bi of blocksOf(a.ch21, att)) { const r = gradeA3(m, bi, a.a3[bi], s.a3); pts += r.pts * blockFactor(att); pend += r.pending; }
+    for (const bi of blocksOf(a.ch21, att)) { const r = gradeA3(m, bi, a.a3[bi], s.a3, att); pts += r.pts * blockFactor(att); pend += r.pending; }
     out.parts.s21 = { pts, mode: 'auto', pending: pend };
   }
   // 2.2, 3.1 eta 3.2: galdera irekiak, gakoen zerrendarekin
@@ -363,7 +399,7 @@ export function score(m, att, banks) {
 
 export const emptyBlock = (b) => {
   if (b.kind === 'akatsak') return Array.from({ length: 5 }, () => ({ w: '', r: '' }));
-  if (b.kind === 'eratorpena') return Array.from({ length: 5 }, () => ({ word: '', suf: '' }));
+  if (b.kind === 'eratorpena') return Array.from({ length: 5 }, () => ({ word: '', suf: '', ex1: '', ex2: '' }));
   return b.items.map(() => '');
 };
 
@@ -382,7 +418,7 @@ const OLD_GENRES = { X: ['Iritzi-artikulua', 'Mezu elektronikoa'], Y: ['Iritzi-a
 const OLD_EXC = { '06B': 'Hitzaldia', '11B': 'Dekalogoa' };
 
 /** Saiakera zaharrak egitura berrira egokitu, erantzunik galdu gabe. */
-export const ATT_VERSION = 5;
+export const ATT_VERSION = 6;
 // egitura berria argitaratu zen unea: lehenago amaitutakoak azaroko bertsioan eginda daude
 const NEW_STRUCTURE = Date.UTC(2026, 11, 28, 12, 19);
 export function migrate(m, att) {
@@ -401,7 +437,7 @@ export function migrate(m, att) {
     if ((att.v || 1) < 2) att.v1 = { block: a.ch21 ?? null, lit: a.chs3 === 0 ? 's32' : a.chs3 === 1 ? 's31' : null };
     else if (att.legacy && att.finishedAt < NEW_STRUCTURE) {
       // egitura berrian jada ireki direnak: aukeratutako ariketa erantzunetatik ondorioztatzen da
-      const pts = [0, 1].map((i) => (filled(a.a3[i]) ? gradeA3(m, i, a.a3[i], s.a3).pts : -1));
+      const pts = [0, 1].map((i) => (filled(a.a3[i]) ? gradeA3(m, i, a.a3[i], s.a3, { noEx: true, noAzal: true }).pts : -1));
       att.v1 = { block: a.ch21 === 0 && Math.max(...pts) >= 0 ? (pts[1] > pts[0] ? 1 : 0) : null, lit };
     }
   }
@@ -417,6 +453,12 @@ export function migrate(m, att) {
       if (s.ks3) s['k' + id] = s.ks3;
       a.chs3 = 0;
     }
+  }
+  // 5. bertsiora arte ez zegoen adibiderik asmatu beharrik, ez azalpenik, ez testudun galderarik
+  if ((att.v || 1) < 6) {
+    if (att.finished) att.noAzal = true;
+    if (att.finished || m.a3.some((b, i) => b.kind === 'eratorpena' && filled(a.a3[i]))) att.noEx = true;
+    if (att.finished || norm(a.ts32)) a.noTst = true;
   }
   if (total != null) { att.v1.total = total; att.v1.sig = JSON.stringify(s); }
   att.v = ATT_VERSION;
