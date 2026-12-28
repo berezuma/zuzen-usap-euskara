@@ -199,7 +199,7 @@ function viewSources() {
     </ul>
 
     <section class="stack"><h2>Aplikazioaren erabakiak</h2>
-      <p>Dokumentuek zehazten ez dutena guk erabaki dugu: errubrikako errenkadak nola batzen diren (atal bakoitzeko batezbestekoa, gertuen dagoen mailara eramanda), 1.1 ataleko puntuen banaketa eredu batzuetan, eta 90 minutuko iraupena. Gidaren arabera, ulermeneko galdera-moten konbinazioa aldakorra izango da; horregatik, eredu batzuek galderak eta laburpena dituzte (EHUren ereduan bezala, 1 + 1 puntu; batzuetan, galderak test gisa, 2025ean bezala), beste batzuek galderak eta gaia (1,5 + 0,5), eta besteek gaia eta laburpena (0,5 + 1,5).</p></section>
+      <p>Dokumentuek zehazten ez dutena guk erabaki dugu: errubrikako errenkadak nola batzen diren (atal bakoitzeko batezbestekoa, gertuen dagoen mailara eramanda), 1.1 ataleko puntuen banaketa eredu batzuetan, eta 90 minutuko iraupena. Gidaren arabera, ulermeneko galdera-moten konbinazioa aldakorra izango da; horregatik, eredu batzuek galderak eta laburpena dituzte (EHUren ereduan bezala, 1 + 1 puntu; batzuetan, galderak test gisa, 2025ean bezala), beste batzuek galderak eta gaia (1,5 + 0,5), beste batzuek gaia eta laburpena (0,5 + 1,5), eta bost eredutan lehen eta bigarren mailako ideien eskema dago, gaiarekin (1,5 + 0,5) edo laburpenarekin (1 + 1).</p></section>
 
     <section class="stack">
       <p>Gaitegia edo azterketaren eredua aldatzen bada, tresna dokumentu ofizial berrietara egokituko da ahalik eta lasterren.</p>
@@ -372,11 +372,11 @@ function timerAlert(text) {
 let currentAtt = null;
 
 // 1.1 atalaren konbinazioa, hitzez
-const combo11 = (m) => { const P = parts11(m); return [P.q && (m.a1.type === 'test' ? 'testa' : 'galderak'), P.gaia && 'gaia', P.lab && 'laburpena'].filter(Boolean).join(' eta '); };
+const combo11 = (m) => { const P = parts11(m); return [P.q && (m.a1.type === 'test' ? 'testa' : 'galderak'), P.gaia && 'gaia', P.esk && 'ideien eskema', P.lab && 'laburpena'].filter(Boolean).join(' eta '); };
 
 function hasAnswers(att, id) {
   const a = att.ans;
-  const f = (v) => JSON.stringify(v ?? '').replace(/"(opt|text|gaia|lab|w|r|word|suf)":/g, '').replace(/null/g, '').replace(/[{}[\]",:\s]/g, '').length > 0;
+  const f = (v) => JSON.stringify(v ?? '').replace(/"(opt|text|gaia|lab|esk|w|r|word|suf)":/g, '').replace(/null/g, '').replace(/[{}[\]",:\s]/g, '').length > 0;
   if (id === 's11') return f(a.a1) || f(a.a2);
   if (id === 's12') return !!norm(a.b1.text);
   if (id === 's21') return a.ch21 === 0 || a.ch21 === 1;
@@ -422,6 +422,10 @@ function sectionHtml(m, att, sec) {
       <p class="instr">Adierazi testuaren gaia, zure hitzekin.</p>
       <input type="text" id="a2-gaia" data-path="a2.gaia" value="${esc(a.a2.gaia)}" autocomplete="off">
       <div class="chips" id="gaia-live"></div></div>` : ''}
+    ${P.esk ? `<div class="q">${qhead('1.1 Ideien eskema', `${fmt(P.esk)} p · bi maila`, 'a2-esk')}
+      <p class="instr">Egin testuko ideien eskema: idatzi lehen mailako ideiak zenbakiekin (1., 2.…), eta, bakoitzaren azpian, bigarren mailakoak marratxoarekin (-). Labur, zure hitzekin.</p>
+      <textarea id="a2-esk" rows="12" data-path="a2.esk" placeholder="1. Lehen mailako ideia&#10;- Bigarren mailako ideia&#10;- Bigarren mailako ideia&#10;2. …">${esc(a.a2.esk)}</textarea>
+      <div class="chips" id="esk-live"></div></div>` : ''}
     ${P.lab ? `<div class="q">${qhead('1.1 Laburpena', `${fmt(P.lab)} p · 50-60 hitz`, 'a2-lab')}
       <p class="instr">Zure hitzekin. Ez kopiatu testuko esaldiak, eta ez erabili «egileak dioenez» erako egiturarik.</p>
       <textarea id="a2-lab" rows="7" data-path="a2.lab">${esc(a.a2.lab)}</textarea>
@@ -513,6 +517,14 @@ function live(m, att) {
     gaia.innerHTML = t ? [chip(sentences <= 1, sentences <= 1 ? 'Esaldi bakarra' : `${sentences} esaldi: bakarra erabili`),
       chip(!copy, copy ? `Testutik kopiatua: «${copy}»` : 'Zure hitzekin')].join('') : '';
   }
+  const esk = document.getElementById('esk-live');
+  if (esk) {
+    const lines = a.a2.esk.split('\n').map((l) => l.trim()).filter(Boolean);
+    const n1 = lines.filter((l) => /^\d+\s*[.)]/.test(l)).length, n2 = lines.filter((l) => /^[-–—•*]/.test(l)).length;
+    const copy = copiedChunk(a.a2.esk, src);
+    esk.innerHTML = lines.length ? chip(n1 >= 2, `Lehen mailako ideiak: ${n1}`) + chip(n2 >= 2, `Bigarren mailakoak: ${n2}`)
+      + chip(!copy, copy ? `Testutik hitzez hitz: «${copy}»` : 'Zure hitzekin') : '';
+  }
   const lab = document.getElementById('lab-live');
   if (lab) {
     const n = countWords(a.a2.lab);
@@ -589,7 +601,7 @@ function viewResult(m) {
     </section>
 
     ${parts11(m, att).q ? resA1(m, att, s) : ''}
-    ${parts11(m, att).gaia || parts11(m, att).lab ? resA2(m, att, s) : ''}
+    ${parts11(m, att).gaia || parts11(m, att).esk || parts11(m, att).lab ? resA2(m, att, s) : ''}
     ${resB1(m, att, s, sc.parts.s12.essay)}
     ${blocksOf(att.ans.ch21, att).map((bi, n) => resA3(m, att, bi, n + 1)).join('') || secHtml('2.1 Hizkuntza', scoreSpan(0, 1.5), '<p class="muted">Ez duzu aukerarik hautatu: 0 puntu.</p>')}
     ${resOpen(m, att, s, 's22')}
@@ -629,14 +641,18 @@ function resA1(m, att, s) {
 
 function resA2(m, att, s) {
   const P = parts11(m, att);
-  const a = { gaia: P.gaia ? att.ans.a2.gaia : '', lab: P.lab ? att.ans.a2.lab : '' };
+  const a = { gaia: P.gaia ? att.ans.a2.gaia : '', lab: P.lab ? att.ans.a2.lab : '', esk: P.esk ? att.ans.a2.esk : '' };
   const n = countWords(a.lab);
   const labShown = n > 60 ? a.lab.trim().split(/\s+/).slice(0, 60).join(' ') + ' […]' : a.lab;
-  const done = (!norm(a.gaia) || s.gaia !== undefined) && (!norm(a.lab) || s.lab !== undefined);
-  const v = done ? ((norm(a.gaia) ? s.gaia || 0 : 0) + (norm(a.lab) ? (s.lab || 0) * P.lab : 0)) : null;
-  return secHtml(`1.1 Ulermena · ${[P.gaia && 'gaia', P.lab && 'laburpena'].filter(Boolean).join(' eta ')}`, scoreSpan(v, (P.gaia || 0) + (P.lab || 0)), `
+  const done = (!norm(a.gaia) || s.gaia !== undefined) && (!norm(a.lab) || s.lab !== undefined) && (!norm(a.esk) || s.esk !== undefined);
+  const v = done ? ((norm(a.gaia) ? s.gaia || 0 : 0) + (norm(a.lab) ? (s.lab || 0) * P.lab : 0) + (norm(a.esk) ? (s.esk || 0) * P.esk : 0)) : null;
+  return secHtml(`1.1 Ulermena · ${[P.gaia && 'gaia', P.esk && 'ideien eskema', P.lab && 'laburpena'].filter(Boolean).join(' eta ')}`, scoreSpan(v, (P.gaia || 0) + (P.esk || 0) + (P.lab || 0)), `
     ${P.gaia ? `<b>Gaia</b><div class="cmp">${yours(a.gaia)}${model('Eredua', md(m.a2.gaia))}</div>
     ${norm(a.gaia) ? segBtns('gaia', [[0.5, 'Zehatz · 0,5'], [0.25, 'Erdizka · 0,25'], [0, 'Ez · 0']], s.gaia) : ''}` : ''}
+    ${P.esk ? `<b>Ideien eskema</b>
+    <div class="cmp"><div style="white-space:pre-line">${yours(a.esk)}</div>${model('Eredu-eskema', `<ol style="margin:0;padding-left:22px">${m.a2.eskema.map((x) => `<li>${esc(x.t)}<ul style="margin:0;padding-left:18px">${x.sub.map((y) => `<li>${esc(y)}</li>`).join('')}</ul></li>`).join('')}</ol>`)}</div>
+    <ul class="muted" style="margin:0;padding-left:20px"><li>Lehen mailako ideia guztiak jaso dituzu?</li><li>Bigarren mailakoak dagokien ideiaren azpian daude?</li><li>Labur eta zure hitzekin idatzi duzu?</li></ul>
+    ${norm(a.esk) ? segBtns('esk', [[1, 'Oso ona'], [0.75, 'Ona'], [0.5, 'Erdizka'], [0.25, 'Ahula'], [0, 'Ez']], s.esk) : ''}` : ''}
     ${P.lab ? `<b>Laburpena <span class="muted num" style="font-weight:500">· ${n} hitz${n > 60 ? ', lehen 60ak bakarrik' : ''}</span></b>
     <div class="cmp">${yours(labShown)}${model('Eredu-laburpena', md(m.a2.laburpena))}</div>
     <ul class="muted" style="margin:0;padding-left:20px"><li>Ideia nagusi guztiak jaso dituzu?</li><li>Zure hitzekin idatzi duzu, kopiatu gabe?</li><li>Trinkoa, koherentea eta kohesionatua da?</li></ul>

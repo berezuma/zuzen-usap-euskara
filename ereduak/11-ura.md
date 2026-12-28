@@ -50,7 +50,7 @@ Aukeratu erantzun zuzena (bakarra).
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Ur-partzuergoak ikastetxeetan banatuko duen esku-orri batean testu honen gaia eta laburpena jarriko ditu.
+**Testuingurua:** Ur-partzuergoak ikastetxeetan banatuko duen esku-orri batean testu honen gaia eta ideien eskema jarriko ditu.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
 - **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
@@ -123,6 +123,21 @@ Irakurri testu labur hau. Azaldu haren ideia nagusia eta lotu irakurgaiarekin, *
 
 **A.2.2 Eredu-laburpena:**
 Euskal Herrian ere lehorteak ugaritzen ari dira: klima-aldaketaren ondorioz, euria desorekatuago egiten du eta beroak lurrunketa areagotzen du. Gainera, nekazaritzak, etxeek eta industriak asko kontsumitzen dute, eta hodi zaharretan ur asko galtzen da. Erakundeek, nekazariek eta herritarrek ura aurrezteko neurriak hartu behar dituzte, ezin baita beste ezerekin ordezkatu, eta hura gabe bizitza ezinezkoa da.
+
+**A.2.3 Eskema:**
+1. Lehorteak, gero eta ohikoagoak
+   - Gurean ere iristen dira
+   - Urtegiak erdi hutsik geratzen dira
+2. Klima-aldaketaren eragina
+   - Euri desorekatuagoa: hilabete lehorrak eta ekaitz bortitzak
+   - Lurrunketa handiagoa
+3. Kontsumoa eta galerak
+   - Nekazaritza, etxeak eta industria
+   - Hodi zaharretan galtzen den ura
+4. Konponbideak
+   - Erakundeak: sareak berritzea eta ura berrerabiltzea
+   - Nekazariak: ureztatze eraginkorragoa
+   - Herritarrak: etxeko ohiturak aldatzea
 
 **A.3.1** (proposamenak)
 a) Txorrota ireki bezain laster, ura ateratzen da.

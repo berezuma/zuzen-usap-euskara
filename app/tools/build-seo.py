@@ -158,6 +158,8 @@ def pts(t):
 # grading.js-eko COMBOS-en kopia: 1.1 ataleko ariketak eta puntuak, eredu-motaren arabera
 COMBOS = {'X': {'q': 1, 'lab': 1}, 'Y': {'q': 1.5, 'gaia': 0.5}, 'Z': {'gaia': 0.5, 'lab': 1.5}, 'W': {'q': 1, 'lab': 1}}
 
+COMBOS_ESK = {'Z': {'gaia': 0.5, 'esk': 1.5}, 'W': {'esk': 1, 'lab': 1}}  # ideien eskema duten ereduak
+
 
 def num(x):
     return f'{x:g}'.replace('.', ',')
@@ -229,10 +231,13 @@ def model_page(m, banks):
     a2 = m.get('a2') or {}
     b1 = m.get('b1') or {}
     pk = picks(m, banks)
-    combo = COMBOS[m['mota']]
+    combo = (COMBOS_ESK if a2.get('eskema') else COMBOS)[m['mota']]
     a2_opts = ''
     if 'gaia' in combo:
         a2_opts += f"<h3>Gaia{pts(num(combo['gaia']) + ' p · esaldi bakarra')}</h3><p>Adierazi testuaren gaia, zure hitzekin.</p>"
+    if 'esk' in combo:
+        a2_opts += (f"<h3>Ideien eskema{pts(num(combo['esk']) + ' p · bi maila')}</h3>"
+                    "<p>Egin testuko ideien eskema: lehen mailako ideiak zenbakiekin, eta, bakoitzaren azpian, bigarren mailakoak marratxoarekin. Labur, zure hitzekin.</p>")
     if 'lab' in combo:
         a2_opts += (f"<h3>Laburpena{pts(num(combo['lab']) + ' p · 50-60 hitz')}</h3>"
                     "<p>Zure hitzekin. Ez kopiatu testuko esaldiak, eta ez erabili «egileak dioenez» erako egiturarik.</p>")

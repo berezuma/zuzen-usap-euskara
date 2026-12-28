@@ -21,7 +21,7 @@ Zuzentzaileak berak kentzen dituen puntuak erakusten ditu, idazten ari zaren bit
 ## Operating Context
 
 - USaPeko azterketa paperean egiten da, boligrafo urdinez; zuzentzaileak gorriz zuzentzen du. Ikasleek objektu hori ezagutzen dute.
-- 90 minutu; 2.1, 2.2 eta 3. ataletan A edo B aukeratu behar da, eta idazlanak genero bakarra du, aukerarik gabe. 2.1eko aukera bakoitzak hiru ariketa ditu (3 × 0,5), eta 1.1 atalak bi ariketa (galderak, gaia eta laburpena konbinatuta, ereduaren arabera).
+- 90 minutu; 2.1, 2.2 eta 3. ataletan A edo B aukeratu behar da, eta idazlanak genero bakarra du, aukerarik gabe. 2.1eko aukera bakoitzak hiru ariketa ditu (3 × 0,5), eta 1.1 atalak bi ariketa (galderak, gaia, ideien eskema eta laburpena konbinatuta, ereduaren arabera).
 - Iturriak: EHUren gida orokor eguneratua (2026ko urria), 2027ko azterketa-eredua, idazlana zuzentzeko errubrika eta testu-generoen irizpideak (PDFak `eguneraketa/` karpetan), eta 2025 eta 2026ko azterketak eta ebazpenak (PDFak proiektuaren erroan). PDFak ez dira biltegian argitaratzen.
 
 ## Capabilities and Constraints

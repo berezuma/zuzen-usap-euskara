@@ -9,6 +9,8 @@ Ereduek EHUren 2027ko azterketarako gida, eredua eta irizpideak jarraitzen dituz
 | **Z** | 2025 ohikoa | gaia (0,5 p) + laburpena (1,5 p) | berridazketak (elementua emanda) · sinonimoak · eratorpena | definizioak · aditza moldatu · berridazketak (zure hitzekin) |
 | **W** | 2025 ez-ohikoa | 5 test-galdera (1 p) + laburpena (1 p) | berridazketak (elementua emanda) · aditzak · definizioak | sinonimoak · eratorpena · berridazketak (zure hitzekin) |
 
+**Ideien eskema** (1.1): txantiloian `**A.2.3 Eskema:**` duten ereduek (03, 08, 11, 16, 19) eskema dute: Z motakoek gaia (0,5 p) + eskema (1,5 p); W motakoek eskema (1 p) + laburpena (1 p).
+
 2.1eko ariketa bakoitzak 0,5 puntu balio ditu, EHUren 2027ko ereduan bezala. Fitxategi guztiek galderak, gaia eta laburpena dituzte; aplikazioak goiko taulakoak bakarrik erakusten ditu (`COMBOS`, `app/grading.js`). Fitxategietako A.1 eta A.2 ataletako puntuak ez dira erabiltzen.
 
 ## Ereduak

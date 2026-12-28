@@ -50,7 +50,7 @@ Aukeratu erantzun zuzena (bakarra).
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Herriko gaztetxeak kontzertu-ziklo bat antolatu du, eta egitarauaren sarreran testu honen gaia eta laburpena jarriko ditu.
+**Testuingurua:** Herriko gaztetxeak kontzertu-ziklo bat antolatu du, eta egitarauaren sarreran testu honen gaia eta ideien eskema jarriko ditu.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
 - **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
@@ -121,6 +121,20 @@ Irakurri testu labur hau. Azaldu haren ideia nagusia eta lotu irakurgaiarekin, *
 
 **A.2.2 Eredu-laburpena:**
 Musika grabatua ia doan dago, baina kontzertuak inoiz baino garestiagoak dira: plataformek gutxi ordaintzen dietenez, musikariek zuzenekoetatik bizi behar dute, eta enpresa handiek jaialdien merkatua menderatzen dute. Areto txikiak, talde berrien ezinbesteko agertokiak, ixten ari dira. Jaietako kontzertu doakoek eta gaztetxeek, ordea, musika komunitatean gozatzeko aukera herrikoi eta merkea mantentzen dute.
+
+**A.2.3 Eskema:**
+1. Egungo paradoxa
+   - Musika grabatua ia doan dago
+   - Kontzertuetako sarrerak inoiz baino garestiagoak dira
+2. Garestitzearen arrazoiak
+   - Plataformek oso gutxi ordaintzen diete musikariei
+   - Zuzenekoak dira orain diru-iturri nagusia
+3. Merkatua esku gutxitan
+   - Enpresa handiek irabazia bilatzen dute
+   - Areto txikiak ixten ari dira, eta talde berriek tokia galtzen dute
+4. Beste eredu batzuk
+   - Jaietako kontzertu doakoak
+   - Gaztetxeen eta kultur elkarteen emanaldi merkeak
 
 **A.3.1** (proposamenak)
 a) Mugikorrean milioika abesti daude eskuragarri.

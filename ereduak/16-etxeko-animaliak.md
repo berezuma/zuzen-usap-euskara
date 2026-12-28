@@ -50,7 +50,7 @@ Aukeratu erantzun zuzena (bakarra).
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Animalia-babesleku batek adopzio-kanpaina bat egingo du, eta webgunean testu honen laburpena argitaratuko du.
+**Testuingurua:** Animalia-babesleku batek adopzio-kanpaina bat egingo du, eta webgunean testu honen ideien eskema eta laburpena argitaratuko ditu.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
 - **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
@@ -121,6 +121,20 @@ Irakurri kanpaina-kartel hau. Azaldu haren ideia nagusia eta lotu irakurgaiareki
 
 **A.2.2 Eredu-laburpena:**
 Etxeko animaliak familiako kide bihurtu dira, konpainia eta maitasuna eskaintzen baitituzte. Hala ere, asko bulkadaz hartzen dira eta gero abandonatu, batez ere udan. Animalia batek urte askotan zainketa, denbora eta dirua behar ditu, eta legeek izaki sentikortzat babesten dituzte. Horregatik, adopzioa sustatzen da, eta, hartu aurretik, konpromiso luzea onartu behar da.
+
+**A.2.3 Eskema:**
+1. Animalien onurak
+   - Bakardadea arintzen dute eta maitasuna ematen dute
+   - Pandemiaren ondoren, adopzioek gora egin zuten
+2. Abandonatzea
+   - Milaka kasu urtero, batez ere udan
+   - Askotan, bulkadaz hartutako animaliak izaten dira
+3. Animalia bat izatearen ardura
+   - Urte askotako zainketa
+   - Gastuak: elikadura, txertoak eta gaixotasunak
+4. Legea eta adopzioa
+   - Animaliak izaki sentikortzat hartzen dira, eta tratu txarrak zigortu egiten dira
+   - Erostea baino hobea da adoptatzea
 
 **A.3.1** (proposamenak)
 a) Etxean denbora gehiago igarotzen genuenez, animalia-adopzioek gora egin zuten.

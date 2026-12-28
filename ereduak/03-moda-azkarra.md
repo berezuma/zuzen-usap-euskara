@@ -50,7 +50,7 @@ Aukeratu erantzun zuzena (bakarra).
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Ikastetxeko ingurumen-batzordeak kontsumo arduratsuari buruzko panel bat egingo du korridorean, eta testu honen gaia eta laburpena jarriko ditu bertan.
+**Testuingurua:** Ikastetxeko ingurumen-batzordeak kontsumo arduratsuari buruzko panel bat egingo du korridorean, eta testu honen gaia eta ideien eskema jarriko ditu bertan.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
 - **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
@@ -121,6 +121,21 @@ Irakurri iragarki hau. Azaldu haren ideia nagusia eta lotu irakurgaiarekin, **50
 
 **A.2.2 Eredu-laburpena:**
 Arropa inoiz baino merkeago eta maizago erosten dugu, baina prezio baxuek kostu handiak ezkutatzen dituzte: ur asko xahutzen da, ibaiak kutsatzen dira, mikroplastikoak sortzen dira eta langileek baldintza gogorretan egiten dute lan. Kontsumitzaileok gutxiago eta hobeto eros dezakegu, bigarren eskuko arropa erabili eta jantzi zaharrak konpondu, betiere inor errudun sentiarazi gabe.
+
+**A.2.3 Eskema:**
+1. Moda azkarraren eredua
+   - Etengabeko bildumak eta prezio oso baxuak
+   - Erostea bera plazer bihurtu da
+2. Ingurumen-kostua
+   - Kotoiak ur asko behar du
+   - Tindagaiek ibaiak kutsatzen dituzte, eta zuntz sintetikoek mikroplastikoak askatzen dituzte
+3. Giza kostua
+   - Soldata eskasak eta ordu luzeak
+   - Segurtasun-neurririk eza
+4. Kontsumitzaileok egin dezakeguna
+   - Gutxiago eta hobeto erostea
+   - Bigarren eskuko arropa eta trukea
+   - Jantzi zaharrak konpontzea
 
 **A.3.1** (proposamenak)
 a) Jantzi iraunkor bat urte askoan irauteko gai da.

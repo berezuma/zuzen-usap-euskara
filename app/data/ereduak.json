@@ -744,9 +744,40 @@
    ]
   },
   "a2": {
-   "context": "Ikastetxeko ingurumen-batzordeak kontsumo arduratsuari buruzko panel bat egingo du korridorean, eta testu honen gaia eta laburpena jarriko ditu bertan.",
+   "context": "Ikastetxeko ingurumen-batzordeak kontsumo arduratsuari buruzko panel bat egingo du korridorean, eta testu honen gaia eta ideien eskema jarriko ditu bertan.",
    "gaia": "Moda azkarraren ezkutuko kostuak eta kontsumo arduratsurako bideak.",
-   "laburpena": "Arropa inoiz baino merkeago eta maizago erosten dugu, baina prezio baxuek kostu handiak ezkutatzen dituzte: ur asko xahutzen da, ibaiak kutsatzen dira, mikroplastikoak sortzen dira eta langileek baldintza gogorretan egiten dute lan. Kontsumitzaileok gutxiago eta hobeto eros dezakegu, bigarren eskuko arropa erabili eta jantzi zaharrak konpondu, betiere inor errudun sentiarazi gabe."
+   "laburpena": "Arropa inoiz baino merkeago eta maizago erosten dugu, baina prezio baxuek kostu handiak ezkutatzen dituzte: ur asko xahutzen da, ibaiak kutsatzen dira, mikroplastikoak sortzen dira eta langileek baldintza gogorretan egiten dute lan. Kontsumitzaileok gutxiago eta hobeto eros dezakegu, bigarren eskuko arropa erabili eta jantzi zaharrak konpondu, betiere inor errudun sentiarazi gabe.",
+   "eskema": [
+    {
+     "t": "Moda azkarraren eredua",
+     "sub": [
+      "Etengabeko bildumak eta prezio oso baxuak",
+      "Erostea bera plazer bihurtu da"
+     ]
+    },
+    {
+     "t": "Ingurumen-kostua",
+     "sub": [
+      "Kotoiak ur asko behar du",
+      "Tindagaiek ibaiak kutsatzen dituzte, eta zuntz sintetikoek mikroplastikoak askatzen dituzte"
+     ]
+    },
+    {
+     "t": "Giza kostua",
+     "sub": [
+      "Soldata eskasak eta ordu luzeak",
+      "Segurtasun-neurririk eza"
+     ]
+    },
+    {
+     "t": "Kontsumitzaileok egin dezakeguna",
+     "sub": [
+      "Gutxiago eta hobeto erostea",
+      "Bigarren eskuko arropa eta trukea",
+      "Jantzi zaharrak konpontzea"
+     ]
+    }
+   ]
   },
   "a3": [
    {
@@ -2582,9 +2613,40 @@
    ]
   },
   "a2": {
-   "context": "Gazte-elkarte batek etxebizitzari buruzko txosten bat aurkeztuko du udalbatzan, eta sarreran testu honen laburpena jarriko du.",
+   "context": "Gazte-elkarte batek etxebizitzari buruzko txosten bat aurkeztuko du udalbatzan, eta sarreran testu honen ideien eskema eta laburpena jarriko ditu.",
    "gaia": "Gazteen emantzipazio berantiarra, haren zergatiak eta irtenbideak.",
-   "laburpena": "Hemengo gazteek Europako iparraldekoek baino askoz beranduago uzten dute gurasoen etxea, ez nahi dutelako, baizik eta lanak ezegonkorrak, soldatak txikiak eta alokairuak garestiak direlako. Horrek bizitza-proiektuak atzeratzen ditu eta frustrazioa sortzen du. Alokairu sozialak, diru-laguntzak eta etxebizitza partekatuak dira irtenbideetako batzuk, etxebizitza ez baita luxua, gazteen etorkizuna baldintzatzen duen oinarrizko eskubidea baizik."
+   "laburpena": "Hemengo gazteek Europako iparraldekoek baino askoz beranduago uzten dute gurasoen etxea, ez nahi dutelako, baizik eta lanak ezegonkorrak, soldatak txikiak eta alokairuak garestiak direlako. Horrek bizitza-proiektuak atzeratzen ditu eta frustrazioa sortzen du. Alokairu sozialak, diru-laguntzak eta etxebizitza partekatuak dira irtenbideetako batzuk, etxebizitza ez baita luxua, gazteen etorkizuna baldintzatzen duen oinarrizko eskubidea baizik.",
+   "eskema": [
+    {
+     "t": "Etxetik alde egiteko adina",
+     "sub": [
+      "Europako iparraldean, hogei urte inguru",
+      "Hemen, hogeita hamarretik gertu, nahi gabe"
+     ]
+    },
+    {
+     "t": "Arrazoi ekonomikoak",
+     "sub": [
+      "Lan ezegonkorrak eta soldata txikiak",
+      "Alokairu garestiak",
+      "Etxea erosteko aurrezki handiak behar izatea"
+     ]
+    },
+    {
+     "t": "Ondorioak",
+     "sub": [
+      "Bizitza-proiektuak atzeratzea",
+      "Independentzia faltak sortutako frustrazioa"
+     ]
+    },
+    {
+     "t": "Irtenbideak",
+     "sub": [
+      "Erakundeenak: alokairu soziala eta diru-laguntzak",
+      "Gazteenak: etxebizitza partekatuak, kooperatibak eta adinekoekin bizitzeko programak"
+     ]
+    }
+   ]
   },
   "a3": [
    {
@@ -3610,9 +3672,40 @@
    ]
   },
   "a2": {
-   "context": "Ur-partzuergoak ikastetxeetan banatuko duen esku-orri batean testu honen gaia eta laburpena jarriko ditu.",
+   "context": "Ur-partzuergoak ikastetxeetan banatuko duen esku-orri batean testu honen gaia eta ideien eskema jarriko ditu.",
    "gaia": "Uraren urritasunaren zergatiak eta hura zaintzeko neurriak.",
-   "laburpena": "Euskal Herrian ere lehorteak ugaritzen ari dira: klima-aldaketaren ondorioz, euria desorekatuago egiten du eta beroak lurrunketa areagotzen du. Gainera, nekazaritzak, etxeek eta industriak asko kontsumitzen dute, eta hodi zaharretan ur asko galtzen da. Erakundeek, nekazariek eta herritarrek ura aurrezteko neurriak hartu behar dituzte, ezin baita beste ezerekin ordezkatu, eta hura gabe bizitza ezinezkoa da."
+   "laburpena": "Euskal Herrian ere lehorteak ugaritzen ari dira: klima-aldaketaren ondorioz, euria desorekatuago egiten du eta beroak lurrunketa areagotzen du. Gainera, nekazaritzak, etxeek eta industriak asko kontsumitzen dute, eta hodi zaharretan ur asko galtzen da. Erakundeek, nekazariek eta herritarrek ura aurrezteko neurriak hartu behar dituzte, ezin baita beste ezerekin ordezkatu, eta hura gabe bizitza ezinezkoa da.",
+   "eskema": [
+    {
+     "t": "Lehorteak, gero eta ohikoagoak",
+     "sub": [
+      "Gurean ere iristen dira",
+      "Urtegiak erdi hutsik geratzen dira"
+     ]
+    },
+    {
+     "t": "Klima-aldaketaren eragina",
+     "sub": [
+      "Euri desorekatuagoa: hilabete lehorrak eta ekaitz bortitzak",
+      "Lurrunketa handiagoa"
+     ]
+    },
+    {
+     "t": "Kontsumoa eta galerak",
+     "sub": [
+      "Nekazaritza, etxeak eta industria",
+      "Hodi zaharretan galtzen den ura"
+     ]
+    },
+    {
+     "t": "Konponbideak",
+     "sub": [
+      "Erakundeak: sareak berritzea eta ura berrerabiltzea",
+      "Nekazariak: ureztatze eraginkorragoa",
+      "Herritarrak: etxeko ohiturak aldatzea"
+     ]
+    }
+   ]
   },
   "a3": [
    {
@@ -5467,9 +5560,39 @@
    ]
   },
   "a2": {
-   "context": "Animalia-babesleku batek adopzio-kanpaina bat egingo du, eta webgunean testu honen laburpena argitaratuko du.",
+   "context": "Animalia-babesleku batek adopzio-kanpaina bat egingo du, eta webgunean testu honen ideien eskema eta laburpena argitaratuko ditu.",
    "gaia": "Etxeko animalia bat izateak dakarren ardura.",
-   "laburpena": "Etxeko animaliak familiako kide bihurtu dira, konpainia eta maitasuna eskaintzen baitituzte. Hala ere, asko bulkadaz hartzen dira eta gero abandonatu, batez ere udan. Animalia batek urte askotan zainketa, denbora eta dirua behar ditu, eta legeek izaki sentikortzat babesten dituzte. Horregatik, adopzioa sustatzen da, eta, hartu aurretik, konpromiso luzea onartu behar da."
+   "laburpena": "Etxeko animaliak familiako kide bihurtu dira, konpainia eta maitasuna eskaintzen baitituzte. Hala ere, asko bulkadaz hartzen dira eta gero abandonatu, batez ere udan. Animalia batek urte askotan zainketa, denbora eta dirua behar ditu, eta legeek izaki sentikortzat babesten dituzte. Horregatik, adopzioa sustatzen da, eta, hartu aurretik, konpromiso luzea onartu behar da.",
+   "eskema": [
+    {
+     "t": "Animalien onurak",
+     "sub": [
+      "Bakardadea arintzen dute eta maitasuna ematen dute",
+      "Pandemiaren ondoren, adopzioek gora egin zuten"
+     ]
+    },
+    {
+     "t": "Abandonatzea",
+     "sub": [
+      "Milaka kasu urtero, batez ere udan",
+      "Askotan, bulkadaz hartutako animaliak izaten dira"
+     ]
+    },
+    {
+     "t": "Animalia bat izatearen ardura",
+     "sub": [
+      "Urte askotako zainketa",
+      "Gastuak: elikadura, txertoak eta gaixotasunak"
+     ]
+    },
+    {
+     "t": "Legea eta adopzioa",
+     "sub": [
+      "Animaliak izaki sentikortzat hartzen dira, eta tratu txarrak zigortu egiten dira",
+      "Erostea baino hobea da adoptatzea"
+     ]
+    }
+   ]
   },
   "a3": [
    {
@@ -6501,9 +6624,39 @@
    ]
   },
   "a2": {
-   "context": "Herriko gaztetxeak kontzertu-ziklo bat antolatu du, eta egitarauaren sarreran testu honen gaia eta laburpena jarriko ditu.",
+   "context": "Herriko gaztetxeak kontzertu-ziklo bat antolatu du, eta egitarauaren sarreran testu honen gaia eta ideien eskema jarriko ditu.",
    "gaia": "Zuzeneko musikaren garestitzea, haren zergatiak eta eredu alternatiboak.",
-   "laburpena": "Musika grabatua ia doan dago, baina kontzertuak inoiz baino garestiagoak dira: plataformek gutxi ordaintzen dietenez, musikariek zuzenekoetatik bizi behar dute, eta enpresa handiek jaialdien merkatua menderatzen dute. Areto txikiak, talde berrien ezinbesteko agertokiak, ixten ari dira. Jaietako kontzertu doakoek eta gaztetxeek, ordea, musika komunitatean gozatzeko aukera herrikoi eta merkea mantentzen dute."
+   "laburpena": "Musika grabatua ia doan dago, baina kontzertuak inoiz baino garestiagoak dira: plataformek gutxi ordaintzen dietenez, musikariek zuzenekoetatik bizi behar dute, eta enpresa handiek jaialdien merkatua menderatzen dute. Areto txikiak, talde berrien ezinbesteko agertokiak, ixten ari dira. Jaietako kontzertu doakoek eta gaztetxeek, ordea, musika komunitatean gozatzeko aukera herrikoi eta merkea mantentzen dute.",
+   "eskema": [
+    {
+     "t": "Egungo paradoxa",
+     "sub": [
+      "Musika grabatua ia doan dago",
+      "Kontzertuetako sarrerak inoiz baino garestiagoak dira"
+     ]
+    },
+    {
+     "t": "Garestitzearen arrazoiak",
+     "sub": [
+      "Plataformek oso gutxi ordaintzen diete musikariei",
+      "Zuzenekoak dira orain diru-iturri nagusia"
+     ]
+    },
+    {
+     "t": "Merkatua esku gutxitan",
+     "sub": [
+      "Enpresa handiek irabazia bilatzen dute",
+      "Areto txikiak ixten ari dira, eta talde berriek tokia galtzen dute"
+     ]
+    },
+    {
+     "t": "Beste eredu batzuk",
+     "sub": [
+      "Jaietako kontzertu doakoak",
+      "Gaztetxeen eta kultur elkarteen emanaldi merkeak"
+     ]
+    }
+   ]
   },
   "a3": [
    {

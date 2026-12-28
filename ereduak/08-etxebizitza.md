@@ -50,7 +50,7 @@ Aukeratu erantzun zuzena (bakarra).
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Gazte-elkarte batek etxebizitzari buruzko txosten bat aurkeztuko du udalbatzan, eta sarreran testu honen laburpena jarriko du.
+**Testuingurua:** Gazte-elkarte batek etxebizitzari buruzko txosten bat aurkeztuko du udalbatzan, eta sarreran testu honen ideien eskema eta laburpena jarriko ditu.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
 - **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
@@ -120,6 +120,21 @@ Irakurri elkarrizketa labur hau. Azaldu haren ideia nagusia eta lotu irakurgaiar
 
 **A.2.2 Eredu-laburpena:**
 Hemengo gazteek Europako iparraldekoek baino askoz beranduago uzten dute gurasoen etxea, ez nahi dutelako, baizik eta lanak ezegonkorrak, soldatak txikiak eta alokairuak garestiak direlako. Horrek bizitza-proiektuak atzeratzen ditu eta frustrazioa sortzen du. Alokairu sozialak, diru-laguntzak eta etxebizitza partekatuak dira irtenbideetako batzuk, etxebizitza ez baita luxua, gazteen etorkizuna baldintzatzen duen oinarrizko eskubidea baizik.
+
+**A.2.3 Eskema:**
+1. Etxetik alde egiteko adina
+   - Europako iparraldean, hogei urte inguru
+   - Hemen, hogeita hamarretik gertu, nahi gabe
+2. Arrazoi ekonomikoak
+   - Lan ezegonkorrak eta soldata txikiak
+   - Alokairu garestiak
+   - Etxea erosteko aurrezki handiak behar izatea
+3. Ondorioak
+   - Bizitza-proiektuak atzeratzea
+   - Independentzia faltak sortutako frustrazioa
+4. Irtenbideak
+   - Erakundeenak: alokairu soziala eta diru-laguntzak
+   - Gazteenak: etxebizitza partekatuak, kooperatibak eta adinekoekin bizitzeko programak
 
 **A.3.1** (proposamenak)
 a) Gehienei lehenago alde egitea gustatuko litzaieke, baina ezin dute.
