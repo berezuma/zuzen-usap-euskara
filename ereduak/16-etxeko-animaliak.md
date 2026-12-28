@@ -73,11 +73,11 @@ c) Etxe handiago bat bagenu, bi txakur ____. (izan · baldintza, guk)
 d) Zuek ere babeslekuan boluntario ____. (aritu · ahalera, zuek)
 e) Babeslekuek herritarrei laguntza ____. (eskatu · orainaldia)
 
-**A.3.3 Definizioak** (0,5 puntu). Eman testuko hitz hauen sinonimo edo baliokide bana.
+**A.3.3 Definizioak** (0,5 puntu). Eman testuko hitz hauen sinonimo bana, edo azaldu haien esanahia zure hitzekin.
 
 a) arindu · b) nabarmen · c) bulkada · d) ustekabeko · e) sustatu
 
-**A.3.4 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+**A.3.4 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.
 
 **A.3.5 Definizioak** (0,5 puntu). Aurkitu testuan definizio hauei dagozkien hitzak.
 

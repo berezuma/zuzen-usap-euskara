@@ -73,11 +73,11 @@ c) Soldata hobea banu, alokairu bat ____. (ordaindu · baldintza, ni)
 d) Gazteek diru-laguntza udaletxean ____. (eskatu · ahalera)
 e) Bankuek aurrezki handiak ____ gazteei. (eskatu · orainaldia)
 
-**A.3.3 Definizioak** (0,5 puntu). Eman testuko hitz hauen sinonimo edo baliokide bana.
+**A.3.3 Definizioak** (0,5 puntu). Eman testuko hitz hauen sinonimo bana, edo azaldu haien esanahia zure hitzekin.
 
 a) ezegonkor · b) irentsi · c) aurrezki · d) asmatu · e) baldintzatu
 
-**A.3.4 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+**A.3.4 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.
 
 **A.3.5 Definizioak** (0,5 puntu). Aurkitu testuan definizio hauei dagozkien hitzak.
 

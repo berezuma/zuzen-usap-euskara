@@ -205,7 +205,8 @@ def picks(m, banks):
     g, gt, ir = banks['gizartea'], banks['literatura']['gaitegia'], banks['literatura']['irakurgaiak']
     p = (i % (len(g) // 2)) * 2
     lit = lambda di, dg: (ir[(i + di) % len(ir)], gt[(i + dg) % len(gt)])
-    return {'s22': [g[p], g[p + 1]], 's3': [lit(0, 0), lit(2, 10)]}
+    ts = banks['literatura']['testuak']
+    return {'s22': [g[p], g[p + 1]], 's3': [lit(0, 0), (lit(2, 10)[0], ts[i % len(ts)])]}
 
 
 def qr_svg(m):

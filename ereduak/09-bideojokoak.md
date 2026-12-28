@@ -38,7 +38,7 @@ d) Zer gomendatzen dute adituek, eta zergatik?
 
 > Atzo, nire anaiak bost ordu eman zuen bideojokoetan. Amak asko haserretu zen, eta jokuak kendu egin zizkion. Nere ustez, lagunekin jolastea ez da txarra, baina hainbeste ordu ordenagailuaren aurrean egotea ez dira osasuntsua. Bihar, familia guztiak elkarrekin hitz egingo dugu mugak adosteko.
 
-**A.3.2 Sinonimoak** (0,5 puntu). Eman sinonimo bana, testuko esanahiaren arabera.
+**A.3.2 Sinonimoak** (0,5 puntu). Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.
 
 a) baliotsu · b) sustatu · c) ausazko · d) uztartu · e) adostu
 

@@ -73,11 +73,11 @@ c) Autobus gehiago balego, gazteak herrian ____. (geratu · baldintza, haiek)
 d) Telelanari esker, edonon ____. (lan egin · ahalera, gu)
 e) Bizilagunek udalari garraio publikoa ____. (eskatu · orainaldia)
 
-**A.3.3 Definizioak** (0,5 puntu). Eman testuko hitz hauen sinonimo edo baliokide bana.
+**A.3.3 Definizioak** (0,5 puntu). Eman testuko hitz hauen sinonimo bana, edo azaldu haien esanahia zure hitzekin.
 
 a) hustutze · b) erakarri · c) erronka · d) aldaera · e) landa-eremu
 
-**A.3.4 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+**A.3.4 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.
 
 **A.3.5 Definizioak** (0,5 puntu). Aurkitu testuan definizio hauei dagozkien hitzak.
 

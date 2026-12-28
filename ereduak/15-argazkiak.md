@@ -65,7 +65,7 @@ c) Zerbait fotografiatzen dugunean, burmuinak gutxiago gogoratzen du. (-tzean)
 d) Paperezko argazki zahar bat kutxa batean aurki daiteke berrogei urte geroago. (posible)
 e) Ez da argazkiak ateratzeari uztea kontua. (behar)
 
-**A.3.2 Sinonimoak** (0,5 puntu). Eman sinonimo bana, testuko esanahiaren arabera.
+**A.3.2 Sinonimoak** (0,5 puntu). Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.
 
 a) bakan · b) hauskor · c) zaharkitu · d) eszenaratu · e) arrunt
 
@@ -85,7 +85,7 @@ c) Mugikorra galduko banu, argazki guztiak ____. (desagertu · baldintza)
 d) Argazki onenak album batean ____. (gorde · ahalera, zuk)
 e) Garai batean, familiek argazkiak arretaz ____. (aukeratu · ohiturazko lehenaldia)
 
-**A.3.5 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+**A.3.5 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.
 
 **A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 

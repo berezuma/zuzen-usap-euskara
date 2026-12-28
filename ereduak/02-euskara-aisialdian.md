@@ -50,7 +50,7 @@ c) Zaila da harekin euskarara aldatzea, nahiz eta biek euskara jakin.
 d) Sare sozialetako algoritmoek ez dute euskarazko edukia lehenesten.
 e) Euskara bizirik egongo da gazteek beren bizitzako une onenekin lotzen badute.
 
-**A.3.3 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+**A.3.3 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.
 
 **A.3.4 Aditza moldatu** (0,5 puntu). Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.
 
@@ -60,7 +60,7 @@ c) Euskarazko eduki gehiago balego, gazteek hura ____. (ikusi · baldintza)
 d) Zuk ere lagunekin euskaraz hitz ____. (egin · ahalera)
 e) Txikitan, aitona-amonek ipuinak ____ guri. (kontatu · ohiturazko lehenaldia)
 
-**A.3.5 Sinonimoak** (0,5 puntu). Eman sinonimo bana, testuko esanahiaren arabera.
+**A.3.5 Sinonimoak** (0,5 puntu). Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.
 
 a) maiz · b) berebiziko · c) finkatu · d) ekimen · e) ugari
 

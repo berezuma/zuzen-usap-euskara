@@ -38,7 +38,7 @@ d) Zer neurri hartu dituzte ikastetxe batzuek?
 
 > Atzo, irakasleak esan zigun hemendik aurrera idazlanak gelan idatziko ditugula. Ikasle batzuek ez zeuden ados, eta haserratu egin ziren. Ordenagailuarekin idaztea errezagoa da, eta, batzutan, txatari galdetzen dugu zalantzak argitzeko. Hala ere, inportantea da guk geuk pentsatzea, makinek ezin baitute gure ordez ikasi.
 
-**A.3.2 Sinonimoak** (0,5 puntu). Eman sinonimo bana, testuko esanahiaren arabera.
+**A.3.2 Sinonimoak** (0,5 puntu). Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.
 
 a) bereizi · b) hutsune · c) lanabes · d) seinalatu · e) berpiztu
 

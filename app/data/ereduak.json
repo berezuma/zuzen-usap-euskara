@@ -89,7 +89,7 @@
    {
     "kind": "sinonimoak",
     "title": "Sinonimoak",
-    "instr": "Eman testuan azpimarratutako hitzen sinonimo bana, testuan duten esanahiaren arabera.",
+    "instr": "Eman testuan azpimarratutako hitzen sinonimo bana, edo azaldu haien esanahia zure hitzekin, testuaren arabera.",
     "items": [
      {
       "w": "alferkeria",
@@ -423,7 +423,7 @@
    {
     "kind": "eratorpena",
     "title": "Eratorpena",
-    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.",
     "options": [
      {
       "suffix": "-tasun",
@@ -521,7 +521,7 @@
    {
     "kind": "sinonimoak",
     "title": "Sinonimoak",
-    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "instr": "Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.",
     "items": [
      {
       "w": "maiz",
@@ -825,7 +825,7 @@
    {
     "kind": "sinonimoak",
     "title": "Sinonimoak",
-    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "instr": "Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.",
     "items": [
      {
       "w": "kutsatzaile",
@@ -964,7 +964,7 @@
    {
     "kind": "eratorpena",
     "title": "Eratorpena",
-    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.",
     "options": [
      {
       "suffix": "-tzaile",
@@ -1294,7 +1294,7 @@
    {
     "kind": "sinonimoak",
     "title": "Definizioak",
-    "instr": "Eman testuko hitz hauen sinonimo edo baliokide bana.",
+    "instr": "Eman testuko hitz hauen sinonimo bana, edo azaldu haien esanahia zure hitzekin.",
     "items": [
      {
       "w": "aurreiritzi",
@@ -1351,7 +1351,7 @@
    {
     "kind": "eratorpena",
     "title": "Eratorpena",
-    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.",
     "options": [
      {
       "suffix": "-tzaile",
@@ -1572,7 +1572,7 @@
    {
     "kind": "sinonimoak",
     "title": "Sinonimoak",
-    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "instr": "Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.",
     "items": [
      {
       "w": "arrotz",
@@ -1904,7 +1904,7 @@
    {
     "kind": "eratorpena",
     "title": "Eratorpena",
-    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.",
     "options": [
      {
       "suffix": "-tasun",
@@ -2016,7 +2016,7 @@
    {
     "kind": "sinonimoak",
     "title": "Sinonimoak",
-    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "instr": "Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.",
     "items": [
      {
       "w": "beldur",
@@ -2278,7 +2278,7 @@
    {
     "kind": "sinonimoak",
     "title": "Sinonimoak",
-    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "instr": "Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.",
     "items": [
      {
       "w": "mailegatu",
@@ -2418,7 +2418,7 @@
    {
     "kind": "eratorpena",
     "title": "Eratorpena",
-    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.",
     "options": [
      {
       "suffix": "-tegi",
@@ -2791,7 +2791,7 @@
    {
     "kind": "sinonimoak",
     "title": "Definizioak",
-    "instr": "Eman testuko hitz hauen sinonimo edo baliokide bana.",
+    "instr": "Eman testuko hitz hauen sinonimo bana, edo azaldu haien esanahia zure hitzekin.",
     "items": [
      {
       "w": "ezegonkor",
@@ -2852,7 +2852,7 @@
    {
     "kind": "eratorpena",
     "title": "Eratorpena",
-    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.",
     "options": [
      {
       "suffix": "-kor",
@@ -3083,7 +3083,7 @@
    {
     "kind": "sinonimoak",
     "title": "Sinonimoak",
-    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "instr": "Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.",
     "items": [
      {
       "w": "baliotsu",
@@ -3414,7 +3414,7 @@
    {
     "kind": "eratorpena",
     "title": "Eratorpena",
-    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.",
     "options": [
      {
       "suffix": "-tasun",
@@ -3532,7 +3532,7 @@
    {
     "kind": "sinonimoak",
     "title": "Sinonimoak",
-    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "instr": "Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.",
     "items": [
      {
       "w": "senide",
@@ -3830,7 +3830,7 @@
    {
     "kind": "sinonimoak",
     "title": "Sinonimoak",
-    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "instr": "Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.",
     "items": [
      {
       "w": "bortitz",
@@ -3971,7 +3971,7 @@
    {
     "kind": "eratorpena",
     "title": "Eratorpena",
-    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.",
     "options": [
      {
       "suffix": "-keta",
@@ -4309,7 +4309,7 @@
    {
     "kind": "sinonimoak",
     "title": "Definizioak",
-    "instr": "Eman testuko hitz hauen sinonimo edo baliokide bana.",
+    "instr": "Eman testuko hitz hauen sinonimo bana, edo azaldu haien esanahia zure hitzekin.",
     "items": [
      {
       "w": "hustutze",
@@ -4370,7 +4370,7 @@
    {
     "kind": "eratorpena",
     "title": "Eratorpena",
-    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.",
     "options": [
      {
       "suffix": "-pen",
@@ -4591,7 +4591,7 @@
    {
     "kind": "sinonimoak",
     "title": "Sinonimoak",
-    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "instr": "Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.",
     "items": [
      {
       "w": "sailkatu",
@@ -4926,7 +4926,7 @@
    {
     "kind": "eratorpena",
     "title": "Eratorpena",
-    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.",
     "options": [
      {
       "suffix": "-tasun",
@@ -5035,7 +5035,7 @@
    {
     "kind": "sinonimoak",
     "title": "Sinonimoak",
-    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "instr": "Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.",
     "items": [
      {
       "w": "ahuldu",
@@ -5299,7 +5299,7 @@
    {
     "kind": "sinonimoak",
     "title": "Sinonimoak",
-    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "instr": "Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.",
     "items": [
      {
       "w": "bakan",
@@ -5443,7 +5443,7 @@
    {
     "kind": "eratorpena",
     "title": "Eratorpena",
-    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.",
     "options": [
      {
       "suffix": "-tza",
@@ -5786,7 +5786,7 @@
    {
     "kind": "sinonimoak",
     "title": "Definizioak",
-    "instr": "Eman testuko hitz hauen sinonimo edo baliokide bana.",
+    "instr": "Eman testuko hitz hauen sinonimo bana, edo azaldu haien esanahia zure hitzekin.",
     "items": [
      {
       "w": "arindu",
@@ -5847,7 +5847,7 @@
    {
     "kind": "eratorpena",
     "title": "Eratorpena",
-    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.",
     "options": [
      {
       "suffix": "-tasun",
@@ -6071,7 +6071,7 @@
    {
     "kind": "sinonimoak",
     "title": "Sinonimoak",
-    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "instr": "Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.",
     "items": [
      {
       "w": "bereizi",
@@ -6411,7 +6411,7 @@
    {
     "kind": "eratorpena",
     "title": "Eratorpena",
-    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.",
     "options": [
      {
       "suffix": "-tasun",
@@ -6511,7 +6511,7 @@
    {
     "kind": "sinonimoak",
     "title": "Sinonimoak",
-    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "instr": "Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.",
     "items": [
      {
       "w": "ugaritze",
@@ -6815,7 +6815,7 @@
    {
     "kind": "sinonimoak",
     "title": "Sinonimoak",
-    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "instr": "Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.",
     "items": [
      {
       "w": "agortu",
@@ -6959,7 +6959,7 @@
    {
     "kind": "eratorpena",
     "title": "Eratorpena",
-    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.",
     "options": [
      {
       "suffix": "-ari",
@@ -7272,7 +7272,7 @@
    {
     "kind": "sinonimoak",
     "title": "Definizioak",
-    "instr": "Eman testuko hitz hauen sinonimo edo baliokide bana.",
+    "instr": "Eman testuko hitz hauen sinonimo bana, edo azaldu haien esanahia zure hitzekin.",
     "items": [
      {
       "w": "eskura",
@@ -7337,7 +7337,7 @@
    {
     "kind": "eratorpena",
     "title": "Eratorpena",
-    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.",
     "options": [
      {
       "suffix": "-aro",

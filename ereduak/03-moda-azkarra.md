@@ -65,7 +65,7 @@ c) Hondamendi larriek hainbat aldiz erakutsi dute sistemaren ahultasuna, baina e
 d) Botoi bat josteak ez du ia denborarik eskatzen. (-tzeko)
 e) Gero eta gazte gehiagok egiten dute, eta modan egoteko modu bat ere bihurtu da. (gainera)
 
-**A.3.2 Sinonimoak** (0,5 puntu). Eman sinonimo bana, testuko esanahiaren arabera.
+**A.3.2 Sinonimoak** (0,5 puntu). Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.
 
 a) kutsatzaile · b) eskas · c) ahultasun · d) askatu · e) iraunkor
 
@@ -85,7 +85,7 @@ c) Arropa garestiagoa balitz, gutxiago ____. (erosi · baldintza, guk)
 d) Jantzi zaharrak etxean ____. (konpondu · ahalera, zuk)
 e) Lehen, amonak jantziak ____ niri. (egin · ohiturazko lehenaldia)
 
-**A.3.5 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+**A.3.5 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.
 
 **A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 

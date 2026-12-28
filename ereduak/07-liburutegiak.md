@@ -65,7 +65,7 @@ c) Gezurrak azkar zabaltzen dira; horregatik, iturri fidagarriak bereiztea ezinb
 d) Kultura da krisi garaietan mozten den lehen gauza, nahiz eta jende gehiagok erabili zerbitzua. (arren)
 e) Hura zaintzea ez da liburuak zaintzea bakarrik; elkarbizitza zaintzea ere bada. (baita … ere)
 
-**A.3.2 Sinonimoak** (0,5 puntu). Eman sinonimo bana, testuko esanahiaren arabera.
+**A.3.2 Sinonimoak** (0,5 puntu). Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.
 
 a) mailegatu · b) egiaztatu · c) fidagarri · d) salatu · e) moztu
 
@@ -85,7 +85,7 @@ c) Ordutegia luzeagoa balitz, ikasleak liburutegian ____. (gelditu · baldintza)
 d) Liburutegira doan ____. (sartu · ahalera, zuek)
 e) Txikitan, ipuin-kontaketetara ____. (joan · ohiturazko lehenaldia, ni)
 
-**A.3.5 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+**A.3.5 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.
 
 **A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 

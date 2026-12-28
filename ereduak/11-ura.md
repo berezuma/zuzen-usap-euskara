@@ -65,7 +65,7 @@ c) Tenperatura altuagoek lurrunketa areagotzen dute. (-en ondorioz)
 d) Hodi zaharretan ur asko galtzen da bidean, inork ikusi gabe. (konturatu)
 e) Urik gabe ez dago bizitzarik. (ezinezkoa)
 
-**A.3.2 Sinonimoak** (0,5 puntu). Eman sinonimo bana, testuko esanahiaren arabera.
+**A.3.2 Sinonimoak** (0,5 puntu). Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.
 
 a) bortitz · b) xurgatu · c) areagotu · d) alferrik · e) zekenkeria
 
@@ -85,7 +85,7 @@ c) Euri gehiago egingo balu, urtegiak ____. (bete · baldintza)
 d) Lorategiak gauez ____. (ureztatu · ahalera, zuk)
 e) Garai batean, herritarrak iturrira ____ ur bila. (joan · ohiturazko lehenaldia)
 
-**A.3.5 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+**A.3.5 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.
 
 **A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 

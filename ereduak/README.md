@@ -53,3 +53,9 @@ Goiburuak berdinak dira fitxategi guztietan, aplikaziorako JSON bihurtzeko modua
 ## Egile-eskubideak
 
 Testu guztiak (irakurgaiak, poemak, komikiak, iragarkiak) originalak eta fikziozkoak dira, aipu labur hauek izan ezik: Mikel Zarateri egotzitako esaldia (02), «Zahar hitz, zuhur hitz» atsotitza (04) eta Borgesen aipuaren itzulpena (07). Ez dute egile-eskubideen arazorik.
+
+## EHUren ereduko hiru xehetasun
+
+- **Eratorpena:** testuko bost hitz eta atzizkiak, eta atzizki bakoitzarekin asmatutako bi adibide. Adibideak `app/atzizkiak.js` zerrendarekin egiaztatzen dira. Hitza eta atzizkia 0,06 puntu; adibide bakoitza 0,02 (banaketa gurea da).
+- **Sinonimoak:** sinonimoaren ordez esanahia azal daiteke; hiru hitzetik gorako erantzunak ikasleak berak ebaluatzen ditu.
+- **3.2 gaitegia:** B aukerako galderak testu bat du abiapuntu (`app/data/literatura.json`, `testuak`). Egile-eskubiderik gabeko autoreak bakarrik (Agirre, Kirikiño, Lizardi, Lauaxeta), grafia egokituta.

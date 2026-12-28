@@ -50,7 +50,7 @@ c) Asmatzaile askok behin eta berriz huts egin zuten aurkikuntza handi batera ir
 d) Saskibaloi-jokalari batek ez du inoiz jaurtiketa bakar bat ere sartuko, saiatzen ez bada.
 e) Akatsa aztertu, ulertu eta zuzentzea da ikasteko modurik eraginkorrena.
 
-**A.3.3 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+**A.3.3 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.
 
 **A.3.4 Aditza moldatu** (0,5 puntu). Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.
 
@@ -60,7 +60,7 @@ c) Okertzeko beldurrik ez bagenu, gehiago ____. (saiatu · baldintza, gu)
 d) Akatsetatik asko ____. (ikasi · ahalera, guk)
 e) Lehen, irakasleek puntuak ____ niri akatsengatik. (kendu · ohiturazko lehenaldia)
 
-**A.3.5 Sinonimoak** (0,5 puntu). Eman sinonimo bana, testuko esanahiaren arabera.
+**A.3.5 Sinonimoak** (0,5 puntu). Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.
 
 a) beldur · b) porrot · c) bukaera · d) ospetsu · e) eraginkor
 

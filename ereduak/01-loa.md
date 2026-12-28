@@ -40,7 +40,7 @@ d) Zer neurri proposatzen dira egoera hobetzeko?
 
 > Joan den astean, mediku batek hitzaldi bat eman zuen gure ikastetxean. Ikasleak galdera asko egin zituzten, eta medikuak pazientzia haundiz erantzun zien. Hondoren, mugikorrei buruz hitz egin zuen: ohean mugikorra erabiltzea kaltegarria da, burmuina bapatean esnatzen delako. Lo egiteko ordutegi finkoa izatea garrantzitsuak dira. Zihur nago hitzaldi horrek asko lagundu digula.
 
-**A.3.2 Sinonimoak** (0,5 puntu). Eman testuan azpimarratutako hitzen sinonimo bana, testuan duten esanahiaren arabera.
+**A.3.2 Sinonimoak** (0,5 puntu). Eman testuan azpimarratutako hitzen sinonimo bana, edo azaldu haien esanahia zure hitzekin, testuaren arabera.
 
 a) alferkeria · b) begi-bistakoa · c) bereziki · d) saihestea · e) erneago
 

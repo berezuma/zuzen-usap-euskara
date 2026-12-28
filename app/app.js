@@ -50,7 +50,10 @@ function setPath(obj, path, val) {
   const keys = path.split('.');
   let o = obj;
   keys.slice(0, -1).forEach((k, i) => {
-    if (o[k] === undefined) o[k] = /^\d+$/.test(keys[i + 1]) ? [] : {};
+    // null ere bai: zuloak dituzten zerrendak null bihurtzen dira gordetzean
+    if (o[k] == null) o[k] = /^\d+$/.test(keys[i + 1]) ? [] : {};
+    // zerrenda batek zenbaki ez diren gakoak galduko lituzke gordetzean
+    else if (Array.isArray(o[k]) && !/^\d+$/.test(keys[i + 1])) o[k] = { ...o[k] };
     o = o[k];
   });
   o[keys[keys.length - 1]] = val;
@@ -434,14 +437,14 @@ function sectionHtml(m, att, sec) {
     const ch = a.ch21;
     body = `<div class="ctx"><b>2.1 Hizkuntza · 1,5 p.</b> Aukeratu <b>A edo B</b>, eta egin aukera horretako ${blocksOf(0, att).length === 3 ? 'hiru' : 'bi'} ariketak.</div>
     <div class="choices">${[0, 1].map((i) => `<button class="choice" data-act="choose" data-k="ch21" data-v="${i}" aria-pressed="${ch === i}"><b>${i ? 'B' : 'A'} aukera</b><span>${blocksOf(i, att).map((bi) => esc(blockTitle(m.a3[bi]))).join(' · ')}</span></button>`).join('')}</div>
-    ${blocksOf(ch, att).map((bi, n) => `<div class="q">${qhead(`2.1.${n + 1} ${blockTitle(m.a3[bi])}`, `${fmt(0.5 * blockFactor(att))} p · ${fmt(0.1 * blockFactor(att))} itemeko`)}<p class="instr">${md(m.a3[bi].instr)}</p>${a3Html(m, m.a3[bi], bi, a.a3[bi])}</div>`).join('')}`;
+    ${blocksOf(ch, att).map((bi, n) => `<div class="q">${qhead(`2.1.${n + 1} ${blockTitle(m.a3[bi])}`, `${fmt(0.5 * blockFactor(att))} p · ${fmt(0.1 * blockFactor(att))} itemeko`)}<p class="instr">${md(att.noEx ? m.a3[bi].instr.replace(/ Ondoren, asmatu.*$/, '') : m.a3[bi].instr)}</p>${a3Html(m, m.a3[bi], bi, a.a3[bi], att.noEx)}</div>`).join('')}`;
   } else if (sec === 's22') {
     const pk = picks(m, BANKS).s22;
     body = `<div class="ctx"><b>2.2 Gizartea · 1,5 p.</b> Aukeratu <b>A edo B</b>, eta erantzun galdera horri bakarrik.</div>
     <div class="choices">${pk.map((q, i) => `<button class="choice" data-act="choose" data-k="chs22" data-v="${i}" aria-pressed="${a.chs22 === i}"><b>${i ? 'B' : 'A'} · ${esc(q.arloa)} · ${esc(q.izenburua)}</b><span>${esc(q.galdera)}</span></button>`).join('')}</div>
     ${openHtml(m, a, 's22')}`;
   } else if (sec === 's3') {
-    const pk = picks(m, BANKS).s3;
+    const pk = picks(m, BANKS, a.noTst).s3;
     body = `<div class="ctx"><b>3. Literatura · 3 p.</b> Aukeratu <b>A edo B</b>, eta erantzun aukera horretako bi galderei: irakurgaia (3.1) eta gaitegia (3.2).</div>
     <div class="choices">${pk.map((o, i) => `<button class="choice" data-act="choose" data-k="chs3" data-v="${i}" aria-pressed="${a.chs3 === i}"><b>${i ? 'B' : 'A'} aukera</b><span>3.1 ${esc(o.ir.liburua)}: ${esc(o.ir.galdera)}</span><span>3.2 ${esc(o.gt.autorea)}: ${esc(o.gt.galdera)}</span></button>`).join('')}</div>
     ${openHtml(m, a, 's31')}${openHtml(m, a, 's32')}`;
@@ -472,7 +475,7 @@ function openHtml(m, a, id) {
     <p class="muted small num" data-open-live="${id}"></p></div>`;
 }
 
-function a3Html(m, b, bi, ans) {
+function a3Html(m, b, bi, ans, noEx) {
   const p = (ii, extra = '') => `a3.${bi}.${ii}${extra}`;
   if (b.kind === 'akatsak') {
     return `<blockquote>${esc(b.text)}</blockquote>
@@ -483,9 +486,12 @@ function a3Html(m, b, bi, ans) {
   }
   if (b.kind === 'eratorpena') {
     return `<div class="items">${ans.map((row, i) => `<div class="item"><span class="l">${i + 1}</span><div class="pair">
-      <input type="text" aria-label="${i + 1}. hitza" placeholder="Testuko hitza" data-path="${p(i, '.word')}" value="${esc(row.word)}" autocomplete="off">
+      <input type="text" aria-label="${i + 1}. hitza" placeholder="Hitza" data-path="${p(i, '.word')}" value="${esc(row.word)}" autocomplete="off">
       <span class="arrow" aria-hidden="true">·</span>
-      <input type="text" aria-label="${i + 1}. atzizkia" placeholder="Atzizkia (adib. -tasun)" data-path="${p(i, '.suf')}" value="${esc(row.suf)}" autocomplete="off"></div></div>`).join('')}</div>`;
+      <input type="text" aria-label="${i + 1}. atzizkia" placeholder="Atzizkia" data-path="${p(i, '.suf')}" value="${esc(row.suf)}" autocomplete="off">${noEx ? '' : `
+      <input type="text" aria-label="${i + 1}. atzizkia: lehen adibidea" placeholder="1. adibidea" data-path="${p(i, '.ex1')}" value="${esc(row.ex1 || '')}" autocomplete="off">
+      <span class="arrow" aria-hidden="true">+</span>
+      <input type="text" aria-label="${i + 1}. atzizkia: bigarren adibidea" placeholder="2. adibidea" data-path="${p(i, '.ex2')}" value="${esc(row.ex2 || '')}" autocomplete="off">`}</div></div>`).join('')}</div>`;
   }
   return `<div class="items">${b.items.map((it, i) => {
     const id = `a3-${bi}-${i}`;
@@ -496,7 +502,7 @@ function a3Html(m, b, bi, ans) {
     if (b.kind === 'berridazketak') prompt = `${esc(it.sentence)}${it.element ? ` <span class="chip on">Erabili: ${esc(it.element)}</span>` : ''}`;
     const field = b.kind === 'berridazketak'
       ? `<textarea id="${id}" rows="2" data-path="${p(i)}">${esc(ans[i] || '')}</textarea>`
-      : `<input type="text" id="${id}" data-path="${p(i)}" value="${esc(ans[i] || '')}" autocomplete="off">`;
+      : `<input type="text" id="${id}" data-path="${p(i)}"${b.kind === 'sinonimoak' ? ' placeholder="Sinonimoa edo esanahia"' : ''} value="${esc(ans[i] || '')}" autocomplete="off">`;
     return `<div class="item"><span class="l">${LETTERS[i]})</span><div class="stack"><label class="prompt" for="${id}">${prompt}</label>${field}</div></div>`;
   }).join('')}</div>`;
 }
@@ -662,18 +668,22 @@ function resA2(m, att, s) {
 function resA3(m, att, bi, n) {
   const b = m.a3[bi];
   const ans = att.ans.a3[bi];
-  const r = gradeA3(m, bi, ans, att.self.a3);
+  const r = gradeA3(m, bi, ans, att.self.a3, att);
   const rows = (b.kind === 'akatsak' || b.kind === 'eratorpena') ? ans : b.items;
   const fac = blockFactor(att);
   const okCount = r.items.filter((x) => x.state === 'ok').length;
   return secHtml(`2.1.${n} Hizkuntza · ${esc(blockTitle(b))}`, scoreSpan(r.pending ? null : r.pts * fac, 0.5 * fac), `
   ${b.kind === 'akatsak' ? `<p class="muted">Akats guztiak: ${b.pairs.map((p) => `${esc(p.wrong)} → <b>${esc(p.right[0])}</b>`).join(' · ')}</p>` : ''}
   ${b.kind === 'eratorpena' ? `<p class="muted">Aukerak: ${b.options.map((o) => `${esc(o.suffix)} (${esc(o.words.join(', '))})`).join(' · ')}</p>` : ''}
+  ${b.kind === 'eratorpena' && !att.noEx ? '<p class="muted small">Hitza eta atzizkia: 0,06. Asmatutako adibide bakoitza: 0,02, testuko hitza ondo badago. Banaketa hori webgunearena da; EHUk ez du zehazten.</p>' : ''}
   <div>${rows.map((row, i) => {
     const st = r.items[i];
     let body = '';
     if (b.kind === 'akatsak') body = `<span class="yours">${row.w || row.r ? `${esc(row.w)} → ${esc(row.r)}` : '<span class="muted">(hutsik)</span>'}</span>`;
-    else if (b.kind === 'eratorpena') body = `<span class="yours">${row.word || row.suf ? `${esc(row.word)} · ${esc(row.suf)}` : '<span class="muted">(hutsik)</span>'}</span>${st.reason ? `<span class="muted">${esc(st.reason)}</span>` : ''}`;
+    else if (b.kind === 'eratorpena') body = `<span class="yours">${row.word || row.suf ? `${esc(row.word)} · ${esc(row.suf)}` : '<span class="muted">(hutsik)</span>'}</span>${st.reason ? `<span class="muted">${esc(st.reason)}</span>` : ''}${st.ex && (row.ex1 || row.ex2) ? st.ex.map((x, j) => {
+      const e = row['ex' + (j + 1)];
+      return e ? `<span class="muted">${j + 1}. adibidea: <b>${esc(e)}</b> ${x.state === 'ok' ? '· ongi' : `· ${esc(x.reason)}`}${(x.state === 'bad' && !x.rep) || x.override ? ` <button class="linkbtn" data-act="ovr" data-k="a3.${bi}.e${i}${j}">${x.override ? 'Desegin' : 'Nirea ere zuzena da'}</button>` : ''}</span>` : '';
+    }).join('') : ''}`;
     else {
       const label = b.kind === 'sinonimoak' ? `<b>${esc(row.w)}</b>` : b.kind === 'definizioak' ? md(row.def) : esc(row.sentence) + (row.hint ? ` <span class="muted">(${esc(row.hint)})</span>` : '') + (row.element ? ` <span class="muted">· ${esc(row.element)}</span>` : '');
       body = `<span>${LETTERS[i]}) ${label}</span><span class="yours">${ans[i] ? esc(ans[i]) : '<span class="muted">(hutsik)</span>'}</span>`;
@@ -682,12 +692,14 @@ function resA3(m, att, bi, n) {
     }
     let act = '';
     const key = `a3.${bi}.${i}`;
-    if (b.kind === 'berridazketak' && st.state !== 'empty' && !st.reason) {
+    if (st.azal) {
+      act = `<div class="seg"><button data-act="self" data-k="${key}" data-v="true" aria-pressed="${!!st.self && st.state === 'ok'}">Azalpen egokia</button><button data-act="self" data-k="${key}" data-v="false" aria-pressed="${!!st.self && st.state === 'bad'}">Ez</button></div>`;
+    } else if (b.kind === 'berridazketak' && st.state !== 'empty' && !st.reason) {
       act = `<div class="seg"><button data-act="self" data-k="${key}" data-v="true" aria-pressed="${st.self && st.state === 'ok'}">Esanahi bera</button><button data-act="self" data-k="${key}" data-v="false" aria-pressed="${st.self && st.state === 'bad'}">Ez</button></div>`;
     } else if (b.kind !== 'berridazketak' && (st.state === 'bad' || st.override)) {
       act = `<button class="linkbtn" data-act="ovr" data-k="${key}">${st.override ? 'Desegin' : 'Nirea ere zuzena da'}</button>`;
     }
-    return `<div class="res">${markOf(st.state === 'empty' ? 'bad' : st.state)}<div class="body">${body}${act}</div><span class="pt">${st.state === 'ok' ? fmt(0.1 * fac) : ''}</span></div>`;
+    return `<div class="res">${markOf(st.state === 'empty' ? 'bad' : st.state)}<div class="body">${body}${act}</div><span class="pt">${st.pt ? fmt(st.pt * fac) : ''}</span></div>`;
   }).join('')}</div>
   ${b.kind !== 'berridazketak' ? `<p class="muted small">«Nirea ere zuzena da»: zuzentzaileek zerrendan ez dauden sinonimo edo forma zuzenak ere onartzen dituzte. Erabili zintzotasunez.${okCount > 5 ? ' Gehienez 5 item zenbatzen dira.' : ''}</p>` : ''}`);
 }
@@ -736,6 +748,7 @@ function resOpen(m, att, s, id) {
   const n = countWords(text);
   const f = [...BANKS.ikasi.gizartea, ...BANKS.ikasi.literatura].find((x) => x.galderak.includes(q.id));
   return secHtml(`${name} · ${esc(q.izenburua)}`, scoreSpan(v, max), `
+    ${q.testua ? `<details class="more"><summary>Ikusi testua</summary><blockquote style="white-space:pre-line">${esc(q.testua)}</blockquote></details>` : ''}
     <p class="prompt">${esc(q.galdera)}</p>
     <p class="muted num">${n} hitz (eskatutakoa: ${lo}-${hi})</p>
     ${f ? `<a class="linkbtn" href="#/ikasi/${f.id}" style="align-self:flex-start">Ikasi gai hau: ${esc(f.izenburua)}</a>` : ''}
@@ -758,7 +771,7 @@ function practiceHtml(q) {
 }
 
 const LEARN = [['idazlana', '1.2 Idazlana'], ['gizartea', '2.2 Gizartea'], ['literatura', '3. Literatura']];
-const findQ = (qid) => [...BANKS.gizartea, ...BANKS.literatura.gaitegia, ...BANKS.literatura.irakurgaiak].find((q) => q.id === qid);
+const findQ = (qid) => [...BANKS.gizartea, ...BANKS.literatura.gaitegia, ...BANKS.literatura.testuak, ...BANKS.literatura.irakurgaiak].find((q) => q.id === qid);
 
 function viewLearn(id) {
   const L = LEARN.flatMap(([k]) => BANKS.ikasi[k]);

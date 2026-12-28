@@ -73,11 +73,11 @@ c) Mugikorrik ez bagenu, gehiago ____. (pentsatu · baldintza, guk)
 d) Leihotik begira egonda, zuk ere ideia berriak ____. (izan · ahalera, zuk)
 e) Psikologoek gurasoei aholku hau ____. (eman · orainaldia)
 
-**A.3.3 Definizioak** (0,5 puntu). Eman testuko hitz hauen sinonimo edo baliokide bana.
+**A.3.3 Definizioak** (0,5 puntu). Eman testuko hitz hauen sinonimo bana, edo azaldu haien esanahia zure hitzekin.
 
 a) eskura · b) atsedenaldi · c) aitortu · d) tarte · e) jasan
 
-**A.3.4 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+**A.3.4 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia. Ondoren, asmatu bina adibide gehiago, atzizki bera erabiliz.
 
 **A.3.5 Definizioak** (0,5 puntu). Aurkitu testuan definizio hauei dagozkien hitzak.
 

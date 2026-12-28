@@ -38,7 +38,7 @@ d) Zer neurri hartu dituzte hiri batzuek, eta zer lortu dute?
 
 > Udan, turista asko etortzen dira gure herrira, itxasoa eta mendia ezagutzeko. Turistak dirua uzten dute dendetan, eta aurten bost hotel berriak ireki dituzte. Hala ere, jaietan jende gehiegi zeuden kaleetan. Zergaitik ez du udalak neurririk hartzen? Gaztek ezin dute herrian etxebizitzarik aurkitu.
 
-**A.3.2 Sinonimoak** (0,5 puntu). Eman sinonimo bana, testuko esanahiaren arabera.
+**A.3.2 Sinonimoak** (0,5 puntu). Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.
 
 a) arrotz · b) nabari · c) sakon · d) ordezkatu · e) mugatu
 

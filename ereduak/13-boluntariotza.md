@@ -38,7 +38,7 @@ d) Zein kritika jasotzen ditu boluntariotzak?
 
 > Larunbatean, hogei boluntariok hondartza garbitu genuen. Lana haundia izan zen: ehun kilo zabor bildu genuen, gehienak plastikozkoak. Jende askok galdetu zigun zergaitik egiten genuen hori doan. Guk erantzun genion ingurumena guztion ardura dala. Hurrengo larunbatean berriz elkartuko gara, eta gonbidatuak zaudete.
 
-**A.3.2 Sinonimoak** (0,5 puntu). Eman sinonimo bana, testuko esanahiaren arabera.
+**A.3.2 Sinonimoak** (0,5 puntu). Eman sinonimo bana, edo azaldu hitz bakoitzaren esanahia zure hitzekin, testuaren arabera.
 
 a) sailkatu · b) uzta · c) ohartarazi · d) ordezkatu · e) debalde
 
