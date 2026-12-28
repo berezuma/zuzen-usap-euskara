@@ -182,6 +182,8 @@ function viewLegal() {
   </main>${siteFoot()}`;
 }
 
+// 2027ko agiriak argitaratzen dituen EHUren orria
+const EHU_UPDATES = 'https://www.ehu.eus/eu/web/unibertsitaterako-sarbidea/sarbide-probak/2027ko-usapeko-materien-informazioa-eguneraketak';
 // tresnak erabiltzen dituen agiri ofizialak; aldatzen badira, eguneratu hemen eta grading.js-en
 const SOURCES = [
   { title: 'Gida orokorra: USaP, Euskara eta literatura II (bertsio eguneratua)', org: 'EHU', date: '2026ko urria', use: 'Azterketaren egitura eta puntuak, hitz-mugak, zuzentasun-irizpideak, eta Gizartea eta Literatura ataletako gaitegia.' },
@@ -200,6 +202,7 @@ function viewSources() {
     <ul class="sources" aria-label="Dokumentu ofizialak">${SOURCES.map((d) => `
       <li><p class="src-t">${d.title}</p><p class="src-m">${d.org}, ${d.date}. ${d.use}</p></li>`).join('')}
     </ul>
+    <p>2027ko azterketari buruzko lehen lau agiriak EHUren orri honetatik hartu dira: <a href="${EHU_UPDATES}" rel="noopener">2027ko USaPeko materien informazioa: eguneraketak</a> (L02, Euskara eta Literatura II).</p>
 
     <section class="stack"><h2>Aplikazioaren erabakiak</h2>
       <p>Dokumentuek zehazten ez dutena guk erabaki dugu: errubrikako errenkadak nola batzen diren (atal bakoitzeko batezbestekoa, gertuen dagoen mailara eramanda), 1.1 ataleko puntuen banaketa eredu batzuetan, eta 90 minutuko iraupena. Gidaren arabera, ulermeneko galdera-moten konbinazioa aldakorra izango da; horregatik, eredu batzuek galderak eta laburpena dituzte (EHUren ereduan bezala, 1 + 1 puntu; batzuetan, galderak test gisa, 2025ean bezala), beste batzuek galderak eta gaia (1,5 + 0,5), beste batzuek gaia eta laburpena (0,5 + 1,5), eta bost eredutan lehen eta bigarren mailako ideien eskema dago, gaiarekin (1,5 + 0,5) edo laburpenarekin (1 + 1).</p></section>
