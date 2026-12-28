@@ -185,11 +185,12 @@ function viewLegal() {
 // 2027ko agiriak argitaratzen dituen EHUren orria
 const EHU_UPDATES = 'https://www.ehu.eus/eu/web/unibertsitaterako-sarbidea/sarbide-probak/2027ko-usapeko-materien-informazioa-eguneraketak';
 // tresnak erabiltzen dituen agiri ofizialak; aldatzen badira, eguneratu hemen eta grading.js-en
+const EHU_DOCS = 'https://www.ehu.eus/documents/d/unibertsitaterako-sarbidea/';
 const SOURCES = [
-  { title: 'Gida orokorra: USaP, Euskara eta literatura II (bertsio eguneratua)', org: 'EHU', date: '2026ko urria', use: 'Azterketaren egitura eta puntuak, hitz-mugak, zuzentasun-irizpideak, eta Gizartea eta Literatura ataletako gaitegia.' },
-  { title: 'USaP, Euskara eta literatura II: azterketa-eredua (2027)', org: 'EHU', date: '2026ko urria', use: 'Atal bakoitzaren itxura, 1.1 eta 2.1 ataletako ariketak eta puntuak, eta A eta B aukeren banaketa 2.1, 2.2 eta 3. ataletan.' },
-  { title: 'USaP, Euskara eta literatura II: idazlana zuzentzeko irizpideak eta errubrika', org: 'EHU', date: '2026ko urria', use: 'Idazlanaren autoebaluazioa eta hitz-kopuruagatiko kenketak.' },
-  { title: 'USaP, Euskara eta literatura II: testu-generoak lantzeko irizpide eta iradokizunak', org: 'EHU', date: '2026ko urria', use: 'Sei testu-generoak, haien derrigorrezko elementuak eta Ikasi ataleko idazlan-fitxak.' },
+  { title: 'Gida orokorra: USaP, Euskara eta literatura II (bertsio eguneratua)', file: 'gida_orokorra_bertsio_eguneratua_usap_euskara-eta-literatura-ii_2026_10', org: 'EHU', date: '2026ko urria', use: 'Azterketaren egitura eta puntuak, hitz-mugak, zuzentasun-irizpideak, eta Gizartea eta Literatura ataletako gaitegia.' },
+  { title: 'USaP, Euskara eta literatura II: azterketa-eredua (2027)', file: 'usap_euskara-eta-literatura_ii_eredua', org: 'EHU', date: '2026ko urria', use: 'Atal bakoitzaren itxura, 1.1 eta 2.1 ataletako ariketak eta puntuak, eta A eta B aukeren banaketa 2.1, 2.2 eta 3. ataletan.' },
+  { title: 'USaP, Euskara eta literatura II: idazlana zuzentzeko irizpideak eta errubrika', file: 'usap_euskara-eta-literatura-ii_idazlana-zuzentzeko-errubrika', org: 'EHU', date: '2026ko urria', use: 'Idazlanaren autoebaluazioa eta hitz-kopuruagatiko kenketak.' },
+  { title: 'USaP, Euskara eta literatura II: testu-generoak lantzeko irizpide eta iradokizunak', file: 'testu_generoak_lantzeko_irizpideak_usap_euskara', org: 'EHU', date: '2026ko urria', use: 'Sei testu-generoak, haien derrigorrezko elementuak eta Ikasi ataleko idazlan-fitxak.' },
   { title: '2025 eta 2026ko azterketak eta zuzentzeko eta kalifikatzeko irizpideak (ohiko eta ez-ohiko deialdiak)', org: 'EHU', date: '2025–2026', use: '1.1 eta 2.1 ataletako ariketa-motak.' },
 ];
 
@@ -200,7 +201,7 @@ function viewSources() {
     <p class="lead-p">USaPeuskara Batxilergoko ikasleei Euskara eta Literatura II azterketa prestatzen laguntzeko doako tresna bat da. Edukiak eta ariketak argitaratutako dokumentu ofizial hauetan oinarritzen dira:</p>
 
     <ul class="sources" aria-label="Dokumentu ofizialak">${SOURCES.map((d) => `
-      <li><p class="src-t">${d.title}</p><p class="src-m">${d.org}, ${d.date}. ${d.use}</p></li>`).join('')}
+      <li><p class="src-t">${d.file ? `<a href="${EHU_DOCS}${d.file}" rel="noopener">${d.title}</a> (PDF)` : d.title}</p><p class="src-m">${d.org}, ${d.date}. ${d.use}</p></li>`).join('')}
     </ul>
     <p>2027ko azterketari buruzko lehen lau agiriak EHUren orri honetatik hartu dira: <a href="${EHU_UPDATES}" rel="noopener">2027ko USaPeko materien informazioa: eguneraketak</a> (L02, Euskara eta Literatura II).</p>
 
