@@ -30,7 +30,10 @@ export const blockFactor = (att) => (att?.legacy ? 1.5 : 1);
 /** 1.1: gidaren arabera, galdera-moten konbinazioa aldakorra da. Eredu-mota bakoitzak bi ariketa ditu (galderak, gaia, laburpena).
  *  Saiakera zaharrek hirurak zituzten. tools/build-seo.py-n kopia bat dago. */
 export const COMBOS = { X: { q: 1, lab: 1 }, Y: { q: 1.5, gaia: 0.5 }, Z: { gaia: 0.5, lab: 1.5 }, W: { q: 1, lab: 1 } };
-export const parts11 = (m, att) => (att?.legacy ? { q: 1, gaia: 0.5, lab: 0.5 } : COMBOS[m.mota]);
+/** Ideien eskema duten ereduetan (m.a2.eskema), eskemak ordezkatzen du laburpena (Z) edo testa (W). */
+export const COMBOS_ESK = { Z: { gaia: 0.5, esk: 1.5 }, W: { esk: 1, lab: 1 } };
+export const parts11 = (m, att) => (att?.legacy ? { q: 1, gaia: 0.5, lab: 0.5 }
+  : m.a2.eskema && !att?.noEsk ? COMBOS_ESK[m.mota] : COMBOS[m.mota]);
 
 /** Galdera irekiak: erantzunaren gakoa, puntuak eta hitz-kopurua. */
 export const OPEN = {
@@ -299,6 +302,7 @@ export function score(m, att, banks) {
     if (P.q && m.a1.type === 'test') pts += m.a1.questions.filter((q, i) => a.a1[i] === q.correct).length * (P.q / n);
     else if (P.q) m.a1.questions.forEach((q, i) => add(a.a1[i], s.a1?.[i], (P.q / n) * 2)); // autoebaluazioa: 0,5 = zuzena
     if (P.gaia) add(a.a2.gaia, s.gaia);
+    if (P.esk) add(a.a2.esk, s.esk, P.esk);
     if (P.lab) add(a.a2.lab, s.lab, P.lab);
     out.parts.s11 = { pts, mode: P.q && m.a1.type === 'test' ? 'mixed' : 'self', pending: pend };
   }
@@ -338,7 +342,7 @@ export const emptyBlock = (b) => {
 export function emptyAnswers(m) {
   return {
     a1: {},
-    a2: { gaia: '', lab: '' },
+    a2: { gaia: '', lab: '', esk: '' },
     a3: m.a3.map(emptyBlock),
     b1: { text: '' },
     ch21: null, chs22: null, chs3: null, ts22: '', ts31: '', ts32: '',
@@ -350,13 +354,15 @@ const OLD_GENRES = { X: ['Iritzi-artikulua', 'Mezu elektronikoa'], Y: ['Iritzi-a
 const OLD_EXC = { '06B': 'Hitzaldia', '11B': 'Dekalogoa' };
 
 /** Saiakera zaharrak egitura berrira egokitu, erantzunik galdu gabe. */
-export const ATT_VERSION = 3;
+export const ATT_VERSION = 4;
 export function migrate(m, att) {
   const a = att.ans, s = att.self || (att.self = {});
   if (!SECTIONS.some((x) => x.id === att.section)) att.section = 's11';
   // erantzunak dituzten saiakera zaharrek lehengo 1.1 eta 2.1 banaketari eusten diote, ezer ez desagertzeko
+  const filled = (v) => (v && typeof v === 'object' ? Object.values(v).some(filled) : !!norm(v));
+  // 3. bertsioan ez zegoen ideien eskemarik: hasitakoek ez dute jasotzen
+  if (att.v === 3 && !att.legacy && (att.finished || filled(a.a1) || filled(a.a2))) att.noEsk = true;
   if ((att.v || 1) < 3) {
-    const filled = (v) => (v && typeof v === 'object' ? Object.values(v).some(filled) : !!norm(v));
     if (att.finished || filled(a.a1) || filled(a.a2) || filled(a.a3)) att.legacy = true;
   }
   if ((att.v || 1) < 2) {
@@ -374,6 +380,7 @@ export function migrate(m, att) {
   att.v = ATT_VERSION;
   m.a3.forEach((b, i) => { if (!a.a3[i]) a.a3[i] = emptyBlock(b); });
   for (const k of ['ch21', 'chs22', 'chs3']) if (a[k] === undefined) a[k] = null;
+  if (a.a2.esk === undefined) a.a2.esk = '';
   for (const k of ['ts22', 'ts31', 'ts32']) if (a[k] === undefined) a[k] = '';
   return att;
 }

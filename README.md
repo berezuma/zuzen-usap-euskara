@@ -10,7 +10,7 @@ USaPeko Euskara eta Literatura II azterketa simulatzeko web aplikazio estatikoa.
 - `data/ereduak.json`: ereduak, `../ereduak/*.md` fitxategietatik sortuak
 - `data/gizartea.json`, `data/literatura.json`, `data/ikasi.json`: galdera-bankuak eta Ikasi fitxak (sei testu-generoak barne)
 - `tools/build-data.py`: Markdown → JSON bihurgailua
-- `tools/build-seo.py`: `ereduak/` orri estatikoak (inprimatzekoak), `sitemap.xml` eta `robots.txt`. `picks()` eta `COMBOS` `grading.js`-koen kopiak dira: aldatzekotan, biak batera
+- `tools/build-seo.py`: `ereduak/` orri estatikoak (inprimatzekoak), `sitemap.xml` eta `robots.txt`. `picks()`, `COMBOS` eta `COMBOS_ESK` `grading.js`-koen kopiak dira: aldatzekotan, biak batera
 
 ## Ereduak aldatzeko
 

@@ -65,7 +65,15 @@ def parse_a2(head, key):
     ctx = re.search(r"\*\*Testuingurua:\*\* (.+)", sec).group(1).strip()
     gaia = re.search(r"\*\*A\.2\.1 Gaia:\*\* (.+)", key).group(1).strip()
     lab = between(key, "**A.2.2 Eredu-laburpena:**\n", "\n\n").strip()
-    return {"context": ctx, "gaia": gaia, "laburpena": lab}
+    out = {"context": ctx, "gaia": gaia, "laburpena": lab}
+    if "**A.2.3 Eskema:**\n" in key:  # aukerakoa: lehen eta bigarren mailako ideiak
+        out["eskema"] = []
+        for line in between(key, "**A.2.3 Eskema:**\n", "\n\n").split("\n"):
+            if re.match(r"\d+\. ", line):
+                out["eskema"].append({"t": line.split(". ", 1)[1].strip(), "sub": []})
+            else:
+                out["eskema"][-1]["sub"].append(line.strip()[2:])
+    return out
 
 
 def a3_blocks(head):
