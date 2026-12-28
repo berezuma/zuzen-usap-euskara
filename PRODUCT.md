@@ -21,16 +21,16 @@ Zuzentzaileak berak kentzen dituen puntuak erakusten ditu, idazten ari zaren bit
 ## Operating Context
 
 - USaPeko azterketa paperean egiten da, boligrafo urdinez; zuzentzaileak gorriz zuzentzen du. Ikasleek objektu hori ezagutzen dute.
-- 90 minutu; atal batzuetan bi galderatik bat aukeratu behar da.
-- Iturriak: EHUren 2025 eta 2026ko zuzenketa-irizpideak eta ebazpenak, eta 2027ko azterketa-ereduaren argibideak (2025eko azaroa). PDFak proiektuaren erroan daude.
+- 90 minutu; 2.1, 2.2 eta 3. ataletan A edo B aukeratu behar da, eta idazlanak genero bakarra du, aukerarik gabe. 2.1eko aukera bakoitzak hiru ariketa ditu (3 × 0,5), eta 1.1 atalak bi ariketa (galderak, gaia eta laburpena konbinatuta, ereduaren arabera).
+- Iturriak: EHUren gida orokor eguneratua (2026ko urria), 2027ko azterketa-eredua, idazlana zuzentzeko errubrika eta testu-generoen irizpideak (PDFak `eguneraketa/` karpetan), eta 2025 eta 2026ko azterketak eta ebazpenak (PDFak proiektuaren erroan). PDFak ez dira biltegian argitaratzen.
 
 ## Capabilities and Constraints
 
-- Simulazioa (5 atal, kronometroa, erantzunak automatikoki gordeta), emaitzak eta autoebaluazioa, gimnasioa (2.1eko itemak banan-banan) eta Ikasi (2.2 Gizartea eta 3. Literatura fitxak).
+- Simulazioa (5 atal, kronometroa, erantzunak automatikoki gordeta), emaitzak eta autoebaluazioa, gimnasioa (2.1eko itemak banan-banan) eta Ikasi (1.2 Idazlana, 2.2 Gizartea eta 3. Literatura fitxak).
 - Web estatikoa: HTML, CSS eta JavaScript modulu hutsak, build urratsik gabe. GitHub Pages-en argitaratzen da (`gh-pages` adarra, `app/` karpeta).
 - Ez dago zerbitzaririk, konturik ez adimen artifizialik: dena `localStorage`-n (`zuzen:` aurrizkia, bateragarritasunagatik).
 - DBEO: ez da datu pertsonalik biltzen; ez dago cookierik ez hirugarrenen baliabiderik (letra-motak eta `count.js` zerbitzari propiotik). Bisitak modu anonimoan zenbatzen dira GoatCounter-ekin (cookierik gabe, inoiz ez erantzunik); edozein datu berri bidali aurretik, eguneratu pribatutasun-politika. Pribatutasun-politika eta lege-oharra aplikazioaren barruan daude, eta erabiltzaileak bere datuak ezaba ditzake.
-- Nota **orientagarria** da, ez ofiziala. 2027ko idazlanaren hitz-muga eta kenketak ez daude oraindik berretsita.
+- Nota **orientagarria** da, ez ofiziala. Errubrikako errenkadak batzeko modua (ataleko batezbestekoa) eta 1.1 ataleko puntuen banaketa eredu batzuetan aplikazioaren erabakiak dira, eta Iturriak orrian esaten da.
 - Terminologia: atalak 1.1 Ulermena, 1.2 Idazlana, 2.1 Hizkuntza, 2.2 Gizartea, 3 Literatura. Ereduak 01–20. Interfaze osoa euskaraz.
 
 ## Brand Commitments

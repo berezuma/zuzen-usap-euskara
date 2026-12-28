@@ -1,6 +1,7 @@
 import {
   SECTIONS, RUBRIC, PENALTY_BANDS, norm, countWords, fmt, round, loose, synonym, exact, wordPenalty, conventions,
-  usedConnectors, copiedChunk, bandFor, textNormOf, gradeA3, score, emptyAnswers, picks, keyScore,
+  usedConnectors, copiedChunk, textNormOf, gradeA3, score, emptyAnswers, picks, keyScore,
+  ESSAY, CONV_PENALTY, OPEN, ATT_VERSION, blocksOf, blockFactor, parts11, openQuestion, migrate,
 } from './grading.js';
 
 const EXAM_MS = 90 * 60 * 1000;
@@ -43,7 +44,7 @@ function track(path, event = false) {
   try { window.goatcounter?.count?.({ path, title: event ? path : document.title, event }); } catch {}
 }
 
-function newAtt(m) { track(`azterketa-hasi/${m.id}`, true); const a = { id: m.id, started: Date.now(), elapsed: 0, section: 's11', finished: false, ans: emptyAnswers(m), self: {} }; saveAtt(a); return a; }
+function newAtt(m) { track(`azterketa-hasi/${m.id}`, true); const a = { id: m.id, v: ATT_VERSION, started: Date.now(), elapsed: 0, section: 's11', finished: false, ans: emptyAnswers(m), self: {} }; saveAtt(a); return a; }
 
 function setPath(obj, path, val) {
   const keys = path.split('.');
@@ -91,6 +92,7 @@ const EMAIL = 'info@berezuma.com';
 const SITE = 'usapeuskara.berezuma.com';
 const AUTHOR = 'Beñat Erezuma';
 const UPDATED = '2026ko urriaren 29a';
+const SOURCES_UPDATED = '2026ko abenduaren 28a';
 
 function siteFoot() {
   return `<footer class="site-foot"><div class="in">
@@ -103,7 +105,7 @@ function siteFoot() {
       <a href="mailto:${EMAIL}">${EMAIL}</a>
     </nav>
     <div class="foot-notes">
-      <p>Beñat Erezumaren doako proiektu pertsonala, EHUrekin lotura ofizialik gabea. Irizpideak: EHUren 2025 eta 2026ko zuzenketa-irizpideak, eta 2027ko azterketa-ereduaren argibideak (2025eko azaroa); ikusi <a href="#/iturriak">iturriak</a>. Nota orientagarria da, ez ofiziala.</p>
+      <p>Beñat Erezumaren doako proiektu pertsonala, EHUrekin lotura ofizialik gabea. Irizpideak: EHUren 2027ko azterketarako gida (2026ko urria), azterketa-eredua, idazlanaren errubrika eta testu-generoen irizpideak; ikusi <a href="#/iturriak">iturriak</a>. Nota orientagarria da, ez ofiziala.</p>
       <p>Ez dago cookierik ez konturik: zure erantzunak gailu honetan bakarrik gordetzen dira. Bisitak modu anonimoan zenbatzen dira, inor identifikatu gabe.</p>
     </div>
   </div></footer>`;
@@ -179,19 +181,25 @@ function viewLegal() {
 
 // tresnak erabiltzen dituen agiri ofizialak; aldatzen badira, eguneratu hemen eta grading.js-en
 const SOURCES = [
-  { title: 'USaP – Euskara eta literatura II irakasgairako argibideak', org: 'EHU', date: '2025' },
-  { title: '2025 eta 2026ko azterketak eta zuzentzeko eta kalifikatzeko irizpideak (ohiko eta ez-ohiko deialdiak)', org: 'EHU', date: '2025–2026' },
+  { title: 'Gida orokorra: USaP, Euskara eta literatura II (bertsio eguneratua)', org: 'EHU', date: '2026ko urria', use: 'Azterketaren egitura eta puntuak, hitz-mugak, zuzentasun-irizpideak, eta Gizartea eta Literatura ataletako gaitegia.' },
+  { title: 'USaP, Euskara eta literatura II: azterketa-eredua (2027)', org: 'EHU', date: '2026ko urria', use: 'Atal bakoitzaren itxura, 1.1 eta 2.1 ataletako ariketak eta puntuak, eta A eta B aukeren banaketa 2.1, 2.2 eta 3. ataletan.' },
+  { title: 'USaP, Euskara eta literatura II: idazlana zuzentzeko irizpideak eta errubrika', org: 'EHU', date: '2026ko urria', use: 'Idazlanaren autoebaluazioa eta hitz-kopuruagatiko kenketak.' },
+  { title: 'USaP, Euskara eta literatura II: testu-generoak lantzeko irizpide eta iradokizunak', org: 'EHU', date: '2026ko urria', use: 'Sei testu-generoak, haien derrigorrezko elementuak eta Ikasi ataleko idazlan-fitxak.' },
+  { title: '2025 eta 2026ko azterketak eta zuzentzeko eta kalifikatzeko irizpideak (ohiko eta ez-ohiko deialdiak)', org: 'EHU', date: '2025–2026', use: '1.1 eta 2.1 ataletako ariketa-motak.' },
 ];
 
 function viewSources() {
   app.innerHTML = `${top()}
   <main class="wrap narrow legal">
-    <div class="page-h"><h1>Iturriak eta irizpideak</h1><p>Azken berrikuspena: ${UPDATED}.</p></div>
+    <div class="page-h"><h1>Iturriak eta irizpideak</h1><p>Azken berrikuspena: ${SOURCES_UPDATED}.</p></div>
     <p class="lead-p">USaPeuskara Batxilergoko ikasleei Euskara eta Literatura II azterketa prestatzen laguntzeko doako tresna bat da. Edukiak eta ariketak argitaratutako dokumentu ofizial hauetan oinarritzen dira:</p>
 
     <ul class="sources" aria-label="Dokumentu ofizialak">${SOURCES.map((d) => `
-      <li><p class="src-t">${d.title}</p><p class="src-m">${d.org}, ${d.date}</p></li>`).join('')}
+      <li><p class="src-t">${d.title}</p><p class="src-m">${d.org}, ${d.date}. ${d.use}</p></li>`).join('')}
     </ul>
+
+    <section class="stack"><h2>Aplikazioaren erabakiak</h2>
+      <p>Dokumentuek zehazten ez dutena guk erabaki dugu: errubrikako errenkadak nola batzen diren (atal bakoitzeko batezbestekoa, gertuen dagoen mailara eramanda), 1.1 ataleko puntuen banaketa eredu batzuetan, eta 90 minutuko iraupena. Gidaren arabera, ulermeneko galdera-moten konbinazioa aldakorra izango da; horregatik, eredu batzuek galderak eta laburpena dituzte (EHUren ereduan bezala, 1 + 1 puntu; batzuetan, galderak test gisa, 2025ean bezala), beste batzuek galderak eta gaia (1,5 + 0,5), eta besteek gaia eta laburpena (0,5 + 1,5).</p></section>
 
     <section class="stack">
       <p>Gaitegia edo azterketaren eredua aldatzen bada, tresna dokumentu ofizial berrietara egokituko da ahalik eta lasterren.</p>
@@ -225,8 +233,9 @@ function reveal(first) {
 const DEMO_WORDS = 142;
 function demoHtml(n) {
   const wp = wordPenalty(n);
+  const over = n > ESSAY.max;
   return `<div class="verdict"><span class="ring ${wp ? '' : 'zero'}" id="demo-ring">${ringSvg}<span>${wp ? '−' + fmt(wp) : '0'}</span></span>
-    <p>${wp ? `${n} hitzekin, <b>${fmt(wp)} puntu</b> kentzen dira, idazlana ona izanda ere.` : `${n} hitzekin ez dago kenketarik. Hortik behera hasten dira.`}</p></div>
+    <p>${wp ? `${n} hitzekin, <b>${fmt(wp)} puntu</b> kentzen dira, idazlana ona izanda ere.` : over ? `${n} hitzekin ez dago kenketarik, baina ${ESSAY.max}etik gorakoa ez da zuzentzen (esaldi bat amaitzeko tartea izan ezik).` : `${n} hitzekin ez dago kenketarik: ${ESSAY.min}-${ESSAY.max} hitz eskatzen dira.`}</p></div>
     <div class="bands" aria-label="Hitz-kopuruagatiko kenketak">${PENALTY_BANDS.map(([r, pen]) => `<div class="${pen === wp ? `on ${pen === 0 ? 'ok' : ''}` : ''}"><span>${r}</span><b>${pen ? '−' + fmt(pen) : '0'}</b></div>`).join('')}</div>`;
 }
 
@@ -250,7 +259,7 @@ function viewHome() {
       </ol>
       <div class="folder front" style="--i:5">
         <div class="body">
-          <div><h2>${esc(next.title)}</h2><p>${parseInt(next.num, 10)}. eredua · ${esc(next.base)} egitura · ${nextAtt ? 'erdizka utzi duzu, jarraitu nahi duzunean' : 'zure erantzunak gailu honetan gordetzen dira'}</p></div>
+          <div><h2>${esc(next.title)}</h2><p>${parseInt(next.num, 10)}. eredua · 2027ko egitura · ${nextAtt ? 'erdizka utzi duzu, jarraitu nahi duzunean' : 'zure erantzunak gailu honetan gordetzen dira'}</p></div>
           <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center"><a class="btn primary" href="#/azterketa/${next.id}">${nextAtt ? 'Jarraitu azterketa' : 'Hasi azterketa'}</a>
           <a class="btn ghost" href="${printUrl(next)}">Inprimatu</a></div>
         </div>
@@ -262,19 +271,19 @@ function viewHome() {
       <div class="intro reveal">
         <h2 id="eyes-h">Zuzentzailearen begiekin</h2>
         <p>Zuzentzaileek arau zehatzak dituzte, eta ikasle askok azterketa-egunean ezagutzen dituzte lehen aldiz. Mugitu idazlanaren hitz-kopurua eta ikusi zer gertatzen den.</p>
-        <a class="linkbtn" href="#/ikasi">Ikasi 2027ko eduki berriak</a>
+        <a class="linkbtn" href="#/ikasi">Ikasi idazlanaren sei generoak eta eduki berriak</a>
       </div>
       <div class="slip reveal" style="--i:1">
         <div class="dial"><label for="demo-words">1.2 Idazlana <output id="demo-out" for="demo-words">${DEMO_WORDS} hitz</output></label>
-          <input type="range" id="demo-words" min="110" max="170" step="1" value="${DEMO_WORDS}"></div>
+          <input type="range" id="demo-words" min="100" max="190" step="1" value="${DEMO_WORDS}"></div>
         <div id="demo" aria-live="polite">${demoHtml(DEMO_WORDS)}</div>
-        <p class="small muted">2025–2026ko araua, 4 puntutan. 2027ko muga ez dago oraindik berretsita.</p>
+        <p class="small muted">2027ko azterketarako irizpide ofizialak. Idazlanak 2 puntu balio ditu.</p>
         <h3>Beste arau batzuk</h3>
         <div class="lines">
-          <div class="leader"><span>2.1, 2.2 eta 3: bi galderatik bat</span><span>bakarra erantzun</span></div>
-          <div class="leader"><span>Eskatutakoa ez den generoa</span><span class="minus">0 puntu</span></div>
+          <div class="leader"><span>2.1, 2.2 eta 3: A edo B aukera</span><span>bakarra erantzun</span></div>
+          <div class="leader"><span>Generoaren derrigorrezko elementuak falta (izenburua, sinadura…)</span><span class="minus">−${fmt(CONV_PENALTY)}</span></div>
           <div class="leader"><span>Akats ortografikoa (lehena doan)</span><span class="minus">−0,25</span></div>
-          <div class="leader"><span>Laburpena, 60. hitzetik aurrera</span><span class="minus">ez da irakurtzen</span></div>
+          <div class="leader"><span>Laburpena (50-60 hitz), 60.etik aurrera</span><span class="minus">ez da irakurtzen</span></div>
           <div class="leader total"><span>Azterketa osoa</span><span>10 puntu · 90 min</span></div>
         </div>
       </div>
@@ -292,7 +301,7 @@ function viewHome() {
       <ol class="index reveal" style="--i:1">
         ${list.map((m) => { const st = statusOf(m); return `<li><a href="${st.href}">
           <span class="t">${esc(m.title)}</span>
-          <span class="meta">${parseInt(m.num, 10)}. eredua · ${esc(m.base)} · ${m.a1.type === 'test' ? 'testa' : 'galdera irekiak'}</span>
+          <span class="meta">${parseInt(m.num, 10)}. eredua · ${combo11(m)}</span>
           <span class="st chip ${st.cls}">${esc(st.label)}</span></a></li>`; }).join('')}
       </ol>
     </section>
@@ -314,14 +323,14 @@ function viewExam(m) {
   let att = getAtt(m.id);
   if (att && att.finished) { location.hash = `#/emaitza/${m.id}`; return; }
   if (!att) att = newAtt(m);
-  fixAtt(att);
+  migrate(m, att);
   const sec = att.section;
   const showReading = sec === 's11' || sec === 's21';
   const left0 = EXAM_MS - att.elapsed;
   app.innerHTML = `
   <div class="xbar"><div class="in">
     <a class="close" href="#/" aria-label="Itxi (zure erantzunak gordeta geratzen dira)">${icon.close}</a>
-    <div class="title"><h1>${esc(m.title)}</h1><span>${parseInt(m.num, 10)}. eredua · ${esc(m.base)} egitura · erantzunak automatikoki gordetzen dira</span></div>
+    <div class="title"><h1>${esc(m.title)}</h1><span>${parseInt(m.num, 10)}. eredua · 2027ko egitura · erantzunak automatikoki gordetzen dira</span></div>
     <div class="tabs" role="tablist" aria-label="Azterketaren atalak">
       ${SECTIONS.map((s) => `<button role="tab" data-act="sec" data-v="${s.id}" aria-selected="${s.id === sec}" class="${hasAnswers(att, s.id) && s.id !== sec ? 'done' : ''}">${s.label}<small>${fmt(s.max)} p</small></button>`).join('')}
     </div>
@@ -362,12 +371,8 @@ function timerAlert(text) {
 }
 let currentAtt = null;
 
-// 2025–2026ko egiturako saiakerak egitura berrira egokitu
-function fixAtt(att) {
-  if (!SECTIONS.some((x) => x.id === att.section)) att.section = 's11';
-  for (const k of ['ch21', 'ch22', 'ch3']) if (att.ans[k] === undefined) att.ans[k] = null;
-  for (const k of ['ts22', 'ts3']) if (att.ans[k] === undefined) att.ans[k] = '';
-}
+// 1.1 atalaren konbinazioa, hitzez
+const combo11 = (m) => { const P = parts11(m); return [P.q && (m.a1.type === 'test' ? 'testa' : 'galderak'), P.gaia && 'gaia', P.lab && 'laburpena'].filter(Boolean).join(' eta '); };
 
 function hasAnswers(att, id) {
   const a = att.ans;
@@ -375,6 +380,7 @@ function hasAnswers(att, id) {
   if (id === 's11') return f(a.a1) || f(a.a2);
   if (id === 's12') return !!norm(a.b1.text);
   if (id === 's21') return a.ch21 === 0 || a.ch21 === 1;
+  if (id === 's3') return !!(norm(a.ts31) || norm(a.ts32));
   return !!norm(a['t' + id]);
 }
 
@@ -394,15 +400,17 @@ function sectionHtml(m, att, sec) {
       : `<button class="btn accent" data-act="finish">${ui.confirm === 'finish' ? 'Ziur? Bai, amaitu eta zuzendu' : 'Amaitu eta zuzendu'}</button>`}
   </div>`;
   let body = '';
-  if (sec === 's11') {
+  const P = parts11(m, att);
+  if (sec === 's11' && P.q) {
+    const each = `${fmt(P.q)} p · ${fmt3(P.q / m.a1.questions.length)} galderako`;
     if (m.a1.type === 'test') {
-      body = `<div class="q">${qhead('1.1 Ulermenari buruzko galderak', '1 p · 0,2 galderako')}<p class="instr">Aukeratu erantzun zuzena (bakarra). Erantzun okerrek ez dute punturik kentzen.</p>
+      body = `<div class="q">${qhead('1.1 Ulermenari buruzko galderak', each)}<p class="instr">Aukeratu erantzun zuzena (bakarra). Erantzun okerrek ez dute punturik kentzen.</p>
       <div class="items">${m.a1.questions.map((q, i) => `<fieldset style="border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px">
         <legend class="prompt" style="padding:0;margin-bottom:6px"><span class="muted num">${i + 1}.</span> ${md(q.q)}</legend>
         <div class="opts">${q.options.map((o) => `<label class="opt"><input type="radio" name="a1-${i}" value="${o.k}" data-path="a1.${i}" ${a.a1[i] === o.k ? 'checked' : ''}><span>${o.k}) ${md(o.t)}</span></label>`).join('')}</div>
       </fieldset>`).join('')}</div></div>`;
     } else {
-      body = `<div class="q">${qhead('1.1 Ulermenari buruzko galderak', '1 p · 0,25 galderako')}<p class="instr">Erantzun galderei zure hitzak erabiliz, testutik kopiatu gabe.</p>
+      body = `<div class="q">${qhead('1.1 Ulermenari buruzko galderak', each)}<p class="instr">Erantzun galderei zure hitzak erabiliz, testutik kopiatu gabe.</p>
       <div class="items">${m.a1.questions.map((q, i) => `<div class="item"><span class="l">${LETTERS[i]})</span><div class="stack">
         <label class="prompt" for="a1-${i}">${md(q.q)}</label>
         <textarea id="a1-${i}" rows="3" data-path="a1.${i}">${esc(a.a1[i] || '')}</textarea></div></div>`).join('')}</div></div>`;
@@ -410,39 +418,54 @@ function sectionHtml(m, att, sec) {
   }
   if (sec === 's11') {
     body += `<div class="ctx"><b>Testuingurua.</b> ${md(m.a2.context)}</div>
-    <div class="q">${qhead('1.1 Gaia', '0,5 p · esaldi bakarra', 'a2-gaia')}
+    ${P.gaia ? `<div class="q">${qhead('1.1 Gaia', `${fmt(P.gaia)} p · esaldi bakarra`, 'a2-gaia')}
+      <p class="instr">Adierazi testuaren gaia, zure hitzekin.</p>
       <input type="text" id="a2-gaia" data-path="a2.gaia" value="${esc(a.a2.gaia)}" autocomplete="off">
-      <div class="chips" id="gaia-live"></div></div>
-    <div class="q">${qhead('1.1 Laburpena', '0,5 p · gehienez 60 hitz', 'a2-lab')}
+      <div class="chips" id="gaia-live"></div></div>` : ''}
+    ${P.lab ? `<div class="q">${qhead('1.1 Laburpena', `${fmt(P.lab)} p · 50-60 hitz`, 'a2-lab')}
       <p class="instr">Zure hitzekin. Ez kopiatu testuko esaldiak, eta ez erabili «egileak dioenez» erako egiturarik.</p>
       <textarea id="a2-lab" rows="7" data-path="a2.lab">${esc(a.a2.lab)}</textarea>
-      <div id="lab-live" style="display:flex;flex-direction:column;gap:10px"></div></div>`;
+      <div id="lab-live" style="display:flex;flex-direction:column;gap:10px"></div></div>` : ''}`;
   } else if (sec === 's21') {
     const ch = a.ch21;
-    body = `<div class="ctx"><b>2.1 Hizkuntza · 1,5 p.</b> Bi galdera dituzu: aukeratu <b>bat</b> eta erantzun hari bakarrik.</div>
-    <div class="choices">${[0, 1].map((i) => `<button class="choice" data-act="choose" data-k="ch21" data-v="${i}" aria-pressed="${ch === i}"><b>${i ? 'B' : 'A'} · ${esc(m.a3[i].title)}</b><span>${md(m.a3[i].instr)}</span></button>`).join('')}</div>
-    ${ch === 0 || ch === 1 ? `<div class="q">${qhead(`2.1 ${m.a3[ch].title}`, '1,5 p · 0,3 itemeko')}<p class="instr">${md(m.a3[ch].instr)}</p>${a3Html(m, m.a3[ch], ch, a.a3[ch])}</div>` : ''}`;
-  } else if (sec === 's22' || sec === 's3') {
-    const pk = picks(m, BANKS)[sec];
-    const ch = a['ch' + sec];
-    const max = sec === 's22' ? '1,5' : '3';
-    const qt = (q) => (sec === 's22' ? `${q.arloa} · ${q.izenburua}` : q.autorea ? `Gaitegia · ${q.autorea}` : `Irakurgaia · ${q.liburua}`);
-    body = `<div class="ctx"><b>${sec === 's22' ? '2.2 Gizartea' : '3. Literatura'} · ${max} p.</b> Bi galdera dituzu: aukeratu <b>bat</b> eta erantzun hari bakarrik.</div>
-    <div class="choices">${pk.map((q, i) => `<button class="choice" data-act="choose" data-k="ch${sec}" data-v="${i}" aria-pressed="${ch === i}"><b>${i ? 'B' : 'A'} · ${esc(qt(q))}</b><span>${esc(q.galdera)}</span></button>`).join('')}</div>
-    ${ch === 0 || ch === 1 ? `<div class="q">${qhead(qt(pk[ch]), max + ' p', 'open-text')}
-      ${pk[ch].testua ? `<blockquote style="white-space:pre-line">${esc(pk[ch].testua)}</blockquote>` : ''}
-      <p class="prompt">${esc(pk[ch].galdera)}</p>
-      <textarea id="open-text" rows="12" data-path="t${sec}">${esc(a['t' + sec] || '')}</textarea>
-      <p class="muted small num" id="open-live"></p></div>` : ''}`;
+    body = `<div class="ctx"><b>2.1 Hizkuntza · 1,5 p.</b> Aukeratu <b>A edo B</b>, eta egin aukera horretako ${blocksOf(0, att).length === 3 ? 'hiru' : 'bi'} ariketak.</div>
+    <div class="choices">${[0, 1].map((i) => `<button class="choice" data-act="choose" data-k="ch21" data-v="${i}" aria-pressed="${ch === i}"><b>${i ? 'B' : 'A'} aukera</b><span>${blocksOf(i, att).map((bi) => esc(blockTitle(m.a3[bi]))).join(' · ')}</span></button>`).join('')}</div>
+    ${blocksOf(ch, att).map((bi, n) => `<div class="q">${qhead(`2.1.${n + 1} ${blockTitle(m.a3[bi])}`, `${fmt(0.5 * blockFactor(att))} p · ${fmt(0.1 * blockFactor(att))} itemeko`)}<p class="instr">${md(m.a3[bi].instr)}</p>${a3Html(m, m.a3[bi], bi, a.a3[bi])}</div>`).join('')}`;
+  } else if (sec === 's22') {
+    const pk = picks(m, BANKS).s22;
+    body = `<div class="ctx"><b>2.2 Gizartea · 1,5 p.</b> Aukeratu <b>A edo B</b>, eta erantzun galdera horri bakarrik.</div>
+    <div class="choices">${pk.map((q, i) => `<button class="choice" data-act="choose" data-k="chs22" data-v="${i}" aria-pressed="${a.chs22 === i}"><b>${i ? 'B' : 'A'} · ${esc(q.arloa)} · ${esc(q.izenburua)}</b><span>${esc(q.galdera)}</span></button>`).join('')}</div>
+    ${openHtml(m, a, 's22')}`;
+  } else if (sec === 's3') {
+    const pk = picks(m, BANKS).s3;
+    body = `<div class="ctx"><b>3. Literatura · 3 p.</b> Aukeratu <b>A edo B</b>, eta erantzun aukera horretako bi galderei: irakurgaia (3.1) eta gaitegia (3.2).</div>
+    <div class="choices">${pk.map((o, i) => `<button class="choice" data-act="choose" data-k="chs3" data-v="${i}" aria-pressed="${a.chs3 === i}"><b>${i ? 'B' : 'A'} aukera</b><span>3.1 ${esc(o.ir.liburua)}: ${esc(o.ir.galdera)}</span><span>3.2 ${esc(o.gt.autorea)}: ${esc(o.gt.galdera)}</span></button>`).join('')}</div>
+    ${openHtml(m, a, 's31')}${openHtml(m, a, 's32')}`;
   } else if (sec === 's12') {
+    const old = a.b1.genre && norm(a.b1.genre) !== norm(m.b1.genre) ? a.b1.genre : null;
     body = `<div class="ctx"><b>Testuingurua.</b> ${md(m.b1.context)}</div>
-    <p class="note">${icon.info}<span><b>2027: idazlanak 2 puntu balio ditu.</b> Hitz-muga eta kenketak ez daude oraindik berretsita: hemen 2025–2026ko arauak aplikatzen dira (4 puntutan), eta emaitza erdira eskalatzen da.</span></p>
-    <div class="choices">${m.b1.options.map((o) => `<button class="choice" data-act="genre" data-v="${o.label}" aria-pressed="${a.b1.opt === o.label}"><b>${o.label} · ${esc(o.genre)}</b><span>${md(o.desc.charAt(0).toUpperCase() + o.desc.slice(1))}</span></button>`).join('')}</div>
-    <div class="b1grid"><div class="q">${qhead('1.2 Ekoizpen idatzia', '2 p · gutxienez 150 hitz', 'b1-text')}
-      <textarea id="b1-text" rows="22" data-path="b1.text" placeholder="${a.b1.opt ? '' : 'Lehenik, aukeratu generoa goian.'}">${esc(a.b1.text)}</textarea></div>
+    <div class="q"><h3>${esc(m.b1.genre)}</h3><p class="prompt">${md(cap(m.b1.desc))}</p></div>
+    <p class="note">${icon.info}<span><b>Genero bakarra, aukerarik gabe.</b> 2027tik aurrera, sei generoetako bat eskatuko dizute. ${old ? `Zure testua lehengo galderarekin idatzi zenuen (${esc(old)}), eta genero horren arabera egiaztatzen da.` : ''}</span></p>
+    <div class="b1grid"><div class="q">${qhead('1.2 Ekoizpen idatzia', `2 p · ${ESSAY.min}-${ESSAY.max} hitz`, 'b1-text')}
+      <textarea id="b1-text" rows="22" data-path="b1.text">${esc(a.b1.text)}</textarea></div>
       <aside class="q b1side" id="b1-live" aria-label="Idazlanaren egoera"></aside></div>`;
   }
   return body + nav;
+}
+
+const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+// «Definizioak» izeneko ariketa batzuek sinonimoak eskatzen dituzte
+const blockTitle = (b) => (b.kind === 'sinonimoak' ? 'Sinonimoak' : b.title);
+
+function openHtml(m, a, id) {
+  const q = openQuestion(m, BANKS, a, id);
+  if (!q) return '';
+  const o = OPEN[id];
+  return `<div class="q">${qhead(`${o.label} ${q.liburua || q.autorea || `${q.arloa} · ${q.izenburua}`}`, `${fmt(o.max)} p · ${o.words.join('-')} hitz`, `t-${id}`)}
+    ${q.testua ? `<blockquote style="white-space:pre-line">${esc(q.testua)}</blockquote>` : ''}
+    <p class="prompt">${esc(q.galdera)}</p>
+    <textarea id="t-${id}" rows="${id === 's32' ? 12 : 8}" data-path="t${id}">${esc(a['t' + id] || '')}</textarea>
+    <p class="muted small num" data-open-live="${id}"></p></div>`;
 }
 
 function a3Html(m, b, bi, ans) {
@@ -503,27 +526,25 @@ function live(m, att) {
     const text = a.b1.text;
     const n = countWords(text);
     const wp = wordPenalty(n);
-    const opt = m.b1.options.find((o) => o.label === a.b1.opt);
-    const conv = opt ? conventions(opt.genre, text) : [];
+    const genre = a.b1.genre || m.b1.genre;
+    const conv = conventions(genre, text);
     const conns = usedConnectors(text);
     const usedCount = conns.filter((c) => c.used).length;
     b1.innerHTML = `
-      <div class="wc"><b>${n}</b><span class="muted">hitz · ${n >= 150 ? 'nahikoa' : `${150 - n} falta 150era iristeko`}</span></div>
+      <div class="wc"><b>${n}</b><span class="muted">hitz · ${n > ESSAY.max ? `${n - ESSAY.max} gehiegi` : n >= ESSAY.min ? 'nahikoa' : `${ESSAY.min - n} falta ${ESSAY.min}era iristeko`}</span></div>
       <div class="bands" aria-label="Hitz-kopuruagatiko kenketak">${PENALTY_BANDS.map(([r, pen]) => `<div class="${pen === wp ? `on ${pen === 0 ? 'ok' : ''}` : ''}"><span>${r}</span><b>${pen ? '−' + fmt(pen) : '0'}</b></div>`).join('')}</div>
-      <p style="font-size:16px">${n === 0 ? 'Idazten hasi ahala, hemen ikusiko duzu zenbat puntu galduko zenituzkeen hitz-kopuruagatik.' : wp ? `Orain bidaliz gero, <b>−${fmt(wp)} puntu</b> kenduko lizkizukete hitz-kopuruagatik, idazlana ona izanda ere.` : 'Ez dago hitz-kopuruagatiko kenketarik.'}</p>
-      ${opt ? `<div style="display:flex;flex-direction:column;gap:8px"><span class="label">Generoaren konbentzioak · ${esc(opt.genre)}</span><div class="chips">${conv.map((c) => chip(c.ok, c.label)).join('')}</div>
-        <p class="muted small">${conv.filter((c) => !c.ok).map((c) => `${esc(c.label)}: ${esc(c.hint)}`).join(' · ') || 'Konbentzio guztiak daudela dirudi.'}</p></div>`
-        : '<p class="chip bad" style="align-self:flex-start">Aukeratu generoa goian</p>'}
+      <p style="font-size:16px">${n === 0 ? 'Idazten hasi ahala, hemen ikusiko duzu zenbat puntu galduko zenituzkeen hitz-kopuruagatik.' : wp ? `Orain bidaliz gero, <b>−${fmt(wp)} puntu</b> kenduko lizkizukete hitz-kopuruagatik, idazlana ona izanda ere.` : n > ESSAY.max ? `Ez dago kenketarik, baina ${ESSAY.max}. hitzetik gorakoa ez da zuzentzen. Esaldi edo ideia bat amaitzeko pixka bat luzatzea onartzen da (${ESSAY.tolerance} hitz inguru).` : 'Ez dago hitz-kopuruagatiko kenketarik.'}</p>
+      <div style="display:flex;flex-direction:column;gap:8px"><span class="label">Derrigorrezko elementuak · ${esc(genre)}</span><div class="chips">${conv.map((c) => chip(c.ok, c.label)).join('')}</div>
+        <p class="muted small">${conv.filter((c) => !c.ok).map((c) => `${esc(c.label)}: ${esc(c.hint)}`).join(' · ') || 'Elementu guztiak daudela dirudi.'} Bat edo denak falta badira, −${fmt(CONV_PENALTY)} guztira.</p></div>
       <div style="display:flex;flex-direction:column;gap:8px"><span class="label">Lokailuak · ${usedCount} desberdin</span>
         <div class="chips">${conns.map((c) => `<span class="chip ${c.used ? 'on' : ''}">${esc(c.c)}</span>`).join('')}</div></div>`;
   }
-  const ol = document.getElementById('open-live');
-  if (ol) { const n = countWords(getPath(a, document.getElementById('open-text').dataset.path)); ol.textContent = n ? `${n} hitz` : ''; }
-  const b2 = document.getElementById('b2-live');
-  if (b2) {
-    const n = countWords(a.b2.text);
-    b2.innerHTML = meterHtml(n, 50, n > 50 ? `<div class="chips" style="margin-top:8px">${chip(false, '50 hitz baino gehiago: laburtu')}</div>` : '');
-  }
+  document.querySelectorAll('[data-open-live]').forEach((el) => {
+    const id = el.dataset.openLive;
+    const [lo, hi] = OPEN[id].words;
+    const n = countWords(a['t' + id]);
+    el.textContent = !n ? '' : `${n} hitz · ${n < lo ? `${lo - n} falta ${lo}era iristeko` : n > hi ? `${n - hi} gehiegi: laburtu` : 'neurrian'}`;
+  });
 }
 
 /* ---------- emaitzak ---------- */
@@ -536,7 +557,7 @@ const secHtml = (title, score, body) => `<section class="sheet-sec"><div class="
 function viewResult(m) {
   const att = getAtt(m.id);
   if (!att) { location.hash = `#/azterketa/${m.id}`; return; }
-  fixAtt(att);
+  migrate(m, att);
   if (!att.finished) { att.finished = true; att.finishedAt = Date.now(); track(`azterketa-bukatu/${m.id}`, true); }
   const sc = score(m, att, BANKS);
   att.result = { total: sc.total, pending: sc.pending };
@@ -562,20 +583,21 @@ function viewResult(m) {
       </div>
       <div class="receipt rise" style="--i:3">
         ${SECTIONS.map((sec) => { const p = sc.parts[sec.id]; return `<div class="leader"><span>${sec.label} ${esc(sec.name)}${tag(p)}</span><span>${fmt(p.pts)} / ${fmt(sec.max)}</span></div>`; }).join('')}
-        <div class="leader"><span>Zuzentasuna<em>ortografia eta gramatika</em></span><span class="${sc.pen ? 'minus' : ''}">${sc.pen ? '−' + fmt(sc.pen) : '0'}</span></div>
+        <div class="leader"><span>Zuzentasuna<em>ortografia, hiztegia eta gramatika</em></span><span class="${sc.pen ? 'minus' : ''}">${sc.pen ? '−' + fmt(sc.pen) : '0'}</span></div>
         <div class="leader total"><span>Nota orientagarria</span><span>${fmt(sc.total)} / 10</span></div>
       </div>
     </section>
 
-    ${resA1(m, att, s)}
-    ${resA2(m, att, s)}
-    ${resB1(m, att, s, sc.parts.s12.b1)}
-    ${att.ans.ch21 === 0 || att.ans.ch21 === 1 ? resA3(m, att, att.ans.ch21) : secHtml('2.1 Hizkuntza', scoreSpan(0, 1.5), '<p class="muted">Ez duzu galderarik aukeratu: 0 puntu.</p>')}
+    ${parts11(m, att).q ? resA1(m, att, s) : ''}
+    ${parts11(m, att).gaia || parts11(m, att).lab ? resA2(m, att, s) : ''}
+    ${resB1(m, att, s, sc.parts.s12.essay)}
+    ${blocksOf(att.ans.ch21, att).map((bi, n) => resA3(m, att, bi, n + 1)).join('') || secHtml('2.1 Hizkuntza', scoreSpan(0, 1.5), '<p class="muted">Ez duzu aukerarik hautatu: 0 puntu.</p>')}
     ${resOpen(m, att, s, 's22')}
-    ${resOpen(m, att, s, 's3')}
+    ${resOpen(m, att, s, 's31')}
+    ${resOpen(m, att, s, 's32')}
     ${secHtml('Zuzentasuna', `<span class="score ${sc.pen ? '' : 'full'}">${sc.pen ? '−' + fmt(sc.pen) : '0'}</span>`, `
-      <p class="muted">Irakurri berriro zure erantzunak eta zenbatu akatsak. Lehen akats ortografikoa doan da; akats bera errepikatuz gero, behin bakarrik zenbatzen da. Gehienez −2 puntu guztira, eta gramatikagatik −1.</p>
-      <div class="counters">${[['ort', 'Akats ortografikoak'], ['gram', 'Gramatika-akatsak']].map(([k, l]) => `<div><span class="label" id="lbl-${k}">${l}</span>
+      <p class="muted">Irakurri berriro zure erantzunak eta zenbatu akatsak. Lehen akats ortografikoa doan da; hortik aurrera, −0,25 akats bakoitzeko. Hiztegi- eta gramatika-akatsek ere −0,25 kentzen dute, gehienez −1. Guztira, gehienez −2 puntu. Ez zenbatu 0 puntu dituzten ariketetako akatsak: ez dira zigortzen.</p>
+      <div class="counters">${[['ort', 'Akats ortografikoak'], ['gram', 'Hiztegi- eta gramatika-akatsak']].map(([k, l]) => `<div><span class="label" id="lbl-${k}">${l}</span>
         <div class="stepper" role="group" aria-labelledby="lbl-${k}"><button data-act="step" data-k="${k}" data-d="-1" aria-label="Bat gutxiago" ${(s[k] || 0) <= 0 ? 'disabled' : ''}>−</button><output aria-live="polite">${s[k] || 0}</output><button data-act="step" data-k="${k}" data-d="1" aria-label="Bat gehiago">+</button></div></div>`).join('')}</div>`)}
   </main>${siteFoot()}`;
   window.scrollTo(0, y);
@@ -587,17 +609,18 @@ const model = (label, html) => `<div class="model"><span class="who">${label}</s
 
 function resA1(m, att, s) {
   const a = att.ans.a1;
+  const max = parts11(m, att).q, each = max / m.a1.questions.length;
   if (m.a1.type === 'test') {
     const ok = m.a1.questions.filter((q, i) => a[i] === q.correct).length;
-    return secHtml('1.1 Ulermena · galderak', scoreSpan(ok * 0.2, 1), m.a1.questions.map((q, i) => {
+    return secHtml('1.1 Ulermena · galderak', scoreSpan(ok * each, max), m.a1.questions.map((q, i) => {
       const good = a[i] === q.correct;
       const corr = q.options.find((o) => o.k === q.correct);
       return `<div class="res">${markOf(good ? 'ok' : 'bad')}<div class="body"><span>${i + 1}. ${md(q.q)}</span>
-        <span class="muted">${a[i] ? `Zuk: ${a[i]})` : 'Erantzunik ez'}${good ? '' : ` · Zuzena: <b>${corr.k}) ${md(corr.t)}</b>`}</span></div><span class="pt">${good ? '0,2' : '0'}</span></div>`;
+        <span class="muted">${a[i] ? `Zuk: ${a[i]})` : 'Erantzunik ez'}${good ? '' : ` · Zuzena: <b>${corr.k}) ${md(corr.t)}</b>`}</span></div><span class="pt">${good ? fmt(each) : '0'}</span></div>`;
     }).join(''));
   }
-  const v = m.a1.questions.every((q, i) => !norm(a[i]) || s.a1?.[i] !== undefined) ? (m.a1.questions.reduce((t, q, i) => t + (norm(a[i]) ? s.a1?.[i] || 0 : 0), 0) * 0.5) : null;
-  return secHtml('1.1 Ulermena · galderak', scoreSpan(v, 1), `
+  const v = m.a1.questions.every((q, i) => !norm(a[i]) || s.a1?.[i] != null) ? (m.a1.questions.reduce((t, q, i) => t + (norm(a[i]) ? s.a1?.[i] || 0 : 0), 0) * each * 2) : null;
+  return secHtml('1.1 Ulermena · galderak', scoreSpan(v, max), `
     <p class="muted">Alderatu zure erantzuna ereduarekin. Zuzentzaileek ikuspegi zabala erabiltzen dute: ideia bera zure hitzekin badago, zuzena da.</p>
     ${m.a1.questions.map((q, i) => `<div class="stack"><b>${LETTERS[i]}) ${md(q.q)}</b>
       <div class="cmp">${yours(a[i])}${model('Erantzun-eredua', md(q.answer))}</div>
@@ -605,27 +628,29 @@ function resA1(m, att, s) {
 }
 
 function resA2(m, att, s) {
-  const a = att.ans.a2;
+  const P = parts11(m, att);
+  const a = { gaia: P.gaia ? att.ans.a2.gaia : '', lab: P.lab ? att.ans.a2.lab : '' };
   const n = countWords(a.lab);
   const labShown = n > 60 ? a.lab.trim().split(/\s+/).slice(0, 60).join(' ') + ' […]' : a.lab;
   const done = (!norm(a.gaia) || s.gaia !== undefined) && (!norm(a.lab) || s.lab !== undefined);
-  const v = done ? ((norm(a.gaia) ? s.gaia || 0 : 0) + (norm(a.lab) ? (s.lab || 0) * 0.5 : 0)) : null;
-  return secHtml('1.1 Ulermena · gaia eta laburpena', scoreSpan(v, 1), `
-    <b>Gaia</b><div class="cmp">${yours(a.gaia)}${model('Eredua', md(m.a2.gaia))}</div>
-    ${norm(a.gaia) ? segBtns('gaia', [[0.5, 'Zehatz · 0,5'], [0.25, 'Erdizka · 0,25'], [0, 'Ez · 0']], s.gaia) : ''}
-    <b>Laburpena <span class="muted num" style="font-weight:500">· ${n} hitz${n > 60 ? ', lehen 60ak bakarrik' : ''}</span></b>
+  const v = done ? ((norm(a.gaia) ? s.gaia || 0 : 0) + (norm(a.lab) ? (s.lab || 0) * P.lab : 0)) : null;
+  return secHtml(`1.1 Ulermena · ${[P.gaia && 'gaia', P.lab && 'laburpena'].filter(Boolean).join(' eta ')}`, scoreSpan(v, (P.gaia || 0) + (P.lab || 0)), `
+    ${P.gaia ? `<b>Gaia</b><div class="cmp">${yours(a.gaia)}${model('Eredua', md(m.a2.gaia))}</div>
+    ${norm(a.gaia) ? segBtns('gaia', [[0.5, 'Zehatz · 0,5'], [0.25, 'Erdizka · 0,25'], [0, 'Ez · 0']], s.gaia) : ''}` : ''}
+    ${P.lab ? `<b>Laburpena <span class="muted num" style="font-weight:500">· ${n} hitz${n > 60 ? ', lehen 60ak bakarrik' : ''}</span></b>
     <div class="cmp">${yours(labShown)}${model('Eredu-laburpena', md(m.a2.laburpena))}</div>
     <ul class="muted" style="margin:0;padding-left:20px"><li>Ideia nagusi guztiak jaso dituzu?</li><li>Zure hitzekin idatzi duzu, kopiatu gabe?</li><li>Trinkoa, koherentea eta kohesionatua da?</li></ul>
-    ${norm(a.lab) ? segBtns('lab', [[1, 'Oso ona'], [0.75, 'Ona'], [0.5, 'Erdizka'], [0.25, 'Ahula'], [0, 'Ez']], s.lab) : ''}`);
+    ${norm(a.lab) ? segBtns('lab', [[1, 'Oso ona'], [0.75, 'Ona'], [0.5, 'Erdizka'], [0.25, 'Ahula'], [0, 'Ez']], s.lab) : ''}` : ''}`);
 }
 
-function resA3(m, att, bi) {
+function resA3(m, att, bi, n) {
   const b = m.a3[bi];
   const ans = att.ans.a3[bi];
   const r = gradeA3(m, bi, ans, att.self.a3);
   const rows = (b.kind === 'akatsak' || b.kind === 'eratorpena') ? ans : b.items;
+  const fac = blockFactor(att);
   const okCount = r.items.filter((x) => x.state === 'ok').length;
-  return secHtml(`2.1 Hizkuntza · ${esc(b.title)}`, scoreSpan(r.pending ? null : round(r.pts * 3), 1.5), `
+  return secHtml(`2.1.${n} Hizkuntza · ${esc(blockTitle(b))}`, scoreSpan(r.pending ? null : r.pts * fac, 0.5 * fac), `
   ${b.kind === 'akatsak' ? `<p class="muted">Akats guztiak: ${b.pairs.map((p) => `${esc(p.wrong)} → <b>${esc(p.right[0])}</b>`).join(' · ')}</p>` : ''}
   ${b.kind === 'eratorpena' ? `<p class="muted">Aukerak: ${b.options.map((o) => `${esc(o.suffix)} (${esc(o.words.join(', '))})`).join(' · ')}</p>` : ''}
   <div>${rows.map((row, i) => {
@@ -646,50 +671,54 @@ function resA3(m, att, bi) {
     } else if (b.kind !== 'berridazketak' && (st.state === 'bad' || st.override)) {
       act = `<button class="linkbtn" data-act="ovr" data-k="${key}">${st.override ? 'Desegin' : 'Nirea ere zuzena da'}</button>`;
     }
-    return `<div class="res">${markOf(st.state === 'empty' ? 'bad' : st.state)}<div class="body">${body}${act}</div><span class="pt">${st.state === 'ok' ? '0,3' : ''}</span></div>`;
+    return `<div class="res">${markOf(st.state === 'empty' ? 'bad' : st.state)}<div class="body">${body}${act}</div><span class="pt">${st.state === 'ok' ? fmt(0.1 * fac) : ''}</span></div>`;
   }).join('')}</div>
   ${b.kind !== 'berridazketak' ? `<p class="muted small">«Nirea ere zuzena da»: zuzentzaileek zerrendan ez dauden sinonimo edo forma zuzenak ere onartzen dituzte. Erabili zintzotasunez.${okCount > 5 ? ' Gehienez 5 item zenbatzen dira.' : ''}</p>` : ''}`);
 }
 
+const LEVELS = [[0.5, 1], [0.25, 2], [0, 3]]; // [puntuak, deskribapenaren zutabea]
 function resB1(m, att, s, p) {
-  const a = att.ans.b1;
-  if (!p.opt || !p.words) {
-    return secHtml('1.2 Idazlana', scoreSpan(0, 2), `<p class="muted">Ez duzu idazlanik idatzi${p.opt ? '' : ' edo generoa aukeratu'}: 0 puntu.</p>`);
-  }
-  const rub = RUBRIC.map((_, i) => s.rub?.[i]);
-  const band = p.band;
-  const steps = band && band.hi > 0 ? [band.lo, band.lo + 0.25, band.lo + 0.5, band.lo + 0.75, band.hi] : [];
-  return secHtml(`1.2 Idazlana · ${esc(p.opt.genre)}`, scoreSpan(p.pending ? null : round(p.pts / 2), 2), `
+  if (!p.words) return secHtml('1.2 Idazlana', scoreSpan(0, 2), '<p class="muted">Ez duzu idazlanik idatzi: 0 puntu.</p>');
+  let k = 0;
+  const rows = RUBRIC.map((b, bi) => `<div><h3 class="label">${esc(b.name)} · ${p.blocks[bi] === null ? '—' : fmt(p.blocks[bi])} / 0,5</h3>
+    ${b.rows.map((r) => {
+      const i = k++, v = p.vals[i];
+      const lv = LEVELS.find(([x]) => x === v);
+      return `<div class="crit"><span>${esc(r[0])}<small>${lv ? esc(r[lv[1]]) : LEVELS.map(([x, c]) => `<b>${fmt(x)}</b> ${esc(r[c])}`).join('<br>')}</small></span>
+        <div class="seg" role="group" aria-label="${esc(r[0])}" style="flex:none">${LEVELS.map(([x, c]) => `<button data-act="self" data-k="e12.${i}" data-v="${x}" aria-pressed="${v === x}" title="${esc(r[c])}">${fmt(x)}</button>`).join('')}</div></div>`;
+    }).join('')}</div>`).join('');
+  const learn = BANKS.ikasi.idazlana.find((x) => norm(p.genre).includes(x.id.slice(0, 5)));
+  return secHtml(`1.2 Idazlana · ${esc(p.genre)}`, scoreSpan(p.pending ? null : p.pts, 2), `
+    ${s.rub && p.pending ? `<p class="note">${icon.info}<span><b>Irizpideak aldatu dira.</b> Idazlan hau lehengo errubrikarekin ebaluatu zenuen. Ebaluatu berriro, 2027ko errubrika ofizialarekin.</span></p>` : ''}
     <div class="receipt">
-      <div class="leader"><span>Hitz-kopurua: ${p.words}</span><span class="${p.wp ? 'minus' : ''}">${p.wp ? '−' + fmt(p.wp) : '0'}</span></div>
-      <div class="leader"><span>Generoaren konbentzioak</span><span class="${p.convPen ? 'minus' : ''}">${p.convPen ? '−0,5' : '0'}</span></div>
+      <div class="leader"><span>Hitz-kopurua: ${p.words}${p.words > ESSAY.max ? `<em>${ESSAY.max}etik gorakoa ez da zuzentzen</em>` : ''}</span><span class="${p.wp ? 'minus' : ''}">${p.wp ? '−' + fmt(p.wp) : '0'}</span></div>
+      <div class="leader"><span>Derrigorrezko elementuak</span><span class="${p.convPen ? 'minus' : ''}">${p.convPen ? '−' + fmt(p.convPen) : '0'}</span></div>
     </div>
     <div class="chips">${p.conv.map((c) => chip(c.ok, c.label)).join('')}</div>
-    ${p.conv.some((c) => !c.ok) ? `<label class="tick"><input type="checkbox" data-self="conv" ${s.conv ? 'checked' : ''}><span>Begiratu dut, eta konbentzio guztiak badaude (detektagailuak huts egin du).</span></label>` : ''}
-    <details class="more"><summary>Ikusi zure idazlana</summary><div style="white-space:pre-wrap;font:400 var(--s-body)/1.6 var(--read);color:var(--pen);padding:4px 0 12px">${esc(a.text)}</div></details>
-    <div><h3 class="label">Kokatu zure idazlana: errubrika ofiziala, galderatan</h3>
-      ${RUBRIC.map(([q, note], i) => `<div class="crit"><span>${esc(q)}<small>${esc(note)}</small></span>
-        <div class="seg" style="flex:none"><button data-act="self" data-k="rub.${i}" data-v="true" aria-pressed="${rub[i] === true}">Bai</button><button data-act="self" data-k="rub.${i}" data-v="false" aria-pressed="${rub[i] === false}">Ez</button></div></div>`).join('')}
-    </div>
-    ${band ? `<div class="bandbox ${band.hi >= 2 ? '' : 'bad'}"><span>Zure erantzunen arabera:</span><b style="font-size:21px;font-weight:600">${band.label}</b>
-      ${steps.length ? `<span>Aukeratu puntuazioa banda barruan (4tik):</span>${segBtns('b1score', steps.map((v) => [v, fmt(v)]), p.chosen)}` : '<span>Generoa edo gaia betetzen ez bada, ariketa ez da puntuatzen.</span>'}
-      <span class="small">Azken puntuazioa: ${fmt(p.chosen ?? 0)} ${p.wp ? `− ${fmt(p.wp)} (hitzak)` : ''} ${p.convPen ? '− 0,5 (konbentzioak)' : ''} = <b>${fmt(p.pts)}</b> 4tik, hau da, <b>${fmt(p.pts / 2)}</b> 2tik</span></div>`
-      : '<p class="muted">Erantzun galdera guztiei banda ikusteko.</p>'}
-    <details class="more"><summary>Txantiloiaren oharrak</summary><p style="padding-bottom:8px">${md(m.b1.notes)}</p></details>`);
+    ${p.conv.some((c) => !c.ok) ? `<label class="tick"><input type="checkbox" data-self="conv" ${s.conv ? 'checked' : ''}><span>Begiratu dut, eta derrigorrezko elementu guztiak badaude (detektagailuak huts egin du).</span></label>` : ''}
+    <details class="more"><summary>Ikusi zure idazlana</summary><div style="white-space:pre-wrap;font:400 var(--s-body)/1.6 var(--read);color:var(--pen);padding:4px 0 12px">${esc(att.ans.b1.text)}</div></details>
+    <p class="muted">Kokatu zure idazlana errubrika ofizialean. Testua ulertezina bada, 0 puntu ditu; gainerako akatsak behean zenbatzen dira, «Zuzentasuna» atalean.</p>
+    ${rows}
+    ${p.off ? '<div class="bandbox bad"><b>0 puntu</b><span>Eskatutakoari erantzuten ez dion idazlana ez da puntuatzen.</span></div>'
+      : p.pending ? '<p class="muted">Ebaluatu errenkada guztiak puntuazioa ikusteko.</p>'
+      : `<div class="bandbox ${p.pts >= 1 ? '' : 'bad'}"><span>Errubrika ${fmt(p.base)}${p.wp ? ` − ${fmt(p.wp)} (hitzak)` : ''}${p.convPen ? ` − ${fmt(p.convPen)} (elementuak)` : ''} = <b>${fmt(p.pts)}</b> / 2</span></div>`}
+    ${learn ? `<a class="linkbtn" href="#/ikasi/${learn.id}" style="align-self:flex-start">Ikasi genero hau: ${esc(learn.izenburua)}</a>` : ''}
+    ${norm(p.genre) === norm(m.b1.genre) ? `<details class="more"><summary>Txantiloiaren oharrak</summary><p style="padding-bottom:8px">${md(m.b1.notes)}</p></details>` : ''}`);
 }
 
 function resOpen(m, att, s, id) {
-  const max = id === 's22' ? 1.5 : 3;
-  const name = id === 's22' ? '2.2 Gizartea' : '3. Literatura';
-  const ch = att.ans['ch' + id];
+  const { max, label, name: nm, words: [lo, hi] } = OPEN[id];
+  const name = `${label} ${nm}`;
   const text = att.ans['t' + id] || '';
-  if (!(ch === 0 || ch === 1) || !norm(text)) return secHtml(name, scoreSpan(0, max), '<p class="muted">Ez duzu erantzunik idatzi: 0 puntu.</p>');
-  const q = picks(m, BANKS)[id][ch];
+  const q = openQuestion(m, BANKS, att.ans, id);
+  if (!q || !norm(text)) return secHtml(name, scoreSpan(0, max), '<p class="muted">Ez duzu erantzunik idatzi: 0 puntu.</p>');
   const ticks = s['k' + id];
   const v = keyScore(ticks, q.gakoak.length, max);
+  const n = countWords(text);
   const f = [...BANKS.ikasi.gizartea, ...BANKS.ikasi.literatura].find((x) => x.galderak.includes(q.id));
   return secHtml(`${name} · ${esc(q.izenburua)}`, scoreSpan(v, max), `
     <p class="prompt">${esc(q.galdera)}</p>
+    <p class="muted num">${n} hitz (eskatutakoa: ${lo}-${hi})</p>
     ${f ? `<a class="linkbtn" href="#/ikasi/${f.id}" style="align-self:flex-start">Ikasi gai hau: ${esc(f.izenburua)}</a>` : ''}
     <div class="cmp">${yours(text)}${q.eredua ? model('Eredu-erantzuna', esc(q.eredua)) : model('Eredu-erantzunik ez', 'Irakurgaiei buruzko galderetan zure irakurketa da gakoa: erabili beheko zerrenda zure erantzuna ebaluatzeko.')}</div>
     <div><h3 class="label">Markatu zure erantzunak betetzen dituen gakoak · ${fmt(max)} p, proportzioan</h3>
@@ -709,7 +738,7 @@ function practiceHtml(q) {
       </details></div></details>`;
 }
 
-const LEARN = [['gizartea', '2.2 Gizartea'], ['literatura', '3. Literatura']];
+const LEARN = [['idazlana', '1.2 Idazlana'], ['gizartea', '2.2 Gizartea'], ['literatura', '3. Literatura']];
 const findQ = (qid) => [...BANKS.gizartea, ...BANKS.literatura.gaitegia, ...BANKS.literatura.irakurgaiak].find((q) => q.id === qid);
 
 function viewLearn(id) {
@@ -719,10 +748,10 @@ function viewLearn(id) {
     const first = firstTime('learn');
     app.innerHTML = `${top('learn')}<main class="wrap ${first ? 'enter' : ''}">
       <div class="page-h"><h1 class="rise">Ikasi</h1>
-        <p class="rise" style="--i:1">2027ko USaPeko eduki berriak, EHUren gaitegiaren ordenan. Fitxa bakoitzaren amaieran, gai horretako galderak dituzu praktikatzeko.</p></div>
+        <p class="rise" style="--i:1">Idazlanaren sei generoak eta 2027ko USaPeko eduki berriak, EHUren gidaren ordenan. Gizartea eta Literatura fitxen amaieran, gai horretako galderak dituzu praktikatzeko.</p></div>
       ${LEARN.map(([k, title]) => { const F = BANKS.ikasi[k]; return `<section class="learn-part reveal" aria-labelledby="lh-${k}"><h2 id="lh-${k}">${title}</h2>
         <div class="topics">${[...new Set(F.map((x) => x.arloa))].map((g) => `<div><h3>${esc(g)}</h3><ul>
-          ${F.filter((x) => x.arloa === g).map((x) => `<li><a href="#/ikasi/${x.id}"><span class="n">${esc(x.gaia)}</span><span class="t">${esc(x.izenburua)}</span><span class="c">${x.galderak.length} galdera</span></a></li>`).join('')}
+          ${F.filter((x) => x.arloa === g).map((x) => `<li><a href="#/ikasi/${x.id}"><span class="n">${x.gaia === '0' ? '' : esc(x.gaia)}</span><span class="t">${esc(x.izenburua)}</span>${x.galderak.length ? `<span class="c">${x.galderak.length} galdera</span>` : ''}</a></li>`).join('')}
         </ul></div>`).join('')}</div>
       </section>`; }).join('')}
     </main>${siteFoot()}`;
@@ -730,10 +759,11 @@ function viewLearn(id) {
     return;
   }
   const f = L[i], prev = L[i - 1], next = L[i + 1];
+  const k0 = LEARN.find(([k]) => BANKS.ikasi[k].includes(f))[0];
   const qs = f.galderak.map(findQ).filter(Boolean);
   app.innerHTML = `${top('learn')}<main class="wrap narrow">
     <a class="linkbtn" href="#/ikasi" style="align-self:flex-start">Ikasi: gai guztiak</a>
-    <div class="page-h"><h1 style="font-size:clamp(34px,5vw,60px)">${esc(f.izenburua)}</h1><p>${esc(f.arloa)} · ${esc(f.gaia)}. gaia</p></div>
+    <div class="page-h"><h1 style="font-size:clamp(34px,5vw,60px)">${esc(f.izenburua)}</h1><p>${esc(f.arloa)}${f.gaia === '0' ? '' : ` · ${esc(f.gaia)}. ${k0 === 'idazlana' ? 'generoa' : 'gaia'}`}</p></div>
     <div class="article">${f.testua.map((p) => `<p>${md(p)}</p>`).join('')}</div>
     <section class="stack"><h2 style="font-size:28px">Kontzeptu nagusiak</h2>
       <dl class="concepts">${f.kontzeptuak.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl></section>
@@ -811,7 +841,7 @@ function viewDrill(type) {
     app.innerHTML = `${top('gym')}<main class="wrap"><div class="drill pop">
       <h1 style="font-size:28px">${GYM[type].name}: saioa amaituta</h1>
       <div class="row" style="align-items:baseline"><span class="big">${ok}</span><span class="muted" style="font-size:24px">/ ${g.items.length}</span></div>
-      <p style="font-size:var(--s-lead)">${ok >= 8 ? 'Oso ondo! Azterketan ' + fmt(Math.min(5, ok / 2) * 0.3) + ' puntu inguru ziurtatuta 2.1ean.' : 'Jarraitu entrenatzen: errepikatutako item zailak gogoratzen errazagoak izango dira.'}</p>
+      <p style="font-size:var(--s-lead)">${ok >= 8 ? 'Oso ondo! Azterketan ' + fmt(Math.min(5, ok / 2) * 0.1) + ' puntu inguru ziurtatuta 2.1eko ariketa batean.' : 'Jarraitu entrenatzen: errepikatutako item zailak gogoratzen errazagoak izango dira.'}</p>
       <div class="row"><button class="btn primary" data-act="gym-again">Beste saio bat</button><a class="btn" href="#/gimnasioa">Gimnasioa</a></div>
     </div></main>${siteFoot()}`;
     return;
@@ -880,7 +910,7 @@ app.addEventListener('change', (e) => {
     const m = byId(location.hash.split('/')[2]);
     const att = getAtt(m.id);
     const id = el.dataset.tick;
-    const q = picks(m, BANKS)[id][att.ans['ch' + id]];
+    const q = openQuestion(m, BANKS, att.ans, id);
     const arr = Array.isArray(att.self['k' + id]) ? att.self['k' + id] : q.gakoak.map(() => false);
     arr[Number(el.dataset.i)] = el.checked;
     att.self['k' + id] = arr;
@@ -921,12 +951,6 @@ app.addEventListener('click', (e) => {
     currentAtt.ans[el.dataset.k] = Number(el.dataset.v); saveAtt(currentAtt);
     clearInterval(ticker); viewExam(byId(currentAtt.id)); return;
   }
-  if (act === 'genre' && currentAtt) {
-    currentAtt.ans.b1.opt = el.dataset.v; saveAtt(currentAtt);
-    document.querySelectorAll('.choice[data-act="genre"]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.v === el.dataset.v)));
-    const ta = document.getElementById('b1-text'); if (ta) ta.placeholder = '';
-    live(byId(currentAtt.id), currentAtt); return;
-  }
   if (act === 'finish' && currentAtt) {
     if (ui.confirm !== 'finish') { ui.confirm = 'finish'; el.textContent = 'Ziur? Bai, amaitu eta zuzendu'; return; }
     currentAtt.finished = true; currentAtt.finishedAt = Date.now(); saveAtt(currentAtt); track(`azterketa-bukatu/${currentAtt.id}`, true);
@@ -940,7 +964,7 @@ app.addEventListener('click', (e) => {
   if (act === 'tick-none' && m) {
     const att = getAtt(m.id);
     const id = el.dataset.k;
-    att.self['k' + id] = picks(m, BANKS)[id][att.ans['ch' + id]].gakoak.map(() => false);
+    att.self['k' + id] = openQuestion(m, BANKS, att.ans, id).gakoak.map(() => false);
     saveAtt(att); viewResult(m); return;
   }
   if (act === 'step' && m) {

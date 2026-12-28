@@ -53,7 +53,7 @@ Aukeratu erantzun zuzena (bakarra).
 **Testuingurua:** Herriko gaztetxeak kontzertu-ziklo bat antolatu du, eta egitarauaren sarreran testu honen gaia eta laburpena jarriko ditu.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
-- **A.2.2 Laburpena** (1 puntu): gehienez 60 hitz.
+- **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -77,14 +77,31 @@ c) Gazteek beren kabuz kudeatzen duten gunea.
 d) Abesti edo grabazio bat behin entzutea.
 e) Egoera bat zalantzan jartzen duen eta itxuraz kontraesankorra den modua.
 
+**A.3.4 Aditza moldatu** (0,5 puntu). Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.
+
+a) Joan den ostiralean, herriko taldeak plazan ____. (jo · lehenaldia)
+b) Datorren urtean, jaialdira ____. (joan · geroaldia, ni)
+c) Sarrerak merkeagoak balira, kontzertu gehiagotara ____. (joan · baldintza, gu)
+d) Gaztetxeek talde berriei lekua ____. (egin · ahalera)
+e) Lehen, musikariek diskoak ____ jendeari. (saldu · ohiturazko lehenaldia)
+
+**A.3.5 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+
+a) Inoiz ez da hain erraza izan musika entzutea.
+b) Enpresa gutxi batzuek antolatzen dituzte ekitaldi gehienak.
+c) Haien helburua irabazia da, ez kultura.
+d) Herri askotan, jaietako kontzertuak doakoak dira.
+e) Zuzeneko musikak ez luke luxua izan behar.
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Zure herrian ez dago gazteentzako kontzertu-aretorik, eta bertako taldeek ez dute non jo. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Zure herrian ez dago gazteentzako kontzertu-aretorik, eta bertako taldeek ez dute non jo. Idatzi **150-170 hitz**.
 
-- **A aukera — Gutuna** udaleko kultura-zinegotziari, gazteentzako areto bat eskatuz eta proposamena azalduz. Lekua eta data, agurrak eta sinadura.
-- **B aukera — Iritzi-artikulua** tokiko aldizkarirako: «Kultura, luxua ala eskubidea?». Izenburua eta egilearen izen-deiturak (fikziozkoak).
+- **Gutun formala** udaleko kultura-zinegotziari, gazteentzako areto bat eskatuz eta proposamena azalduz. Goiburua (igorlearen datuak, data eta hartzailea), agurrak eta sinadura (fikziozkoa) behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -103,7 +120,7 @@ Irakurri testu labur hau. Azaldu haren ideia nagusia eta lotu irakurgaiarekin, *
 **A.2.1 Gaia:** Zuzeneko musikaren garestitzea, haren zergatiak eta eredu alternatiboak.
 
 **A.2.2 Eredu-laburpena:**
-Musika grabatua ia doan dago, baina kontzertuak inoiz baino garestiagoak dira: plataformek gutxi ordaintzen dietenez, musikariek zuzenekoetatik bizi behar dute, eta enpresa handiek jaialdien merkatua menderatzen dute. Areto txikiak, talde berrien ezinbesteko agertokiak, ixten ari dira. Jaietako kontzertu doakoek eta gaztetxeek, ordea, musika komunitatean gozatzeko aukera mantentzen dute.
+Musika grabatua ia doan dago, baina kontzertuak inoiz baino garestiagoak dira: plataformek gutxi ordaintzen dietenez, musikariek zuzenekoetatik bizi behar dute, eta enpresa handiek jaialdien merkatua menderatzen dute. Areto txikiak, talde berrien ezinbesteko agertokiak, ixten ari dira. Jaietako kontzertu doakoek eta gaztetxeek, ordea, musika komunitatean gozatzeko aukera herrikoi eta merkea mantentzen dute.
 
 **A.3.1** (proposamenak)
 a) Mugikorrean milioika abesti daude eskuragarri.
@@ -116,7 +133,18 @@ e) Eredu horiek ez baleude, euskal musika-eszena askoz pobreagoa izango litzatek
 
 **A.3.3** a) jaialdi · b) areto · c) gaztetxe · d) entzunaldi · e) paradoxikoki
 
-**B.1** Gutunean: lekua eta data, agurrak, sinadura; erregistro jasoa. Artikuluan: izenburua + izen-deiturak. Ideia posibleak: talde berrien beharra, prezioak, herri-ereduak, aretoaren kudeaketa (nork, nola, ordutegiak, bizilagunak).
+**A.3.4** a) jo zuen · b) joango naiz · c) joango ginateke · d) egin diezaiekete / egin ahal diete · e) saltzen zizkioten
+
+**A.3.5** -ari (musikari) · -aldi (entzunaldi, emanaldi, jaialdi) · -koi (herrikoi) · -era (sarrera) · -menta (salmenta) · -te (elkarte)
+
+**A.3.6** (proposamenak)
+a) Musika entzutea sekula baino errazagoa da orain.
+b) Ikuskizun ia guztiak enpresa-talde txiki baten esku daude.
+c) Dirua egitea axola zaie, eta ez kultura zabaltzea.
+d) Herri askotan, ez da ezer ordaindu behar jaietan musika ikusteko.
+e) Edonork izan beharko luke kontzertuetara joateko modua.
+
+**B.1** Derrigorrez: goiburua (igorlearen datuak, data eta hartzailea), agurrak eta sinadura. Erregistro formala, hasieratik amaierara. Ideia posibleak: talde berrien beharra, prezioak, herri-ereduak, aretoaren kudeaketa (nork, nola, ordutegiak, bizilagunak).
 
 **B.2 Eredu-erantzuna:**
 Testuak erakusten du zuzeneko musikak komunitate bat sortzen duela: bakoitzak ahaztutakoa besteek osatzen dute, eta inor ez dago bakarrik. Irakurgaiak ere dio zuzenekoek pantailak eman ezin duena eskaintzen dutela: jende artean kantatzea eta talde baten parte sentitzea.

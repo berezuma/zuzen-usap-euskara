@@ -27,10 +27,10 @@ d) Zein kritika jasotzen ditu boluntariotzak?
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Gazte-bulegoak boluntario berriak bilatzeko kanpaina bat egingo du, eta esku-orrian testu honen gaia eta laburpena jarriko ditu.
+**Testuingurua:** Gazte-bulegoak boluntario berriak bilatzeko kanpaina bat egingo du, eta esku-orrian testu honen laburpena jarriko du.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
-- **A.2.2 Laburpena** (1 puntu): gehienez 60 hitz.
+- **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -50,14 +50,37 @@ c) Denbora gehiago izango bazenute, zuek ere boluntario ____. (izan · baldintza
 d) Edonork ____ ekimen honetan. (parte hartu · ahalera)
 e) Elikagai-bankuak boluntarioei eskerrak ____. (eman · orainaldia)
 
+**A.3.4 Definizioak** (0,5 puntu). Aurkitu testuan definizio hauei dagozkien hitzak.
+
+a) Auzokoek elkarrekin eta soldatarik gabe egiten duten lana, denen onerako.
+b) Lanaren truke aldizka jasotzen den dirua.
+c) Inguru berean edo hurbil bizi den pertsona.
+d) Zerbait txarra edo bidegabea dela jendaurrean adierazi.
+e) Norbait lanerako hartu, hitzarmen bat sinatuta.
+
+**A.3.5 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+
+a) Duela urtebete hasi zen boluntario, eta harrezkero ez du hutsik egin.
+b) Boluntariotza ez da berria Euskal Herrian.
+c) Bizilagunak elkartu egiten ziren, inork soldatarik kobratu gabe.
+d) Boluntariotzak ezin du ordezkatu administrazioak bete beharko lukeen zerbitzua.
+e) Erakunde batzuek boluntarioak erabiltzen dituzte langileak kontratatu ordez.
+
+**A.3.6 Berridazketak** (0,5 puntu). Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.
+
+a) Duela urtebete hasi zen boluntario, eta harrezkero ez du hutsik egin. (-netik)
+b) Boluntariotza ez da berria Euskal Herrian. (aspalditik)
+c) Bizilagunak elkartu egiten ziren, inork soldatarik kobratu gabe. (ez zuen)
+d) Boluntariotzak ezin du ordezkatu administrazioak bete beharko lukeen zerbitzua. (ezinezkoa)
+e) Erakunde batzuek boluntarioak erabiltzen dituzte langileak kontratatu ordez. (beharrean)
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Zure ikastetxeak boluntario-astea antolatu nahi du, eta ikasleen iritzia jaso nahi du. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Boluntario-lanetan hasi zara herriko elikagai-bankuan, eta esperientzia gustatu zaizu. Idatzi **150-170 hitz**.
 
-- **A aukera — Iritzi-artikulua** ikastetxeko aldizkarirako: «Boluntariotza: elkartasuna ala zerbitzu publikoen ordezkoa?». Izenburua eta egilearen izen-deiturak (fikziozkoak).
-- **B aukera — Mezu elektronikoa** herriko elkarte bati (elikagai-bankua, adinekoen egoitza…), boluntario gisa aritzeko eskaintza eginez. Hartzailea, gaia eta agurrak.
+- **Mezu elektronikoa** lagun bati, esperientzia kontatuz eta zurekin etortzera animatuz. Erregistro ez-formala erabili. Igorlea, hartzailea, gai-lerroa, agurrak eta sinadura (fikziozkoa) behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -82,7 +105,7 @@ d) Ezin duela zerbitzu publikoa ordezkatu, eta erakunde batzuek boluntarioak era
 **A.2.1 Gaia:** Gazteen boluntariotzaren onurak eta mugak.
 
 **A.2.2 Eredu-laburpena:**
-Auzolanaren tradizioa jarraituz, gazte askok boluntario-lana egiten dute elikagai-bankuetan, adinekoekin edo ingurumen-ekimenetan. Horrek zentzua ematen dio denborari, errealitate berriak erakusten ditu eta talde-lana bezalako gaitasunak lantzen ditu. Hala ere, kritikek diote ezin duela zerbitzu publikoa ordezkatu ezta langileen lekua hartu ere. Dena den, gizarte bizi baten seinale da.
+Auzolanaren tradizioa jarraituz, gazte askok boluntario-lana egiten dute elikagai-bankuetan, adinekoekin edo ingurumen-ekimenetan. Horrek zentzua ematen dio denborari, errealitate berriak erakusten ditu eta talde-lana bezalako gaitasunak lantzen ditu. Hala ere, kritikek diote ezin duela zerbitzu publikoa ordezkatu ezta langileen lekua hartu ere. Dena den, boluntariotza gizarte bizi eta solidario baten seinale da.
 
 **A.3.1** haundia → handia · bildu genuen → bildu genituen · zergaitik → zergatik · erantzun genion → erantzun genien · dala → dela · gonbidatuak → gonbidatuta
 
@@ -90,7 +113,23 @@ Auzolanaren tradizioa jarraituz, gazte askok boluntario-lana egiten dute elikaga
 
 **A.3.3** a) lagundu zuten · b) garbituko dugu · c) izango zinatekete · d) parte har dezake / parte hartu ahal du · e) ematen dizkie
 
-**B.1** Artikuluan: izenburua + izen-deiturak. Mezuan: hartzailea, gaia, agurrak, erregistro jasoa. Ideia posibleak: auzolana, onurak, zerbitzu publikoen eztabaida, eskaintza zehatza (noiz, zer egin dezakezun).
+**A.3.4** a) auzolan · b) soldata · c) bizilagun · d) salatu, salatzen · e) kontratatu
+
+**A.3.5** (proposamenak)
+a) Urtebete darama boluntario-lanean, eta egun guztietan joan da.
+b) Euskal Herrian, antzinako ohitura da besteen alde musu truk lan egitea.
+c) Auzokoek elkarrekin egiten zuten lan, dirurik jaso gabe.
+d) Boluntarioek ez lukete egin behar administrazioari dagokion lana.
+e) Zenbait erakundek ez dute langilerik hartzen, boluntarioek egiten baitute lana.
+
+**A.3.6** (proposamenak)
+a) Duela urtebete boluntario hasi zenetik, ez du hutsik egin.
+b) Euskal Herrian aspalditik dago boluntariotza.
+c) Bizilagunak elkartu egiten ziren, eta inork ez zuen soldatarik kobratzen.
+d) Ezinezkoa da boluntariotzak administrazioaren zerbitzua ordezkatzea.
+e) Erakunde batzuek, langileak kontratatu beharrean, boluntarioak erabiltzen dituzte.
+
+**B.1** Derrigorrez: igorlea eta hartzailea, gai-lerroa, agurrak eta sinadura. Komeni da: idazteko arrazoia hasieran, eskaera edo hurrengo urratsa amaieran. Ideia posibleak: zer egiten duzun, zer ikasi duzun, noiz eta non elkartu; ahozkotasun-markak, baina hizkuntza zuzena. Kontuz: hemen erregistro formala ez litzateke egokia.
 
 **B.2 Eredu-erantzuna:**
 Poemak erakusten du bakoitzak gauza txiki bat ekartzen duela, eta elkarrekin bakarrik sortzen dela zerbait handia. Irakurgaiko auzolanaren tradizioak ideia bera du oinarri: bizilagunak elkartuta egiten zituzten bakarrik egin ezin ziren lanak. Gaur, boluntariotzak jarraitzen dio bide horri.

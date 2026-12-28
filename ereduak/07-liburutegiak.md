@@ -53,7 +53,7 @@ Aukeratu erantzun zuzena (bakarra).
 **Testuingurua:** Herriko liburutegiak bere urteurrena ospatuko du, eta egitarauaren atzealdean testu honen gaia eta laburpena argitaratuko ditu.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
-- **A.2.2 Laburpena** (1 puntu): gehienez 60 hitz.
+- **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -77,14 +77,31 @@ c) Jendartean ahoz aho zabaltzen den berri ziurtatu gabea.
 d) Beste herrialde batetik bizitzera etorri den pertsona.
 e) Begiratzen duenaren irudia islatzen duen objektua.
 
+**A.3.4 Aditza moldatu** (0,5 puntu). Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.
+
+a) Atzo, liburuzainak eleberri bat ____ niri. (gomendatu · lehenaldia)
+b) Datorren hilean, udalak liburutegia ____. (itxi · geroaldia)
+c) Ordutegia luzeagoa balitz, ikasleak liburutegian ____. (gelditu · baldintza)
+d) Liburutegira doan ____. (sartu · ahalera, zuek)
+e) Txikitan, ipuin-kontaketetara ____. (joan · ohiturazko lehenaldia, ni)
+
+**A.3.5 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+
+a) Herri txiki askotan, liburutegia da ezer erosi gabe egon daitekeen toki bakarra.
+b) Azken urteotan, liburutegiak herriko plaza bihurtu dira.
+c) Informazio gehiegi dagoen garaian, beharrezkoagoa da hura aukeratzen laguntzen duen norbait.
+d) Ordutegiak murriztu dira, eta langile gutxiagorekin lan egin behar da.
+e) Liburutegia, azken finean, gizarte baten ispilua da.
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Udalak herriko liburutegiaren ordutegia murriztea erabaki du. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Udalak herriko liburutegiaren ordutegia murriztea erabaki du. Idatzi **150-170 hitz**.
 
-- **A aukera — Gutuna** alkateari, erabakia berriz aztertzeko eta azterketa-garaian ordutegia luzatzeko eskatuz. Lekua eta data, agurrak eta sinadura.
-- **B aukera — Iritzi-artikulua** tokiko aldizkarirako: «Liburutegiak, Interneten garaian?». Izenburua eta egilearen izen-deiturak (fikziozkoak).
+- **Gutun formala** alkateari, erabakia berriz aztertzeko eta azterketa-garaian ordutegia luzatzeko eskatuz. Goiburua (igorlearen datuak, data eta hartzailea), agurrak eta sinadura (fikziozkoa) behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -102,7 +119,7 @@ Irakurri aipu hau. Azaldu haren ideia nagusia eta lotu irakurgaiarekin, **50 hit
 **A.2.1 Gaia:** Liburutegien eginkizun berria gizartean eta haiek zaintzeko beharra.
 
 **A.2.2 Eredu-laburpena:**
-Liburutegiak ez dira jada isiltasunerako toki hutsak, baizik eta jarduera askotarikoak eskaintzen dituzten topaguneak, denentzat irekiak eta doakoak. Informazio gehiegiren eta gezurren garaian, gainera, iturri fidagarriak bereizten irakasten dute. Hala ere, aurrekontu-murrizketek ordutegiak eta langileak gutxitu dituzte. Liburutegiak zaintzea elkarbizitza zaintzea da.
+Liburutegiak ez dira jada isiltasunerako toki hutsak, baizik eta jarduera askotarikoak eskaintzen dituzten topaguneak, denentzat irekiak eta doakoak. Informazio gehiegiren eta gezurren garaian, gainera, iturri fidagarriak bereizten irakasten dute. Hala ere, aurrekontu-murrizketek ordutegiak eta langileak gutxitu dituzte. Liburutegiak zaintzea, beraz, elkarbizitza zaintzea ere bada, jakintza guztion eskura jartzen baitute, inor baztertu gabe.
 
 **A.3.1** (proposamenak)
 a) Liburu bat mailegatu ez ezik, irakurketa-talde batean parte har daiteke.
@@ -115,7 +132,18 @@ e) Hura zaintzea liburuak zaintzea da, baita elkarbizitza zaintzea ere.
 
 **A.3.3** a) liburuzain · b) apal · c) zurrumurru · d) etorkin · e) ispilu
 
-**B.1** Gutunean: lekua eta data, hasierako agurra (Alkate jauna/andrea…), amaierako agurra eta sinadura; erregistro jasoa. Artikuluan: izenburua + izen-deiturak. Ideia posibleak: azterketa-garaia, herri txikietako topagunea, iturri fidagarriak, kultura-mozketak.
+**A.3.4** a) gomendatu zidan · b) itxiko du · c) geldituko lirateke · d) sar zaitezkete / sartu ahal zarete · e) joaten nintzen
+
+**A.3.5** -tegi (liburutegi) · -tasun (isiltasun) · -gailu (inprimagailu) · -zain (liburuzain) · -keta (murrizketa, irakurketa) · -garri (fidagarri) · -tza (elkarbizitza, jakintza)
+
+**A.3.6** (proposamenak)
+a) Herri txiki askotan, beste inon ezin da egon dirurik gastatu gabe; liburutegian, bai.
+b) Aspaldi honetan, jendea elkartzeko leku dira liburutegiak.
+c) Zenbat eta informazio gehiago egon, orduan eta laguntza handiagoa behar da aukeratzeko.
+d) Liburutegiek ordu gutxiago ematen dituzte irekita, eta langile-kopurua ere txikitu egin da.
+e) Liburutegian ikusten da, funtsean, nolakoa den gizartea.
+
+**B.1** Derrigorrez: goiburua (igorlearen datuak, data eta hartzailea), agurrak eta sinadura. Erregistro formala, hasieratik amaierara. Ideia posibleak: azterketa-garaia, topagunea izatea, iturri fidagarriak, kultura-mozketak.
 
 **B.2 Eredu-erantzuna:**
 Borgesentzat, liburutegia leku ezin hobea da, jakintzaz eta zoriontasunez betea. Irakurgaiak ideia hori gaurkotzen du: liburutegia denona den topagunea da, edonori ikasteko, irakurtzeko eta besteekin elkartzeko aukera ematen diona. Horregatik, haren balioa ez da liburuetara mugatzen.

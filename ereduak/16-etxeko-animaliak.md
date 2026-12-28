@@ -50,10 +50,10 @@ Aukeratu erantzun zuzena (bakarra).
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Animalia-babesleku batek adopzio-kanpaina bat egingo du, eta webgunean testu honen gaia eta laburpena argitaratuko ditu.
+**Testuingurua:** Animalia-babesleku batek adopzio-kanpaina bat egingo du, eta webgunean testu honen laburpena argitaratuko du.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
-- **A.2.2 Laburpena** (1 puntu): gehienez 60 hitz.
+- **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -77,14 +77,31 @@ e) Babeslekuek herritarrei laguntza ____. (eskatu · orainaldia)
 
 a) arindu · b) nabarmen · c) bulkada · d) ustekabeko · e) sustatu
 
+**A.3.4 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+
+**A.3.5 Definizioak** (0,5 puntu). Aurkitu testuan definizio hauei dagozkien hitzak.
+
+a) Animaliak sendatzen dituen medikua.
+b) Gaixotasun bat saihesteko gorputzean sartzen den gaia.
+c) Etxerik ez duten animaliak hartzen eta zaintzen dituen tokia.
+d) Norbaiti, ordainik eskatu gabe, ematen zaion gauza.
+e) Zerbait egiteko norberak hartzen duen betebeharra.
+
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+
+a) Askorentzat, txakurra familiako kide bat gehiago da.
+b) Txakurrak ibiltzera behartzen gaitu.
+c) Animalia bat izatea erabaki handia da.
+d) Ustekabeko gaixotasunek diru asko eska dezakete.
+e) Animaliei tratu txarrak ematea zigortu egiten da.
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Zure herrian, udaren aurretik, animalien abandonuaren aurkako kanpaina bat egingo da. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Zure herrian, udaren aurretik, animalien abandonuaren aurkako kanpaina bat egingo da. Idatzi **150-170 hitz**.
 
-- **A aukera — Gutuna** alkateari, herrian animalien babesa hobetzeko neurriak proposatuz (babesleku bat, txakurrentzako parkea, informazio-kanpaina…). Lekua eta data, agurrak eta sinadura.
-- **B aukera — Dekalogoa**: «Animalia bat adoptatu aurretik: dekalogoa». Aurkezpena edo sarrera, puntu nagusiak eta itxiera.
+- **Gutun formala** alkateari, herrian animalien babesa hobetzeko neurriak proposatuz. Goiburua (igorlearen datuak, data eta hartzailea), agurrak eta sinadura (fikziozkoa) behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -103,7 +120,7 @@ Irakurri kanpaina-kartel hau. Azaldu haren ideia nagusia eta lotu irakurgaiareki
 **A.2.1 Gaia:** Etxeko animalia bat izateak dakarren ardura.
 
 **A.2.2 Eredu-laburpena:**
-Etxeko animaliak familiako kide bihurtu dira, konpainia eta maitasuna eskaintzen baitituzte. Hala ere, asko bulkadaz hartzen dira eta gero abandonatu, batez ere udan. Animalia batek urte askotan zainketa, denbora eta dirua behar ditu, eta legeek izaki sentikortzat babesten dituzte. Horregatik, adopzioa sustatzen da, eta konpromiso luzea onartu behar da.
+Etxeko animaliak familiako kide bihurtu dira, konpainia eta maitasuna eskaintzen baitituzte. Hala ere, asko bulkadaz hartzen dira eta gero abandonatu, batez ere udan. Animalia batek urte askotan zainketa, denbora eta dirua behar ditu, eta legeek izaki sentikortzat babesten dituzte. Horregatik, adopzioa sustatzen da, eta, hartu aurretik, konpromiso luzea onartu behar da.
 
 **A.3.1** (proposamenak)
 a) Etxean denbora gehiago igarotzen genuenez, animalia-adopzioek gora egin zuten.
@@ -116,7 +133,18 @@ e) Erakunde askoren ustez, hobe da animalia bat adoptatzea erostea baino.
 
 **A.3.3** a) gutxitu, leundu, murriztu, apaldu, eztitu, txikitu · b) argi eta garbi, asko, ikaragarri, izugarri, dezente, nabariki · c) inpultso, gogo-une, kapritxo, apeta, bat-bateko gogo, une bateko gogo · d) ezusteko, bat-bateko, ustegabeko, aurreikusi gabeko, espero gabeko · e) bultzatu, indartu, gomendatu, akuilatu, zabaldu, defendatu
 
-**B.1** Gutunean: lekua eta data, agurrak, sinadura; erregistro jasoa. Dekalogoan: sarrera, puntuak (egitura koherentea), itxiera. Ideia posibleak: denbora, dirua, oporrak, etxebizitza, albaitaria, adopzioa erosketaren aurrean.
+**A.3.4** -tasun (maitasun, gaixotasun, sentikortasun) · -dade (bakardade) · -leku (babesleku) · -bide (konponbide) · -ari (albaitari) · -dura (elikadura) · -kunde (erakunde)
+
+**A.3.5** a) albaitari · b) txerto · c) babesleku · d) opari · e) konpromiso
+
+**A.3.6** (proposamenak)
+a) Jende askok etxekotzat hartzen du txakurra.
+b) Txakurra izanda, nahitaez irten behar dugu paseatzera.
+c) Ondo pentsatu behar da animalia bat etxera ekarri aurretik.
+d) Animalia bat-batean gaixotzen bada, gastu handia izan daiteke.
+e) Legeak zigorra jartzen die animaliei min egiten dietenei.
+
+**B.1** Derrigorrez: goiburua (igorlearen datuak, data eta hartzailea), agurrak eta sinadura. Erregistro formala, hasieratik amaierara. Ideia posibleak: babeslekua, txakurrentzako parkea, informazio-kanpaina, adopzioa sustatzea.
 
 **B.2 Eredu-erantzuna:**
 Kartelak gogorarazten du animalia ez dela behin erabili eta ahazteko opari bat, urte luzez zaindu beharreko izakia baizik. Irakurgaiak ere ohartarazten du animalia asko bulkadaz oparitzen direla eta gero abandonatu egiten direla. Biek konpromisoaren garrantzia azpimarratzen dute.

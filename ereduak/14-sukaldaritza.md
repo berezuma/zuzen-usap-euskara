@@ -27,10 +27,10 @@ d) Zer egiten dute ikasleek ikastetxe batzuetako sukaldaritza-tailerretan?
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Ikastetxeko jantokiko batzordeak elikadura osasungarriari buruzko kartel bat prestatu du, eta testu honen gaia eta laburpena jarriko ditu.
+**Testuingurua:** Ikastetxeko jantokiko batzordeak elikadura osasungarriari buruzko kartel bat prestatu du, eta testu honen gaia jarriko du.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
-- **A.2.2 Laburpena** (1 puntu): gehienez 60 hitz.
+- **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -52,14 +52,33 @@ e) Ikasle askok lehen aldiz zuritu dute patata bat.
 
 **A.3.3 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
 
+**A.3.4 Aditza moldatu** (0,5 puntu). Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.
+
+a) Atzo, amonak errezeta bat ____ niri. (irakatsi · lehenaldia)
+b) Igandean, guk bazkaria ____. (prestatu · geroaldia)
+c) Denbora gehiago banu, afaria egunero ____. (prestatu · baldintza, nik)
+d) Ikasleek merkatuan sasoiko produktuak ____. (aukeratu · ahalera)
+e) Lehen, senideak mahaiaren inguruan ____. (bildu · ohiturazko lehenaldia)
+
+**A.3.5 Sinonimoak** (0,5 puntu). Eman sinonimo bana, testuko esanahiaren arabera.
+
+a) ahuldu · b) erosotasun · c) ordain · d) onura · e) trebetasun
+
+**A.3.6 Berridazketak** (0,5 puntu). Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.
+
+a) Erosotasun horrek ordaina du: produktu horiek gatz gehiegi izan ohi dute. (izan ere)
+b) Elikadura txarra gaixotasun kroniko askoren atzean dago. (eragin)
+c) Sukaldatzen jakiteak, osasunaz gain, beste onura batzuk ere baditu. (ez ezik)
+d) Sukaldatzea ez da emakumeen zeregina. (dagokie)
+e) Ikasgai gutxik ematen dute halako saririk. (gehienek)
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Zure ikastetxeak hautazko ikasgai berri bat sortu nahi du, eta sukaldaritza da aukeretako bat. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Herriko liburutegiak «Sukaldeko istorioak» izeneko bilduma argitaratuko du, gazteen narrazioekin. Idatzi **150-170 hitz**.
 
-- **A aukera — Iritzi-artikulua** ikastetxeko aldizkarirako: «Sukaldaritza, derrigorrezko ikasgaia?». Izenburua eta egilearen izen-deiturak (fikziozkoak).
-- **B aukera — Mezu elektronikoa** ikastetxeko zuzendaritzari, sukaldaritza-tailer bat proposatuz eta antolaketa azalduz. Hartzailea, gaia eta agurrak.
+- **Literatur testua: narrazio laburra** bildumarako: sukalde batean gertatzen den istorio bat, plater batek gogora ekarritako oroitzapen batekin. Izenburua eta sinadura (fikziozkoa) behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -82,7 +101,7 @@ d) Merkatura joan, sasoiko produktuak aukeratu eta errezeta errazak prestatzen i
 **A.2.1 Gaia:** Sukaldatzen jakitearen garrantzia eta galtzen ari den ohitura berreskuratzeko beharra.
 
 **A.2.2 Eredu-laburpena:**
-Lan-ordutegiek, presak eta janari prestatuek sukaldatzeko ohitura ahuldu dute, eta belaunaldien arteko jakintza galtzen ari da. Janari prestatuak erosoak dira, baina osasungaitzak. Sukaldatzen jakiteak, aldiz, osasuna, aurrezpena, autonomia eta harremanak eskaintzen ditu. Horregatik, ikastetxe batzuek tailerrak antolatzen dituzte: sukaldatzea denon oinarrizko trebetasuna da.
+Lan-ordutegiek, presak eta janari prestatuek sukaldatzeko ohitura ahuldu dute, eta belaunaldien arteko jakintza galtzen ari da. Janari prestatuak erosoak dira, baina osasungaitzak. Sukaldatzen jakiteak, aldiz, osasuna, aurrezpena, autonomia eta harremanak eskaintzen ditu. Horregatik, ikastetxe batzuek tailerrak antolatzen dituzte: sukaldatzea ez da emakumeen edo sukaldarien kontua soilik, guztiok bizitzeko behar dugun oinarrizko trebetasuna baizik.
 
 **A.3.1** a) otordu · b) kontserbagarri · c) nutrizionista · d) sasoiko · e) ofizio
 
@@ -95,7 +114,18 @@ e) Ikasle askok ez zuten inoiz patatarik zuritu.
 
 **A.3.3** -tasun (erosotasun, gaixotasun, trebetasun) · -garri (kontserbagarri) · -ista (nutrizionista) · -ari (sukaldari) · -pen (aurrezpen) · -tza (jakintza, sukaldaritza) · -dura (elikadura)
 
-**B.1** Artikuluan: izenburua + izen-deiturak. Mezuan: hartzailea, gaia, agurrak, erregistro jasoa. Ideia posibleak: osasuna, autonomia, genero-rolak, tailerraren egitura (noiz, non, nork irakatsi).
+**A.3.4** a) irakatsi zidan · b) prestatuko dugu · c) prestatuko nuke · d) aukera ditzakete / aukeratu ahal dituzte · e) biltzen ziren
+
+**A.3.5** a) makaldu, indargabetu, moteldu, gutxitu · b) erraztasun, komoditate · c) prezio, kostu, truke · d) mesede, abantaila, etekin, alde on · e) gaitasun, abilezia, abilidade, trebezia
+
+**A.3.6** (proposamenak)
+a) Erosotasun horrek ordaina du; izan ere, produktu horiek gatz gehiegi izan ohi dute.
+b) Elikadura txarrak gaixotasun kroniko asko eragiten ditu.
+c) Sukaldatzen jakitea osasunerako ez ezik, beste gauza batzuetarako ere ona da.
+d) Sukaldatzea ez dagokie emakumeei bakarrik.
+e) Ikasgai gehienek ez dute halako saririk ematen.
+
+**B.1** Derrigorrez: izenburua eta sinadura. Komeni da: ikuspuntu eta denbora koherenteak, deskribapena eta elkarrizketa, eta amaiera iradokitzailea. Ideia posibleak: usainak eta zaporeak, amonaren errezeta galdua, elkarrizketa mahaian, objektu bat ardatz (koilara, koadernoa).
 
 **B.2 Eredu-erantzuna:**
 Komikiak erakusten du bideoek ezin dutela sukaldaritzaren esperientzia osoa transmititu: usaina eta amonaren jakintza falta zaizkie. Irakurgaiak ere dio gazteek errezetak pantailan ikusten dituztela, baina gutxik sukaldatzen dutela, eta belaunaldien arteko jakintza galtzen ari dela.

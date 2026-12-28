@@ -29,10 +29,10 @@ d) Zer neurri proposatzen dira egoera hobetzeko?
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Ikastetxeko osasun-astean, gurasoei buletin bat bidaliko zaie, eta testu honen gaia eta laburpena jasoko ditu.
+**Testuingurua:** Ikastetxeko osasun-astean, gurasoei buletin bat bidaliko zaie, eta testu honen laburpena jasoko du.
 
 - **A.2.1 Gaia** (0,5 puntu): adierazi testuaren gaia esaldi bakarrean, zure hitzak erabiliz.
-- **A.2.2 Laburpena** (1 puntu): idatzi testuaren laburpena, gehienez 60 hitzean. Ez kopiatu testuko esaldiak eta ez erabili «egileak dioenez» erako egiturarik.
+- **A.2.2 Laburpena** (1 puntu): idatzi testuaren laburpena, 50-60 hitzetan. Ez kopiatu testuko esaldiak eta ez erabili «egileak dioenez» erako egiturarik.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -52,14 +52,37 @@ c) Lo gehiago egingo bagenu, erneago ____. (egon · baldintza, gu)
 d) Nahi baduzu, zu ere gure taldean ____. (sartu · ahalera, zu)
 e) Gurasoek mugikorra gauean kentzeko ____ guri. (eskatu · orainaldia)
 
+**A.3.4 Definizioak** (0,5 puntu). Aurkitu testuan definizio hauei dagozkien hitzak.
+
+a) Lotan dagoena ezarritako orduan esnarazten duen tresna.
+b) Lo egiteko gogoa edo beharra.
+c) Gertatutakoa edo ikasitakoa gogoan gordetzeko gaitasuna.
+d) Hurrengo eguna, beste baten ondorengoa.
+e) Aditu batek zerbait hobetzeko ematen duen aholkua.
+
+**A.3.5 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+
+a) Gazteek ez dute logurarik sentitzen gauerdia igaro arte.
+b) Pantailek egoera okertu egiten dute.
+c) Nerabe gehienek badakite gehiago lo egin beharko luketela, baina gutxik betetzen dute gomendio hori.
+d) Ikasitakoa loaldian finkatzen denez, gau txarra egiten duenak ikasitakoaren zati bat galtzen du.
+e) Loa ez da denbora galtzea; biharamuna prestatzeko modurik onena da.
+
+**A.3.6 Berridazketak** (0,5 puntu). Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.
+
+a) Gazteek ez dute logurarik sentitzen gauerdia igaro arte. (ondoren)
+b) Pantailek egoera okertu egiten dute. (okerragoa)
+c) Nerabe gehienek badakite gehiago lo egin beharko luketela, baina gutxik betetzen dute gomendio hori. (arren)
+d) Ikasitakoa loaldian finkatzen denez, gau txarra egiten duenak ikasitakoaren zati bat galtzen du. (horregatik)
+e) Loa ez da denbora galtzea; biharamuna prestatzeko modurik onena da. (baizik eta)
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Zure herriko udalak gazteen osasunari buruzko kanpaina bat antolatu du, eta herritarren iritzia jaso nahi du. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Zure herriko udalak gazteen osasunari buruzko kanpaina bat antolatu du, eta herritarren iritzia jaso nahi du. Idatzi **150-170 hitz**.
 
-- **A aukera — Iritzi-artikulua** herriko aldizkarirako: «Eskolak beranduago hasi beharko lirateke?». Izenburua eta egilearen izen-deiturak (fikziozkoak) jarri behar dituzu.
-- **B aukera — Mezu elektronikoa** zure ikastetxeko zuzendaritzari, ikasleen loa zaintzeko neurri bat proposatuz. Hartzailea, gaia eta agurrak idatzi behar dituzu, erregistro egokian.
+- **Iritzi-artikulua** herriko aldizkarirako: «Eskolak beranduago hasi beharko lirateke?». Izenburua eta sinadura (fikziozkoa) behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -84,7 +107,7 @@ d) Ordu berean oheratzea, logelatik mugikorra ateratzea, arratsaldean kafeinarik
 **A.2.1 Gaia:** Nerabeen lo-gabezia: zergatiak, ondorioak eta konponbideak.
 
 **A.2.2 Eredu-laburpena:**
-Nerabe askok behar baino gutxiago egiten dute lo, ez alferkeriagatik, baizik eta barne-erlojua atzeratu egiten zaielako eta pantailek oheratzea luzatzen dutelako. Horren ondorioz, arreta, oroimena eta umorea kaltetzen dira, eta ikasitakoa ez da ondo finkatzen. Ohitura erregularrek, logelan mugikorrik ez izateak eta eskolak beranduago hasteak egoera hobetu dezakete.
+Nerabe askok behar baino gutxiago egiten dute lo, ez alferkeriagatik, baizik eta barne-erlojua atzeratu egiten zaielako eta pantailek oheratzea luzatzen dutelako. Horren ondorioz, arreta, oroimena eta umorea kaltetzen dira, eta ikasitakoa ez da ondo finkatzen. Ohitura erregularrek, logelan mugikorrik ez izateak eta eskolak beranduago hasteak egoera nabarmen hobetu dezakete, adituen ustez.
 
 **A.3.1** Ikasleak → Ikasleek · haundiz → handiz · Hondoren → Ondoren · bapatean → bat-batean · garrantzitsuak dira → garrantzitsua da · Zihur → Ziur
 
@@ -92,7 +115,23 @@ Nerabe askok behar baino gutxiago egiten dute lo, ez alferkeriagatik, baizik eta
 
 **A.3.3** a) etorriko dira · b) gomendatu zigun · c) egongo ginateke · d) sar zaitezke / sartu ahal zara · e) eskatzen digute
 
-**B.1** Artikuluan: izenburua + izen-deiturak. Mezuan: hartzailea, gaia, hasierako eta amaierako agurrak, erregistro jasoa. Ideia posibleak: barne-erlojua, errendimendua, garraio- eta lan-ordutegiak (kontrako argudioa), asteburuko lo-zorra.
+**A.3.4** a) iratzargailu · b) logura · c) oroimen · d) biharamun · e) gomendio
+
+**A.3.5** (proposamenak)
+a) Gauerdia baino lehen, gazteak ez dira logaletzen.
+b) Pantailen eraginez, arazoa larriagotu egiten da.
+c) Nerabeek, oro har, jakin badakite lo gehiago behar dutela, baina gutxi dira aholku horri jarraitzen diotenak.
+d) Gaizki lo egiten duenak ez du ikasitako guztia gogoan gordetzen, ezagutzak lo gaudela finkatzen baitira.
+e) Lo egitea ez da alferrikakoa: hurrengo egunerako prest egoteko biderik egokiena da.
+
+**A.3.6** (proposamenak)
+a) Gazteek gauerdiaren ondoren bakarrik sentitzen dute logura.
+b) Pantailen erruz, egoera okerragoa da.
+c) Nerabe gehienek gehiago lo egin beharko luketela jakin arren, gutxik betetzen dute gomendio hori.
+d) Ikasitakoa loaldian finkatzen da; horregatik, gau txarra egiten duenak ikasitakoaren zati bat galtzen du.
+e) Loa ez da denbora galtzea, baizik eta biharamuna prestatzeko modurik onena.
+
+**B.1** Derrigorrez: izenburua eta sinadura. Komeni da: tesi argia, argudioak adibideekin, kontra-argudio bat eta amaiera. Ideia posibleak: barne-erlojua, errendimendua, garraio- eta lan-ordutegiak (kontrako argudioa), asteburuko lo-zorra.
 
 **B.2 Eredu-erantzuna:**
 Poemak umorez erakusten du zein zaila den mugikorra gauean ez begiratzea: borondate ona izan arren, behin eta berriz erortzen gara. Irakurgaiak ohitura horren ondorioa azaltzen du: pantailek oheratzea atzeratzen dute eta lo gutxiago egiten dugu. Horregatik gomendatzen da mugikorra logelatik ateratzea.

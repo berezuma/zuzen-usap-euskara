@@ -1,4 +1,228 @@
 {
+ "idazlana": [
+  {
+   "id": "idazlana-zuzenketa",
+   "arloa": "Zuzenketa",
+   "gaia": "0",
+   "izenburua": "Nola zuzentzen den idazlana",
+   "galderak": [],
+   "testua": [
+    "Idazlanak **2 puntu** balio ditu, eta 150-170 hitz idatzi behar dira. Azterketan genero bakarra eskatuko dizute, sei hauetako bat: mezu elektronikoa, gutun formala, dekalogoa, iritzi-artikulua, azalpen-testu zientifiko dibulgatiboa edo narrazio laburra. Ez dago beste aukerarik; beraz, seiak prestatu behar dituzu.",
+    "Errubrikak lau atal ditu, eta bakoitzean 0,5, 0,25 edo 0 lor daiteke: **egokitasuna**, **edukia eta ideien garapena**, **koherentzia eta kohesioa**, eta **baliabide linguistikoak**.",
+    "Gutxieneko hitzetara iristen ez bazara, puntuak kentzen dira: 130-149 hitz, −0,5; 110-129 hitz, −1; 109 edo gutxiago, −1,5. 170 hitzetik gorakoa ez da zuzentzen, baina zuzentzaileak eskuzabalak dira esaldi edo ideia bat amaitzeko pixka bat luzatzen bazara (180 hitzeko idazlana osorik zuzentzen da).",
+    "Ortografia eta gramatika ez dira errubrikan sartzen: azterketa osoan batera zenbatzen dira. Hala ere, akatsek testua ulertezin bihurtzen badute, idazlanak 0 puntu ditu."
+   ],
+   "kontzeptuak": [
+    [
+     "Egokitasuna",
+     "Eskatutakoa egitea, generoaren konbentzioak betetzea eta erregistro egokia erabiltzea."
+    ],
+    [
+     "Edukia",
+     "Eskatutakoari lotutako ideia sendoak, argudio eta adibideekin garatuta."
+    ],
+    [
+     "Koherentzia eta kohesioa",
+     "Paragrafo argiak, ideien ordena logikoa, errepikapenik ez eta lokailu egokiak."
+    ],
+    [
+     "Baliabide linguistikoak",
+     "B2 mailako lexikoa eta morfosintaxia, kalkorik gabe, eta puntuazio zuzena."
+    ]
+   ],
+   "gogoratu": [
+    "150-170 hitz",
+    "Sei genero, aukerarik gabe",
+    "Derrigorrezko elementu bat edo denak falta badira: −0,25 guztira"
+   ]
+  },
+  {
+   "id": "mezua",
+   "arloa": "Testu-generoak",
+   "gaia": "1",
+   "izenburua": "Mezu elektronikoa",
+   "galderak": [],
+   "testua": [
+    "Mezua formala edo ez-formala izan daiteke, eta lehenengo erabakia hori da: nori idazten diozu, eta zertarako? Erregistroa hasieratik amaierara mantendu behar da.",
+    "Egitura: lehenik, idazteko arrazoia; gero, gaiaren eduki nagusia, paragrafo laburretan (gai bat paragrafo bakoitzean); amaieran, eskaera, hurrengo urratsa edo eskerrak.",
+    "Mezu formalean, leundu eskaerak: «eskertuko nizuke…», «bidal zenezake…?», «jakin nahiko nuke ea…». Ez-formalean, ahozkotasun-markak, laburdurak edo emotikonoak onartzen dira, baita hitanoa ere."
+   ],
+   "kontzeptuak": [
+    [
+     "Igorlea eta hartzailea",
+     "«Nork: …» eta «Nori: …» lerroak."
+    ],
+    [
+     "Gai-lerroa",
+     "«Gaia: …», laburra eta informatiboa."
+    ],
+    [
+     "Agurrak",
+     "Hasieran eta amaieran, hartzailearekiko harremanaren araberakoak."
+    ],
+    [
+     "Sinadura",
+     "Amaieran, asmatutako izen batekin: ez jarri inoiz zurea."
+    ]
+   ],
+   "gogoratu": [
+    "Aukeratu erregistroa idazten hasi aurretik",
+    "Eranskinik aipatzen baduzu, esan testuan",
+    "Derrigorrezko elementu bat edo denak falta badira: −0,25 guztira"
+   ]
+  },
+  {
+   "id": "gutuna",
+   "arloa": "Testu-generoak",
+   "gaia": "2",
+   "izenburua": "Gutun formala",
+   "galderak": [],
+   "testua": [
+    "Eskabidea, kexa, proposamena edo aholkua izan daiteke. Mezu formalaren antzekoa da, baina goiburu osoa behar du, eta erregistro formala sistematikoki erabili behar da.",
+    "Egitura: sarreran, idazteko arrazoia edo helburua; garapenean, ideia eta argudio nagusiak; itxieran, laburpena, eskabidea, erantzun-eskea edo esker ona.",
+    "Erabili lehen eta bigarren pertsona («idazten dizut», «eskatzen dizuegu»), kausazko eta helburuzko perpausak, eta esperientzia zehatzak argudioak indartzeko; ez utzi, ordea, kontakizuna nagusitzen."
+   ],
+   "kontzeptuak": [
+    [
+     "Goiburua",
+     "Igorlearen datuak, data eta hartzailea."
+    ],
+    [
+     "Agurrak",
+     "Hasieran eta amaieran, hartzailearekiko harremanaren araberakoak."
+    ],
+    [
+     "Sinadura",
+     "Amaieran, asmatutako izen batekin: ez jarri inoiz zurea."
+    ]
+   ],
+   "gogoratu": [
+    "Goiburuak hiru osagai ditu: igorlea, data eta hartzailea",
+    "Agurraren adibidea: «Alkate andrea:» … «Adeitasunez,»",
+    "Derrigorrezko elementu bat edo denak falta badira: −0,25 guztira"
+   ]
+  },
+  {
+   "id": "dekalogoa",
+   "arloa": "Testu-generoak",
+   "gaia": "3",
+   "izenburua": "Dekalogoa",
+   "galderak": [],
+   "testua": [
+    "Aholku edo aginduen zerrenda da, irakurleari zerbait nola egin azaltzeko. Izenak hamar iradokitzen badu ere, gutxienez zortzi aholku behar dira.",
+    "Egitura: sarrera laburra (helburua eta hartzaileak), aholkuak eta amaierako gogoeta edo aholku orokorra. Aholkuak eskematikoak edo hitz lauzkoak izan daitezke.",
+    "Eutsi egitura sintaktiko berari zerrenda osoan: agintera («egin ezazu») edo orainaldi inpertsonala («aukeratzen da»), baina ez biak nahasian. Prozedura bat bada, erabili denbora-antolatzaileak: lehenik, ondoren, azkenik."
+   ],
+   "kontzeptuak": [
+    [
+     "Izenburua",
+     "Adibidez: «Nola…?», «Zortzi aholku…», «…rako dekalogoa»."
+    ],
+    [
+     "Gutxienez 8 aholku",
+     "Zenbakituta, bakoitza ideia bakar batekin."
+    ]
+   ],
+   "gogoratu": [
+    "Zortzi aholku gutxienez, ez zertan hamar",
+    "Egitura bera aholku guztietan",
+    "Derrigorrezko elementu bat edo denak falta badira: −0,25 guztira"
+   ]
+  },
+  {
+   "id": "artikulua",
+   "arloa": "Testu-generoak",
+   "gaia": "4",
+   "izenburua": "Iritzi-artikulua",
+   "galderak": [],
+   "testua": [
+    "Zure iritzia argudiatzeko testua da, egunkari, aldizkari edo blog baterako.",
+    "Egitura: irakurlea harrapatzeko sarrera (gertaera, pasadizo edo galdera bat), tesi argia, argudioak adibide eta datuekin, kontra-argudio bat eta haren ezeztapena, eta amaiera (ondorioa, proposamena edo galdera irekia).",
+    "Lehen pertsona, iritzi-formulak («nire ustez»), galdera erretorikoak eta ironia ondo datozkio. Erabili askotariko lokailuak aurkaritza, kausa eta ondorioa adierazteko."
+   ],
+   "kontzeptuak": [
+    [
+     "Izenburua",
+     "Testuaren lehen lerroan, laburra eta gaiari lotua."
+    ],
+    [
+     "Sinadura",
+     "Amaieran, asmatutako izen batekin: ez jarri inoiz zurea."
+    ],
+    [
+     "Blog-sarrera bada",
+     "Etiketak eta iruzkinak egiteko gonbita ere behar ditu."
+    ]
+   ],
+   "gogoratu": [
+    "Tesia lehen paragrafoetan, argi",
+    "Kontra-argudio batek testua sendotzen du",
+    "Derrigorrezko elementu bat edo denak falta badira: −0,25 guztira"
+   ]
+  },
+  {
+   "id": "azalpena",
+   "arloa": "Testu-generoak",
+   "gaia": "5",
+   "izenburua": "Azalpen-testu zientifiko dibulgatiboa",
+   "galderak": [],
+   "testua": [
+    "Gai zientifiko edo tekniko bat aditua ez den irakurleari azaltzeko testua da. Azaltzea da helburua, ez iritzia ematea.",
+    "Egitura: sarreran, gaia aurkeztu eta testuinguruan kokatu; garapenean, fenomenoaren ezaugarriak, funtzionamendua, arrazoiak edo ondorioak azaldu; amaieran, ideia nagusiak laburbildu eta hausnarketa labur bat egin.",
+    "Erabili hirugarren pertsona eta orainaldia, eta saihestu «nire ustez» bezalakoak. Termino teknikoak azaldu definizio, sinonimo edo aposizio batekin, eta lagundu irakurleari eguneroko adibide eta konparazioekin."
+   ],
+   "kontzeptuak": [
+    [
+     "Izenburua",
+     "Testuaren lehen lerroan, laburra eta gaiari lotua."
+    ],
+    [
+     "Sinadura",
+     "Amaieran, asmatutako izen batekin: ez jarri inoiz zurea."
+    ]
+   ],
+   "gogoratu": [
+    "Objektiboa: hirugarren pertsona",
+    "Termino tekniko bakoitza, azalduta",
+    "Derrigorrezko elementu bat edo denak falta badira: −0,25 guztira"
+   ]
+  },
+  {
+   "id": "narrazioa",
+   "arloa": "Testu-generoak",
+   "gaia": "6",
+   "izenburua": "Literatur testua: narrazio laburra",
+   "galderak": [],
+   "testua": [
+    "Istorio labur bat sortu behar duzu. 150-170 hitzetan ez dago leku askorik: aukeratu une bat, pertsonaia gutxi eta espazio bakar bat.",
+    "Egitura klasikoa erabil dezakezu (hasiera, korapiloa, ebazpena eta amaiera), baina ez da nahitaezkoa: ekintzaren erdian ere has zaitezke (in media res). Ikuspuntua, denbora eta espazioa koherenteak izan behar dira.",
+    "Tartekatu narrazioa, deskripzioa eta elkarrizketa. Iradoki dena azaldu beharrean, eta erabili baliabide estilistikoak neurrian: metaforak, paralelismoak, pertsonifikazioak."
+   ],
+   "kontzeptuak": [
+    [
+     "Izenburua",
+     "Testuaren lehen lerroan, laburra eta gaiari lotua."
+    ],
+    [
+     "Sinadura",
+     "Amaieran, asmatutako izen batekin: ez jarri inoiz zurea."
+    ],
+    [
+     "In media res",
+     "Narrazioa ekintzaren erdian hastea."
+    ],
+    [
+     "Elipsia",
+     "Zerbait kontatu gabe uztea, irakurleak osa dezan."
+    ]
+   ],
+   "gogoratu": [
+    "Une bat, pertsonaia gutxi, espazio bat",
+    "Aditz-denborak koherente",
+    "Derrigorrezko elementu bat edo denak falta badira: −0,25 guztira"
+   ]
+  }
+ ],
  "gizartea": [
   {
    "id": "aniztasuna",
@@ -6,10 +230,10 @@
    "gaia": "1",
    "izenburua": "Hizkuntza-aniztasuna munduan",
    "testua": [
-    "Munduan 6.000-7.000 hizkuntza inguru daude, eta 200 inguru estatu baino ez. Eleaniztasuna da, beraz, egoera ohikoena; «Estatu bat, hizkuntza bat» eskema salbuespena da, eta hizkuntza txiki eta gutxituentzat kaltegarria.",
+    "Munduan 7.000 hizkuntza inguru daude, eta 195 bat estatu baino ez. Eleaniztasuna da, beraz, egoera ohikoena; «Estatu bat, hizkuntza bat» eskema salbuespena da, eta hizkuntza txiki eta gutxituentzat kaltegarria.",
     "Hizkuntzak hiru modutara sailka daitezke: filogenetikoki (jatorriaren arabera, familiatan: indoeuroparra da hiztun gehien dituena), tipologikoki (egitura gramatikalaren arabera) eta soziolinguistikoki (hizkuntza handiak, txikiak eta gutxituak).",
     "Euskara genetikoki isolatua da: ez zaio ahaiderik ezagutzen, eta Europako hizkuntza ez-indoeuropar bakanetako bat da. Tipologikoki eranskaria da, hungariera edo japoniera bezala. Soziolinguistikoki txikia eta gutxitua da. Lurralde administratiboki zatitu batean hitz egiten da, eta horrek estatus juridiko desberdinak dakartza: ofiziala EAEn, eremuaren araberakoa Nafarroan, eta ez-ofiziala Ipar Euskal Herrian.",
-    "Euskal Herrian beste hizkuntza batzuk ere hitz egiten dira edo egin izan dira: gaztelania, frantsesa eta gaskoia (Baionaldean)."
+    "Euskal Herrian beste hizkuntza batzuk ere hitz egiten dira edo egin izan dira: gaztelania, frantsesa eta gaskoia (Baionaldean). Azken hamarkadetan, gainera, migratzaileekin batera beste hizkuntza asko iritsi dira."
    ],
    "kontzeptuak": [
     [
@@ -38,7 +262,7 @@
     ]
    ],
    "gogoratu": [
-    "6.000-7.000 hizkuntza / 200 inguru estatu",
+    "7.000 hizkuntza inguru / 195 bat estatu",
     "Euskara: isolatua, eranskaria, txikia eta gutxitua",
     "Mitoak: ez dago hizkuntza «primitiborik», eta zailtasuna erlatiboa da"
    ],
@@ -602,7 +826,7 @@
   {
    "id": "narratiba-xx",
    "arloa": "C. Modernitatetik postmodernitatera",
-   "gaia": "6",
+   "gaia": "6.1",
    "izenburua": "XX. mende amaierako narratiba",
    "galderak": [
     "l07",
@@ -637,7 +861,7 @@
   {
    "id": "poesia-xx",
    "arloa": "C. Modernitatetik postmodernitatera",
-   "gaia": "7",
+   "gaia": "6.2",
    "izenburua": "XX. mende amaierako poesia",
    "galderak": [
     "l08"
@@ -669,7 +893,7 @@
   {
    "id": "irakurgaiak",
    "arloa": "Nahitaezko irakurgaiak",
-   "gaia": "8",
+   "gaia": "7",
    "izenburua": "Irakurgaiak prestatzeko gida",
    "galderak": [
     "r01",
@@ -687,7 +911,7 @@
    ],
    "testua": [
     "Hiru nahitaezko irakurgai daude: Bernardo Atxagaren Bi anai (1985; berridatzitako edizio berria ere irakur daiteke, eta azterketan bien arteko aldeak kontuan hartuko dira), Karmele Jaioren Aitaren etxea (2019), eta Miren Agur Meaberen Azalaren kodea (2001, poema-liburua).",
-    "Galderak irekiak izango dira, eta liburuak irakurri dituzula erakutsi beharko duzu: forma, edukia, hausnarketa eta sorkuntza. Ez da buruz ikastea; zure irakurketa arrazoitzea baizik.",
+    "Galderak irekiak izango dira, eta liburuak irakurri dituzula erakutsi beharko duzu: forma, edukia, hausnarketa eta sorkuntza. Ez da buruz ikastea; zure irakurketa arrazoitzea baizik. Azterketan, irakurgaiari buruzko galderak (3.1) puntu bat balio du, eta 50-70 hitzetan erantzun behar da.",
     "Liburu bakoitzerako, egin fitxa bat: pertsonaiak eta haien bilakaera; narratzailea eta ikuspegia; denboraren antolaketa; espazioa; gai nagusiak; sinboloak; izenburuaren esanahia; amaieraren interpretazioa; eta pasarte gakoak, orrialde-zenbakiekin. Poema-liburuan: gai nagusiak, irudi errepikatuak, baliabide estilistikoak eta zure poema gogokoenak."
    ],
    "kontzeptuak": [

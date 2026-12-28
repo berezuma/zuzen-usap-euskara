@@ -27,10 +27,10 @@ d) Zer behar da, egilearen ustez, akatsetatik benetan ikasteko?
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Ikasleen ordezkaritzak ikasturte hasierako tutoretza-saio baterako materiala prestatu du, eta testu honen gaia eta laburpena sartuko ditu.
+**Testuingurua:** Ikasleen ordezkaritzak ikasturte hasierako tutoretza-saio baterako materiala prestatu du, eta testu honen gaia sartuko du.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
-- **A.2.2 Laburpena** (1 puntu): gehienez 60 hitz.
+- **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -52,14 +52,33 @@ e) Akatsa aztertu, ulertu eta zuzentzea da ikasteko modurik eraginkorrena.
 
 **A.3.3 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
 
+**A.3.4 Aditza moldatu** (0,5 puntu). Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.
+
+a) Atzo, ikasle batek eskua ____. (altxatu · lehenaldia)
+b) Bihar, irakasleak akatsak ____ guri. (azaldu · geroaldia)
+c) Okertzeko beldurrik ez bagenu, gehiago ____. (saiatu · baldintza, gu)
+d) Akatsetatik asko ____. (ikasi · ahalera, guk)
+e) Lehen, irakasleek puntuak ____ niri akatsengatik. (kendu · ohiturazko lehenaldia)
+
+**A.3.5 Sinonimoak** (0,5 puntu). Eman sinonimo bana, testuko esanahiaren arabera.
+
+a) beldur · b) porrot · c) bukaera · d) ospetsu · e) eraginkor
+
+**A.3.6 Berridazketak** (0,5 puntu). Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.
+
+a) Akatsa lotsarekin lotzen dugu, eta lotsak isilarazi egiten gaitu. (horregatik)
+b) Azterketetan akats bakoitzak puntuak kentzen ditu. (-gatik)
+c) Haientzat, porrota ez zen bukaera, bidearen zati bat baizik. (ezpada)
+d) Akatsei beldurra kentzea ez da arduragabekeria. (esan nahi)
+e) Ikasgela ez da agertoki bat; tailer bat da. (baizik)
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Zure ikastetxeak «Akatsetatik ikasi» izeneko jardunaldia antolatu du. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Zure ikastetxeak «Akatsetatik ikasi» izeneko narrazio-lehiaketa antolatu du. Idatzi **150-170 hitz**.
 
-- **A aukera — Iritzi-artikulua** ikastetxeko aldizkarirako: «Notak ala ikaskuntza?». Izenburua eta egilearen izen-deiturak (fikziozkoak).
-- **B aukera — Hitzaldia** jardunaldiaren hasieran 1. Batxilergoko ikasleen aurrean irakurtzeko. Entzuleei zuzendutako agurra, sarrera, garapena eta amaierako eskerrak.
+- **Literatur testua: narrazio laburra** lehiaketarako: kontatu akats baten istorioa, protagonistari zerbait aldatu diona. Izenburua eta sinadura (fikziozkoa) behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -93,7 +112,18 @@ e) Ikasteko modurik eraginkorrena akatsa aztertu, ulertu eta zuzentzea da.
 
 **A.3.3** -tasun (isiltasun) · -tzaile (asmatzaile) · -kuntza (aurkikuntza) · -keta (jaurtiketa) · -keria (arduragabekeria) · -lari (jokalari, zientzialari) · -ari (musikari) · -kor (eraginkor) · -tsu (ospetsu)
 
-**B.1** Artikuluan: izenburua + izen-deiturak. Hitzaldian: entzuleei agurra (Ikaskide maiteok…), sarrera, garapena, eskerrak amaieran; erregistro jasoa baina hurbila. Ideia posibleak: notaren presioa, giro segurua, akatsak aztertzeko ohiturak, adibide pertsonal bat.
+**A.3.4** a) altxatu zuen · b) azalduko dizkigu · c) saiatuko ginateke · d) ikas dezakegu / ikasi ahal dugu · e) kentzen zizkidaten
+
+**A.3.5** a) izu, ikara · b) huts egite, hutsegite, frakaso · c) amaiera, azken, akabera · d) famatu, ezagun, entzutetsu, izen handiko · e) efikaz, emankor, egoki, baliagarri
+
+**A.3.6** (proposamenak)
+a) Akatsa lotsarekin lotzen dugu; horregatik, isildu egiten gara.
+b) Azterketetan, akats bakoitzagatik puntuak kentzen dira.
+c) Haientzat, porrota ez zen bukaera, ezpada bidearen zati bat.
+d) Akatsei beldurra kentzeak ez du esan nahi arduragabea izatea.
+e) Ikasgela ez da agertoki bat, tailer bat baizik.
+
+**B.1** Derrigorrez: izenburua eta sinadura. Komeni da: ikuspuntu eta denbora koherenteak, deskribapena eta elkarrizketa, eta amaiera iradokitzailea. Ideia posibleak: azterketa, kirol-partida edo kontzertu bateko hutsegitea; beldurra eta lotsa; ustekabeko aurkikuntza; hasiera ekintzaren erdian (in media res).
 
 **B.2 Eredu-erantzuna:**
 Ipuinak erakusten du arrakasta aurreko porroten emaitza dela, nahiz eta besteek arrakasta bakarrik ikusi. Irakurgaiak ere hala dio: burmuinak akatsetatik ikasten du, eta zientzialariek eta kirolariek behin eta berriz huts egiten dute aurrera egin aurretik. Akatsak, beraz, bidearen zati dira.

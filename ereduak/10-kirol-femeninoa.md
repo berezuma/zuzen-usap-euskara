@@ -27,10 +27,10 @@ d) Zein desberdintasun daude oraindik?
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Herriko kirol-elkarteak Emakumeen Nazioarteko Egunerako erakusketa bat prestatu du, eta sarrerako panelean testu honen gaia eta laburpena jarriko ditu.
+**Testuingurua:** Herriko kirol-elkarteak Emakumeen Nazioarteko Egunerako erakusketa bat prestatu du, eta sarrerako panelean testu honen gaia jarriko du.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
-- **A.2.2 Laburpena** (1 puntu): gehienez 60 hitz.
+- **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -52,14 +52,33 @@ e) Neskek kirola egiteari uzten ez badiote, etorkizuneko txapeldunak ez dira sal
 
 **A.3.3 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
 
+**A.3.4 Aditza moldatu** (0,5 puntu). Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.
+
+a) Iaz, gure taldeak txapelketa ____. (irabazi · lehenaldia)
+b) Datorren denboraldian, nire ahizpek futbolean ____. (jokatu · geroaldia)
+c) Sarrera merkeagoa balitz, ikusleak harmailetara ____. (etorri · baldintza)
+d) Zuek ere partida ikustera ____. (joan · ahalera, zuek)
+e) Garai batean, hedabideek emakumeen kirolari leku gutxi ____. (eskaini · ohiturazko lehenaldia)
+
+**A.3.5 Sinonimoak** (0,5 puntu). Eman sinonimo bana, testuko esanahiaren arabera.
+
+a) senide · b) fidel · c) albiste · d) nabarmen · e) jasan
+
+**A.3.6 Berridazketak** (0,5 puntu). Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.
+
+a) Aldaketa ikusgarria izan da, baina oraindik bide luzea dago egiteko. (arren)
+b) Emakumeek beti egin dute kirola, baina haien lorpenak ez dira ikusgai egon. (hala ere)
+c) Babesik gabe ezin da profesionalizatu. (ezinezkoa)
+d) Emakumeen soldatak gizonezkoenak baino askoz txikiagoak dira. (handiagoak)
+e) Berdintasuna ez da egun batetik bestera lortuko. (denbora)
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Zure herriko kiroldegian, neskentzako taldeek ordutegi okerrenak eta instalazio txarrenak dituzte. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Zure herriko kiroldegian, neskentzako taldeek ordutegi okerrenak eta instalazio txarrenak dituzte. Idatzi **150-170 hitz**.
 
-- **A aukera — Iritzi-artikulua** herriko aldizkarirako: «Berdintasuna, kiroldegian ere». Izenburua eta egilearen izen-deiturak (fikziozkoak).
-- **B aukera — Mezu elektronikoa** udaleko kirol-batzordeari, egoera azaldu eta konponbideak proposatuz. Hartzailea, gaia eta agurrak.
+- **Iritzi-artikulua** herriko aldizkarirako: «Berdintasuna, kiroldegian ere». Izenburua eta sinadura (fikziozkoa) behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -83,7 +102,7 @@ d) Soldata txikiagoak, beste lan baten beharra, instalazio, ordutegi eta komunik
 **A.2.1 Gaia:** Emakumeen kirolaren aurrerapena eta oraindik dauden desberdintasunak.
 
 **A.2.2 Eredu-laburpena:**
-Emakumeen kirolak inoiz baino ikusle eta hedabide-arreta gehiago du, baina urte luzez ikusezina izan da, eta horrek babesa eta profesionalizazioa galarazi ditu. Gaur, klubek, babesleek eta idolo berriek gurpil hori hausten lagundu dute. Hala ere, soldatetan, instalazioetan eta komunikabideetan desberdintasun handiak daude oraindik, baita sareetako iruzkin matxistak ere.
+Emakumeen kirolak inoiz baino ikusle eta hedabide-arreta gehiago du, baina urte luzez ikusezina izan da, eta horrek babesa eta profesionalizazioa galarazi ditu. Gaur, klubek, babesleek eta idolo berriek gurpil hori hausten lagundu dute. Hala ere, soldatetan, instalazioetan eta komunikabideetan desberdintasun handiak daude oraindik, baita sare sozialetan jasotzen diren iruzkin matxistak ere.
 
 **A.3.1** a) harmaila · b) lorpen · c) babesle · d) desoreka · e) salbuespen
 
@@ -96,7 +115,18 @@ e) Neskek kirola egiten jarraituz gero, etorkizuneko txapeldunak ez dira salbues
 
 **A.3.3** -tasun (ikusgaitasun, desberdintasun, berdintasun) · -keta (txapelketa, aldaketa) · -lari (txirrindulari, pilotari) · -ari (futbolari) · -le (babesle, ikusle) · -pen (lorpen) · -garri (ikusgarri) · -dun (txapeldun)
 
-**B.1** Artikuluan: izenburua + izen-deiturak. Mezuan: hartzailea, gaia, agurrak, erregistro jasoa. Ideia posibleak: ordutegien txandaketa, instalazioen banaketa, ereduen garrantzia, nerabezaroko utzialdia.
+**A.3.4** a) irabazi zuen · b) jokatuko dute · c) etorriko lirateke · d) joan zaitezkete / joan ahal zarete · e) eskaintzen zioten
+
+**A.3.5** a) ahaide, familiako, familiarteko · b) leial, zintzo, tinko · c) berri, notizia · d) ageriko, nabari, bistako, argi, handi · e) pairatu, sufritu, eraman
+
+**A.3.6** (proposamenak)
+a) Aldaketa ikusgarria izan den arren, oraindik bide luzea dago egiteko.
+b) Emakumeek beti egin dute kirola; hala ere, haien lorpenak ez dira ikusgai egon.
+c) Babesik gabe, ezinezkoa da profesionalizatzea.
+d) Gizonezkoen soldatak emakumeenak baino askoz handiagoak dira.
+e) Berdintasuna lortzeko denbora beharko da.
+
+**B.1** Derrigorrez: izenburua eta sinadura. Komeni da: tesi argia, argudioak adibideekin, kontra-argudio bat eta amaiera. Ideia posibleak: ordutegien txandaketa, instalazioen banaketa, ereduen garrantzia, nerabezaroko utzialdia.
 
 **B.2 Eredu-erantzuna:**
 Poemak erakusten du nola aldatu den neskek kirolean duten lekua: lehen baztertuta zeuden, eta orain txalotuak dira, belaunaldi batetik bestera. Irakurgaiak ere aldaketa hori deskribatzen du: harmailak betetzen ari dira eta neskek eredu berriak dituzte, nahiz eta desberdintasunak oraindik egon.

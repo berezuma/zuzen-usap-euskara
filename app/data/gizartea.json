@@ -5,13 +5,13 @@
   "izenburua": "«Estatu bat, hizkuntza bat»",
   "galdera": "Ohikoa al da «Estatu bat, hizkuntza bat» eskema munduan? Azaldu zer ondorio dituen hizkuntza txiki eta gutxituentzat, euskararen adibidea erabiliz.",
   "gakoak": [
-   "Munduan 6.000-7.000 hizkuntza daude eta 200 inguru estatu: eleaniztasuna da egoera ohikoena.",
+   "Munduan 7.000 hizkuntza inguru daude eta 195 bat estatu: eleaniztasuna da egoera ohikoena.",
    "Eskemak hizkuntza bakarra jartzen du nagusi (administrazioa, hezkuntza, hedabideak).",
    "Beste hizkuntzak gutxitzen dira: prestigio- eta erabilera-galera, ordezkapen-arriskua.",
    "Euskararen kasua: lurralde zatitua, estatus juridiko desberdinak (EAE, Nafarroa, Ipar Euskal Herria).",
    "Hizkuntza-eskubideak aipatzen dira irtenbide edo babes gisa."
   ],
-  "eredua": "Ez da ohikoa: munduan 6.000 hizkuntza baino gehiago daude eta 200 inguru estatu baino ez; beraz, eleaniztasuna da arauzkoa. «Estatu bat, hizkuntza bat» ereduak hizkuntza bakarrari ematen dizkio funtzio ofizial eta prestigiodunak, eta besteak etxera eta lagunartera baztertzen ditu. Euskararen kasuan, gainera, lurraldea administratiboki zatituta dago: EAEn ofiziala da, Nafarroan eremuaren arabera, eta Ipar Euskal Herrian ez du ofizialtasunik. Horregatik dira garrantzitsuak hizkuntza-eskubideak."
+  "eredua": "Ez da ohikoa: munduan 7.000 hizkuntza inguru daude eta 195 bat estatu baino ez; beraz, eleaniztasuna da arauzkoa. «Estatu bat, hizkuntza bat» ereduak hizkuntza bakarrari ematen dizkio funtzio ofizial eta prestigiodunak, eta besteak etxera eta lagunartera baztertzen ditu. Euskararen kasuan, gainera, lurraldea administratiboki zatituta dago: EAEn ofiziala da, Nafarroan eremuaren arabera, eta Ipar Euskal Herrian ez du ofizialtasunik. Horregatik dira garrantzitsuak hizkuntza-eskubideak."
  },
  {
   "id": "g07",
@@ -224,7 +224,7 @@
    "Zuberotarraren ezaugarri bat (adib. ü bokala, h ahoskatua).",
    "Euskalkien mugak ez datoz bat muga administratiboekin."
   ],
-  "eredua": "Bilbon mendebaleko euskalkiaren eremuan hasiko nintzateke, eta Gipuzkoan erdialdekoa entzungo nuke. Nafarroa iparraldean nafarra, Lapurdin eta Nafarroa Beherean nafar-lapurtarra, eta Maulen, azkenik, zuberotarra. Mendebaleko euskalkian «dot» eta «dozu» bezalako adizkiak entzungo nituzke («dut», «duzu» batuan), eta zuberotarran ü bokala eta h ahoskatua. Euskalkien mugak ez datoz bat probintzien mugekin."
+  "eredua": "Bilbon mendebaleko euskalkiaren eremuan hasiko nintzateke, eta Gipuzkoan erdialdekoa entzungo nuke. Nafarroa iparraldean nafarra, Lapurdin eta Nafarroa Beherean nafar-lapurtarra, eta Maulen, azkenik, zuberotarra. Mendebaleko euskalkian «dot» eta «dozu» bezalako adizkiak entzungo nituzke («dut», «duzu» batuan), eta zuberotarran ü bokala eta h ahoskatua. Euskalkien mugak, beraz, ez datoz bat probintzien mugekin."
  },
  {
   "id": "g17",
@@ -504,7 +504,7 @@
    "Baliabideak: euskalkiak.eus, ahozko ondarearen bildumak, atlasak, kantuak.",
    "Euskalkiek eta batuak elkar elikatzea."
   ],
-  "eredua": "Euskalkiak euskararen aniztasunaren eta ondarearen parte dira, eta tokian tokiko hiztunen identitatearekin lotuta daude. Gainera, batua bakarrik ezagutzen duten hiztun berriek zailtasunak izan ditzakete euskalkidunak ulertzeko, eta horrek erdarara aldatzea eragin dezake. Euskalkiak ezagutzeko baliabideak badaude: euskalkiak.eus webgunea, ahozko ondarearen grabazio-bildumak edo Euskaltzaindiaren atlasa. Kantuak ere aukera ona dira."
+  "eredua": "Euskalkiak euskararen aniztasunaren eta ondarearen parte dira, eta tokian tokiko hiztunen identitatearekin lotuta daude. Gainera, batua bakarrik ezagutzen duten hiztun berriek zailtasunak izan ditzakete euskalkidunak ulertzeko, eta horrek erdarara aldatzea eragin dezake. Euskalkiak ezagutzeko baliabideak badaude: euskalkiak.eus webgunea, ahozko ondarearen grabazio-bildumak edo Euskaltzaindiaren atlasa. Kantuak entzutea ere aukera ona da."
  },
  {
   "id": "g37",

@@ -53,7 +53,7 @@ Aukeratu erantzun zuzena (bakarra).
 **Testuingurua:** Ur-partzuergoak ikastetxeetan banatuko duen esku-orri batean testu honen gaia eta laburpena jarriko ditu.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
-- **A.2.2 Laburpena** (1 puntu): gehienez 60 hitz.
+- **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -77,14 +77,31 @@ c) Ura edo beste fluido bat eramateko tutua.
 d) Landareei edo lurrari ura ematea.
 e) Bat-batean eta indarrez egiten duen euri handia.
 
+**A.3.4 Aditza moldatu** (0,5 puntu). Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.
+
+a) Iaz, udalak hodi zaharrak ____. (aldatu · lehenaldia)
+b) Datorren udan, ura ____. (aurreztu · geroaldia, guk)
+c) Euri gehiago egingo balu, urtegiak ____. (bete · baldintza)
+d) Lorategiak gauez ____. (ureztatu · ahalera, zuk)
+e) Garai batean, herritarrak iturrira ____ ur bila. (joan · ohiturazko lehenaldia)
+
+**A.3.5 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+
+a) Ura beti hor egongo dela pentsatzeko joera dugu.
+b) Urtegi batzuk erdi hutsik ikusteak kezka piztu du.
+c) Nekazaritzak erabiltzen du urik gehiena.
+d) Urak ez du ordezkorik.
+e) Ur-tanta bakoitza zaintzea ez da zekenkeria; etorkizunarekiko ardura baizik.
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Zure eskualdean lehorte-alerta ezarri dute. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Zure eskualdean lehorte-alerta ezarri dute, eta ikastetxeko webguneak gaia azaldu nahi die ikasleei. Idatzi **150-170 hitz**.
 
-- **A aukera — Gutuna** udaleko ingurumen-zinegotziari, ikastetxean ura aurrezteko kanpaina bat proposatuz. Lekua eta data, agurrak eta sinadura.
-- **B aukera — Dekalogoa**: «Ura etxean aurrezteko dekalogoa». Aurkezpena edo sarrera, puntu nagusiak eta itxiera.
+- **Azalpen-testu zientifiko dibulgatiboa** webgunerako: azaldu nola eragiten dien klima-aldaketak euriari eta ur-erreserbei. Izenburua eta sinadura (fikziozkoa) behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -105,7 +122,7 @@ Irakurri testu labur hau. Azaldu haren ideia nagusia eta lotu irakurgaiarekin, *
 **A.2.1 Gaia:** Uraren urritasunaren zergatiak eta hura zaintzeko neurriak.
 
 **A.2.2 Eredu-laburpena:**
-Euskal Herrian ere lehorteak ugaritzen ari dira: klima-aldaketaren ondorioz, euria desorekatuago egiten du eta beroak lurrunketa areagotzen du. Gainera, nekazaritzak, etxeek eta industriak asko kontsumitzen dute, eta hodi zaharretan ur asko galtzen da. Erakundeek, nekazariek eta herritarrek ura aurrezteko neurriak hartu behar dituzte, ezin baita ordezkatu.
+Euskal Herrian ere lehorteak ugaritzen ari dira: klima-aldaketaren ondorioz, euria desorekatuago egiten du eta beroak lurrunketa areagotzen du. Gainera, nekazaritzak, etxeek eta industriak asko kontsumitzen dute, eta hodi zaharretan ur asko galtzen da. Erakundeek, nekazariek eta herritarrek ura aurrezteko neurriak hartu behar dituzte, ezin baita beste ezerekin ordezkatu, eta hura gabe bizitza ezinezkoa da.
 
 **A.3.1** (proposamenak)
 a) Txorrota ireki bezain laster, ura ateratzen da.
@@ -118,7 +135,18 @@ e) Ezinezkoa da urik gabe bizitzea.
 
 **A.3.3** a) lehorte · b) urtegi · c) hodi · d) ureztatu · e) ur-jasa (jasa)
 
-**B.1** Gutunean: lekua eta data, agurrak, sinadura; erregistro jasoa. Dekalogoan: sarrera, puntuak (egitura koherentea) eta itxiera. Ideia posibleak: dutxak, txorrotak, garbigailua beteta, euri-ura biltzea, ihesak konpontzea.
+**A.3.4** a) aldatu zituen · b) aurreztuko dugu · c) beteko lirateke · d) urezta ditzakezu / ureztatu ahal dituzu · e) joaten ziren
+
+**A.3.5** -keta (aldaketa, lurrunketa) · -tegi (urtegi) · -te (lehorte) · -tza (nekazaritza, bizitza) · -tzaile (kontsumitzaile) · -ari (nekazari) · -kor (eraginkor) · -keria (zekenkeria) · -bide (konponbide)
+
+**A.3.6** (proposamenak)
+a) Urik inoiz ez zaigula faltako uste izaten dugu.
+b) Jendea arduratuta dago, zenbait urtegitan ur gutxi dagoelako.
+c) Ura batez ere soroetan gastatzen da.
+d) Ezin dugu ura beste ezerekin ordeztu.
+e) Ura aurrezten duena ez da zikoitza: biharko egunean pentsatzen du.
+
+**B.1** Derrigorrez: izenburua eta sinadura. Hirugarren pertsona eta tonu objektiboa: azaldu, ez iritzirik eman. Komeni da: sarrera, azalpena adibide edo konparazioekin eta laburbilduma. Ideia posibleak: euri desorekatua, ur-jasak eta lurraren xurgatze-ahalmena, lurrunketa, urtegiak, hodietako galerak.
 
 **B.2 Eredu-erantzuna:**
 Testuak lehortearen irudi indartsu bat ematen du: urtegia hustu denez, urpean zegoen herria agertu da berriro. Irakurgaiak arazo bera azaltzen du: klima-aldaketaren eta kontsumoaren ondorioz, urtegiak erdi hutsik daude. Biek gogorarazten digute ura ez dela betikoa.

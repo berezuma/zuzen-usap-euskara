@@ -27,10 +27,10 @@ d) Zer gomendatzen dute adituek, eta zergatik?
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Ikastetxeko guraso-elkarteak bideojokoei buruzko hitzaldi bat antolatu du, eta gonbidapenean testu honen gaia eta laburpena jarriko ditu.
+**Testuingurua:** Ikastetxeko guraso-elkarteak bideojokoei buruzko hitzaldi bat antolatu du, eta gonbidapenean testu honen laburpena jarriko du.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
-- **A.2.2 Laburpena** (1 puntu): gehienez 60 hitz.
+- **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -50,14 +50,37 @@ c) Gutxiago jolastuko bazenu, hobeto ____. (lo egin · baldintza, zu)
 d) Gaur arratsaldean, ordubetez ____. (jolastu · ahalera, gu)
 e) Jokoek etengabe jakinarazpenak ____ jokalariei. (bidali · orainaldia)
 
+**A.3.4 Definizioak** (0,5 puntu). Aurkitu testuan definizio hauei dagozkien hitzak.
+
+a) Norbaiti zerbait txarraren errua egotzi.
+b) Beste batzuekin batera, helburu bererako lan egitea.
+c) Dirua jokoan jartzea, emaitza asmatuz gero gehiago irabazteko.
+d) Zerbait egitea edo erabiltzea galarazten duen agindua.
+e) Besteengandik bereizita edo bakartuta egotearen egoera.
+
+**A.3.5 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+
+a) Bideojokoek ospe txarra izan dute aspalditik.
+b) Estrategia-jokoek plangintza eta erabakiak hartzeko trebetasuna sustatzen dute.
+c) Gakoa ez dago jokoan bertan, harekin dugun harremanean baizik.
+d) Arazoa sortzen da jokoak loa, ikasketak edo harremanak ordezkatzen dituenean.
+e) Adituek debekuak baino gehiago elkarrizketa gomendatzen dute.
+
+**A.3.6 Berridazketak** (0,5 puntu). Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.
+
+a) Bideojokoek ospe txarra izan dute aspalditik. (gaizki ikusita)
+b) Estrategia-jokoek plangintza eta erabakiak hartzeko trebetasuna sustatzen dute. (-i esker)
+c) Gakoa ez dago jokoan bertan, harekin dugun harremanean baizik. (ezpada)
+d) Arazoa sortzen da jokoak loa, ikasketak edo harremanak ordezkatzen dituenean. (baldin)
+e) Adituek debekuak baino gehiago elkarrizketa gomendatzen dute. (ordez)
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Zure ikastetxean bideojokoei buruzko eztabaida sortu da, eta batzuek eskola-orduetan joko hezitzaileak erabiltzea proposatu dute. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Zure ikastetxean bideojokoei buruzko eztabaida sortu da, eta batzuek eskola-orduetan joko hezitzaileak erabiltzea proposatu dute. Idatzi **150-170 hitz**.
 
-- **A aukera — Iritzi-artikulua** ikastetxeko aldizkarirako: «Bideojokoak: debekatu ala ulertu?». Izenburua eta egilearen izen-deiturak (fikziozkoak).
-- **B aukera — Mezu elektronikoa** ikastetxeko zuzendaritzari, bideojokoen erabilera arduratsuari buruzko tailer bat proposatuz. Hartzailea, gaia eta agurrak.
+- **Mezu elektronikoa** ikastetxeko zuzendaritzari, bideojokoen erabilera arduratsuari buruzko tailer bat proposatuz. Igorlea, hartzailea, gai-lerroa, agurrak eta sinadura (fikziozkoa) behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -79,7 +102,7 @@ d) Debekuen ordez elkarrizketa: gurasoek seme-alabekin jolastea, edukia ezagutze
 **A.2.1 Gaia:** Bideojokoen onurak eta arriskuak, eta haiekin harreman osasuntsua izateko gakoa.
 
 **A.2.2 Eredu-laburpena:**
-Bideojokoak denbora-galtzetzat hartu izan dira, baina joko askok plangintza, lankidetza eta arazoak ebazteko trebetasuna lantzen dituzte. Hala ere, batzuk jokalaria harrapatzeko diseinatuta daude, eta sari-kutxek apustuen antza dute. Arazoa jokoarekiko harremana da, loa edo ikasketak ordezkatzen dituenean. Horregatik, debekuen ordez, elkarrizketa eta adostutako mugak gomendatzen dira.
+Bideojokoak denbora-galtzetzat hartu izan dira, baina joko askok plangintza, lankidetza eta arazoak ebazteko trebetasuna lantzen dituzte. Hala ere, batzuk jokalaria harrapatzeko diseinatuta daude, eta sari-kutxek apustuen antza dute. Arazoa jokoarekiko harremana da, loa edo ikasketak ordezkatzen dituenean. Horregatik, debekuen ordez, gurasoen eta seme-alaben arteko elkarrizketa eta elkarrekin adostutako mugak gomendatzen dira.
 
 **A.3.1** zuen → zituen · Amak → Ama · jokuak → jokoak · Nere → Nire · ez dira → ez da · familia guztiak … hitz egingo dugu → familiako guztiok … hitz egingo dugu (edo: familia osoak … hitz egingo du)
 
@@ -87,7 +110,23 @@ Bideojokoak denbora-galtzetzat hartu izan dira, baina joko askok plangintza, lan
 
 **A.3.3** a) oparitu zidaten · b) erabiliko ditu · c) lo egingo zenuke · d) jolas gaitezke / jolastu ahal gara · e) bidaltzen dizkiete
 
-**B.1** Artikuluan: izenburua + izen-deiturak. Mezuan: hartzailea, gaia, agurrak, erregistro jasoa. Ideia posibleak: gaitasunak, diseinu harrapatzaileak, sari-kutxak, familiako mugak, tailerraren egitura (nori, noiz, zer).
+**A.3.4** a) leporatu · b) lankidetza · c) apustu · d) debeku · e) isolamendu
+
+**A.3.5** (proposamenak)
+a) Aspaldidanik, jende askok iritzi txarra du bideojokoei buruz.
+b) Estrategia-jokoetan, hobeto antolatzen eta erabakitzen ikasten da.
+c) Jokoa bera baino garrantzitsuagoa da hura nola erabiltzen dugun.
+d) Kezkatzekoa da jokatzeagatik lo egiteari, ikasteari edo jendearekin egoteari uztea.
+e) Gaia ezagutzen dutenen ustez, hobe da hitz egitea debekatzea baino.
+
+**A.3.6** (proposamenak)
+a) Bideojokoak gaizki ikusita egon dira aspalditik.
+b) Estrategia-jokoei esker, plangintza eta erabakiak hartzeko trebetasuna garatzen dira.
+c) Gakoa ez dago jokoan bertan, ezpada harekin dugun harremanean.
+d) Jokoak loa, ikasketak edo harremanak ordezkatzen baldin baditu, arazoa sortzen da.
+e) Debekuen ordez, elkarrizketa gomendatzen dute adituek.
+
+**B.1** Derrigorrez: igorlea eta hartzailea, gai-lerroa, agurrak eta sinadura. Komeni da: idazteko arrazoia hasieran, eskaera edo hurrengo urratsa amaieran. Ideia posibleak: gaitasunak, diseinu harrapatzaileak, sari-kutxak, familiako mugak, tailerraren egitura (nori, noiz, zer).
 
 **B.2 Eredu-erantzuna:**
 Elkarrizketak erakusten du belaunaldi bakoitzak bere jolas-moduak dituela, eta bideojokoek mundu osoko jendearekin jolasteko aukera ematen dutela. Irakurgaiak ere eztabaida zuri-beltza gainditu nahi du: jokoak ez dira berez txarrak, gure garaiko kultura baizik, baina kritikoki erabili behar dira.

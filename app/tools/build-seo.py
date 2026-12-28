@@ -93,6 +93,7 @@ def page(title, desc, path, body, jsonld=None, extra_head=''):
 .st-quote {{ font-family: var(--read); padding-left: 16px; border-left: 3px solid var(--paper-3); white-space: pre-line; }}
 .st-opt {{ display: flex; flex-direction: column; gap: 10px; padding: 14px 0; border-top: 1px solid var(--paper-3); }}
 .st-opt h3 {{ font-size: 18px; }}
+.st-opt h4 {{ font: 600 16px/1.35 var(--ui); margin: 6px 0 0; }}
 .st-print-only {{ display: none; }}
 @page {{ size: A4; margin: 16mm 16mm 18mm; @bottom-right {{ content: counter(page) " / " counter(pages); font: 9pt sans-serif; color: #555; }} }}
 @media print {{
@@ -109,7 +110,8 @@ def page(title, desc, path, body, jsonld=None, extra_head=''):
   .st-read p, .st-read li, .st-quote {{ line-height: 1.45; }}
   .st-ctx {{ border: 1px solid #999; padding: 8px 10px; }}
   .st-list li, .st-opt, .st-ctx, .st-quote {{ break-inside: avoid; }}
-  .st-body h2, .st-opt h3 {{ break-after: avoid; }}
+  .st-long {{ break-inside: auto; }}
+  .st-body h2, .st-opt h3, .st-opt h4 {{ break-after: avoid; }}
   a {{ color: #000; text-decoration: none; }}
   .st-phead {{ display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; border-bottom: 2px solid #000; padding-bottom: 10px; }}
   .st-phead .who {{ font: 10pt var(--ui); display: flex; flex-direction: column; gap: 10px; }}
@@ -153,7 +155,15 @@ def pts(t):
     return f'<span class="st-pts">{t}</span>'
 
 
-def a1_html(a1):
+# grading.js-eko COMBOS-en kopia: 1.1 ataleko ariketak eta puntuak, eredu-motaren arabera
+COMBOS = {'X': {'q': 1, 'lab': 1}, 'Y': {'q': 1.5, 'gaia': 0.5}, 'Z': {'gaia': 0.5, 'lab': 1.5}, 'W': {'q': 1, 'lab': 1}}
+
+
+def num(x):
+    return f'{x:g}'.replace('.', ',')
+
+
+def a1_html(a1, total):
     out = []
     for q in a1.get('questions', []):
         opts = ''
@@ -162,8 +172,8 @@ def a1_html(a1):
         out.append(f"<li>{md(q['q'])}{opts}</li>")
     instr = ('Aukeratu erantzun zuzena (bakarra). Erantzun okerrek ez dute punturik kentzen.'
              if a1.get('type') == 'test' else 'Erantzun galderei zure hitzak erabiliz, testutik kopiatu gabe.')
-    each = '0,2' if a1.get('type') == 'test' else '0,25'
-    return (f"<h3>Ulermenari buruzko galderak{pts(f'1 p · {each} galderako')}</h3>"
+    each = num(total / len(a1['questions']))
+    return (f"<h3>Ulermenari buruzko galderak{pts(f'{num(total)} p · {each} galderako')}</h3>"
             f"<p>{instr}</p><ol class=\"st-list\">{''.join(out)}</ol>")
 
 
@@ -188,11 +198,12 @@ def a3_html(b):
 
 
 def picks(m, banks):
-    """grading.js-eko picks()-en kopia: eredu bakoitzari 2.2 eta 3. ataletako bi galdera."""
+    """grading.js-eko picks()-en kopia: 2.2 eta 3. ataletako A eta B aukerak."""
     i = int(m['num']) - 1
     g, gt, ir = banks['gizartea'], banks['literatura']['gaitegia'], banks['literatura']['irakurgaiak']
     p = (i % (len(g) // 2)) * 2
-    return {'s22': [g[p], g[p + 1]], 's3': [gt[i % len(gt)], ir[i % len(ir)]]}
+    lit = lambda di, dg: (ir[(i + di) % len(ir)], gt[(i + dg) % len(gt)])
+    return {'s22': [g[p], g[p + 1]], 's3': [lit(0, 0), lit(2, 10)]}
 
 
 def qr_svg(m):
@@ -212,54 +223,63 @@ def model_page(m, banks):
     path = f"/ereduak/{slug_of(m)}/"
     n = int(m['num'])
     title = f"USaP Euskara azterketa-eredua {n}: {m['title']}"
-    desc = (f"USaP Euskara eta Literatura II azterketaren {n}. eredua ({m['base']} egitura): "
+    desc = (f"USaP Euskara eta Literatura II azterketaren {n}. eredua (2027ko egitura): "
             f"«{m['title']}». Testua eta galderak, inprimatzeko edo online simulatzeko, irizpide ofizialekin zuzenduta.")
     paras = ''.join(f"<p><span class=\"st-num\">{i + 1}</span>{md(p)}</p>" for i, p in enumerate(t.get('paragraphs', [])))
     a2 = m.get('a2') or {}
     b1 = m.get('b1') or {}
     pk = picks(m, banks)
+    combo = COMBOS[m['mota']]
+    a2_opts = ''
+    if 'gaia' in combo:
+        a2_opts += f"<h3>Gaia{pts(num(combo['gaia']) + ' p · esaldi bakarra')}</h3><p>Adierazi testuaren gaia, zure hitzekin.</p>"
+    if 'lab' in combo:
+        a2_opts += (f"<h3>Laburpena{pts(num(combo['lab']) + ' p · 50-60 hitz')}</h3>"
+                    "<p>Zure hitzekin. Ez kopiatu testuko esaldiak, eta ez erabili «egileak dioenez» erako egiturarik.</p>")
     sim = f"/#/azterketa/{esc(m['id'])}"
     qr = qr_svg(m)
     qr_html = (f'<div class="qr"><img src="{qr}" alt="">'
                f'<span><strong>Zuzendu online.</strong> Eskaneatu kodea edo zoaz hona: usapeuskara.berezuma.com, {n}. eredua. '
                f'Idatzi zure erantzunak eta jaso zuzenketa eta eredu-erantzunak.</span></div>') if qr else ''
+    def a3_block(n, b):
+        name = 'Sinonimoak' if b['kind'] == 'sinonimoak' else b['title']
+        return f"<h4>2.1.{n} {esc(name)}{pts('0,5 p')}</h4><p>{md(b.get('instr', ''))}</p>{a3_html(b)}"
+    a3 = m.get('a3', [])
     a3_opts = ''.join(
-        f"<div class=\"st-opt\"><h3>{'AB'[i]} · {esc(b['title'])}</h3><p>{md(b.get('instr', ''))}</p>{a3_html(b)}</div>"
-        for i, b in enumerate(m.get('a3', [])[:2]))
+        f"<div class=\"st-opt st-long\"><h3>{'AB'[i]} aukera</h3>{a3_block(1, a3[2 * i])}{a3_block(2, a3[2 * i + 1])}{a3_block(3, a3[4 + i])}</div>"
+        for i in range(2))
     g_opts = ''.join(
         f"<div class=\"st-opt\"><h3>{'AB'[i]} · {esc(q['arloa'])} · {esc(q['izenburua'])}</h3><p>{esc(q['galdera'])}</p></div>"
         for i, q in enumerate(pk['s22']))
     lt = []
-    for i, q in enumerate(pk['s3']):
-        head = f"Gaitegia · {q['autorea']}" if q.get('autorea') else f"Irakurgaia · {q['liburua']}"
+    for i, (r, q) in enumerate(pk['s3']):
         txt = f"<p class=\"st-quote\">{esc(q['testua'])}</p>" if q.get('testua') else ''
-        lt.append(f"<div class=\"st-opt\"><h3>{'AB'[i]} · {esc(head)}</h3>{txt}<p>{esc(q['galdera'])}</p></div>")
-    b1opts = ''.join(f"<div class=\"st-opt\"><h3>{esc(o['label'])} · {esc(o['genre'])}</h3><p>{md(o['desc'][:1].upper() + o['desc'][1:])}</p></div>"
-                     for o in b1.get('options', []))
+        lt.append(f"<div class=\"st-opt\"><h3>{'AB'[i]} aukera</h3>"
+                  f"<h4>3.1 {esc(r['liburua'])}{pts('1 p · 50-70 hitz')}</h4><p>{esc(r['galdera'])}</p>"
+                  f"<h4>3.2 {esc(q['autorea'])}{pts('2 p · 100-120 hitz')}</h4>{txt}<p>{esc(q['galdera'])}</p></div>")
+    b1desc = b1['desc'][:1].upper() + b1['desc'][1:]
     body = f"""<div class="st-print-only st-phead">
   <div class="who"><strong>USaP · Euskara eta Literatura II · {n}. eredua</strong><span>Izen-abizenak: ______________________________</span><span>Data: ____________ · 90 minutu · 10 puntu</span></div>
   {qr_html}
 </div>
 <div class="page-h">
-  <p class="st-muted st-noprint">{n}. eredua · {esc(m['base'])} egitura · Euskara eta Literatura II</p>
+  <p class="st-muted st-noprint">{n}. eredua · 2027ko egitura · Euskara eta Literatura II</p>
   <h1>{esc(m['title'])}</h1>
   <p class="st-noprint">USaP Euskara azterketa-eredua, 2027ko azterketarako egokitua: 90 minutu, bost atal eta 10 puntu. Egin online, denbora neurtuta eta zuzenketa automatikoarekin, edo inprimatu eta egin paperean, benetako azterketan bezala.</p>
-  <p class="st-print-only">Idatzi erantzunak aparteko orrietan. 2.1, 2.2 eta 3. ataletan, aukeratu galdera <strong>bat</strong> eta erantzun hari bakarrik.</p>
+  <p class="st-print-only">Idatzi erantzunak aparteko orrietan. 2.1, 2.2 eta 3. ataletan, aukeratu <strong>A edo B</strong> eta erantzun aukera horri bakarrik.</p>
   <div class="st-btns st-noprint"><a class="st-cta" href="{sim}">Egin azterketa online</a><button class="st-btn2" type="button" onclick="window.print()">Inprimatu</button></div>
 </div>
 <div class="st-body">
 <section class="st-read" aria-labelledby="t-h"><h2 id="t-h">{'Testua' if t.get('title', m['title']) == m['title'] else 'Testua: ' + esc(t['title'])}</h2>{paras}</section>
 <section aria-labelledby="s11-h"><h2 id="s11-h">1.1 Ulermena{pts('2 p')}</h2>
-  {a1_html(m.get('a1') or {})}
+  {a1_html(m['a1'], combo['q']) if 'q' in combo else ''}
   <p class="st-ctx"><strong>Testuingurua.</strong> {md(a2.get('context', ''))}</p>
-  <h3>Gaia{pts('0,5 p · esaldi bakarra')}</h3>
-  <h3>Laburpena{pts('0,5 p · gehienez 60 hitz')}</h3>
-  <p>Zure hitzekin. Ez kopiatu testuko esaldiak, eta ez erabili «egileak dioenez» erako egiturarik.</p>
+  {a2_opts}
 </section>
-<section aria-labelledby="s12-h"><h2 id="s12-h">1.2 Idazlana{pts('2 p · gutxienez 150 hitz')}</h2>
-  <p class="st-ctx"><strong>Testuingurua.</strong> {md(b1.get('context', ''))}</p>{b1opts}</section>
+<section aria-labelledby="s12-h"><h2 id="s12-h">1.2 Idazlana{pts('2 p · 150-170 hitz')}</h2>
+  <p class="st-ctx"><strong>Testuingurua.</strong> {md(b1['context'])}</p><h3>{esc(b1['genre'])}</h3><p>{md(b1desc)}</p></section>
 <section aria-labelledby="s21-h"><h2 id="s21-h">2.1 Hizkuntza{pts('1,5 p · aukeratu bat')}</h2>{a3_opts}</section>
-<section aria-labelledby="s22-h"><h2 id="s22-h">2.2 Gizartea{pts('1,5 p · aukeratu bat')}</h2>{g_opts}</section>
+<section aria-labelledby="s22-h"><h2 id="s22-h">2.2 Gizartea{pts('1,5 p · aukeratu bat · 50-80 hitz')}</h2>{g_opts}</section>
 <section aria-labelledby="s3-h"><h2 id="s3-h">3. Literatura{pts('3 p · aukeratu bat')}</h2>{''.join(lt)}</section>
 <section class="st-noprint"><p class="st-muted">Eredu-erantzunak, zuzenketa automatikoa eta errubrika ofiziala aplikazioan daude, azterketa bukatzean. Zure erantzunak gailu honetan bakarrik gordetzen dira.</p>
   <div class="st-btns"><a class="st-cta" href="{sim}">Egin azterketa online</a><button class="st-btn2" type="button" onclick="window.print()">Inprimatu</button></div>
@@ -284,7 +304,7 @@ def index_page(models):
             'eta 2027ra egokituak. Doan, konturik gabe, zuzenketa irizpide ofizialekin.')
     items = ''.join(
         f"<li><a href=\"/ereduak/{slug_of(m)}/\"><span>{int(m['num'])}. {esc(m['title'])}</span>"
-        f"<span>{esc(m['base'])} egitura</span></a></li>" for m in models)
+        f"<span>2027ko egitura</span></a></li>" for m in models)
     body = f"""<div class="page-h">
   <h1>USaP Euskara azterketa-ereduak</h1>
   <p>Euskara eta Literatura II azterketa prestatzeko 20 eredu, online egiteko edo inprimatzeko. Bakoitzak 2025 edo 2026ko azterketa ofizial baten egitura jarraitzen du, 2027ra egokituta: 90 minutu, bost atal eta 10 puntu.</p>

@@ -27,10 +27,10 @@ d) Zer neurri hartu dituzte ikastetxe batzuek?
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Ikasleen ordezkaritzak adimen artifizialaren erabilerari buruzko eztabaida bat antolatu du, eta deialdian testu honen gaia eta laburpena jarriko ditu.
+**Testuingurua:** Ikasleen ordezkaritzak adimen artifizialaren erabilerari buruzko eztabaida bat antolatu du, eta deialdian testu honen laburpena jarriko du.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
-- **A.2.2 Laburpena** (1 puntu): gehienez 60 hitz.
+- **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -50,14 +50,37 @@ c) Txatik gabe idatziko bazenu, gehiago ____. (ikasi · baldintza, zu)
 d) Kontzeptu bat ulertzen ez baduzu, txatari ____. (galdetu · ahalera, zuk-hari)
 e) Irakasleek ikasleei azalpenak ____. (eskatu · orainaldia)
 
+**A.3.4 Definizioak** (0,5 puntu). Aurkitu testuan definizio hauei dagozkien hitzak.
+
+a) Arauak hautsiz edo engainuz abantaila lortzeko egiten dena.
+b) Lan edo prozesu baten amaieran lortzen dena.
+c) Zerbaitetarako balio duena.
+d) Zenbakiekin eragiketak egiteko gailua.
+e) Ariketa edo arazo bati erantzuna aurkitzea.
+
+**A.3.5 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+
+a) Nahikoa da adimen artifizialeko txat bati eskatzea.
+b) Irakasle askok ezin dute bereizi zer idatzi duen ikasleak eta zer makinak.
+c) Etxeko lanen helburua ez da emaitza bat ematea, ikasteko prozesua baizik.
+d) Makinari lana eskatzen dionak emaitza du, baina ez du ezer ikasi.
+e) Erantzuna «nota bat lortzeko» bada, makinak irabaziko du beti.
+
+**A.3.6 Berridazketak** (0,5 puntu). Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.
+
+a) Nahikoa da adimen artifizialeko txat bati eskatzea. (besterik ez)
+b) Irakasle askok ezin dute bereizi zer idatzi duen ikasleak eta zer makinak. (gai)
+c) Etxeko lanen helburua ez da emaitza bat ematea, ikasteko prozesua baizik. (ezpada)
+d) Makinari lana eskatzen dionak emaitza du, baina ez du ezer ikasi. (arren)
+e) Erantzuna «nota bat lortzeko» bada, makinak irabaziko du beti. (-z gero)
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Zure ikastetxeak adimen artifiziala erabiltzeko arauak idatzi nahi ditu, eta ikasleen iritzia jaso nahi du. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Zure ikastetxeak adimen artifiziala erabiltzeko arauak idatzi nahi ditu, eta ikasleen iritzia jaso nahi du. Idatzi **150-170 hitz**.
 
-- **A aukera — Iritzi-artikulua** ikastetxeko aldizkarirako: «Adimen artifiziala ikasgelan: tranpa ala tresna?». Izenburua eta egilearen izen-deiturak (fikziozkoak).
-- **B aukera — Mezu elektronikoa** zure tutoreari, ikasgelarako erabilera-arau batzuk proposatuz. Hartzailea, gaia eta agurrak.
+- **Iritzi-artikulua** ikastetxeko aldizkarirako: «Adimen artifiziala ikasgelan: tranpa ala tresna?». Izenburua eta sinadura (fikziozkoa) behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -88,7 +111,23 @@ Adimen artifizialak minutu gutxitan egin ditzake etxeko lanak, eta irakasleek ne
 
 **A.3.3** a) adostu zituen · b) egingo ditugu · c) ikasiko zenuke · d) galde diezaiokezu / galdetu ahal diozu · e) eskatzen dizkiete
 
-**B.1** Artikuluan: izenburua + izen-deiturak. Mezuan: hartzailea, gaia, agurrak, erregistro jasoa. Ideia posibleak: prozesua vs. emaitza, kalkulagailuaren adibidea, gelako idazketa, gardentasuna (nola erabili den adieraztea).
+**A.3.4** a) tranpa · b) emaitza · c) baliagarri · d) kalkulagailu · e) ebazpen
+
+**A.3.5** (proposamenak)
+a) Aski da makinari galdetzea, besterik egin gabe.
+b) Irakasle askorentzat ezinezkoa da jakitea testua ikaslearena edo makinarena den.
+c) Etxeko lanetan, azken emaitzak baino garrantzi handiagoa du bidean ikasten denak.
+d) Lana makinaren esku uzten duenak erantzuna lortzen du, baina ezer ikasi gabe.
+e) Notak beste helbururik ez badugu, makina beti izango da gu baino hobea.
+
+**A.3.6** (proposamenak)
+a) Adimen artifizialeko txat bati eskatzea besterik ez da behar.
+b) Irakasle asko ez dira gai ikasleak eta makinak idatzitakoa bereizteko.
+c) Etxeko lanen helburua ez da emaitza bat ematea, ezpada ikasteko prozesua.
+d) Makinari lana eskatzen dionak emaitza izan arren, ez du ezer ikasi.
+e) Erantzuna «nota bat lortzeko» izanez gero, makinak irabaziko du beti.
+
+**B.1** Derrigorrez: izenburua eta sinadura. Komeni da: tesi argia, argudioak adibideekin, kontra-argudio bat eta amaiera. Ideia posibleak: prozesua vs. emaitza, kalkulagailuaren adibidea, gelako idazketa, gardentasuna (nola erabili den adieraztea).
 
 **B.2 Eredu-erantzuna:**
 Elkarrizketak umorez erakusten du ikasleak ez duela ezer pentsatu nahi, ezta gaia aukeratu ere. Irakurgaiak ohartarazten du makinari lana uzten dionak emaitza lortzen duela, baina ez duela ikasten. Pentsatzeko lana, beraz, ezin da beste inoren esku utzi.

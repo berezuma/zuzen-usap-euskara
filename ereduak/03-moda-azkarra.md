@@ -53,7 +53,7 @@ Aukeratu erantzun zuzena (bakarra).
 **Testuingurua:** Ikastetxeko ingurumen-batzordeak kontsumo arduratsuari buruzko panel bat egingo du korridorean, eta testu honen gaia eta laburpena jarriko ditu bertan.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
-- **A.2.2 Laburpena** (1 puntu): gehienez 60 hitz.
+- **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -77,14 +77,31 @@ c) Kalte handiak eragiten dituen gertaera larria.
 d) Ehunak egiteko erabiltzen den hari mehea.
 e) Zerbait erosten duen pertsona.
 
+**A.3.4 Aditza moldatu** (0,5 puntu). Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.
+
+a) Iaz, nire lagunek arropa-truke bat ____. (antolatu · lehenaldia)
+b) Datorren astean, botoiak josten ____. (ikasi · geroaldia, nik)
+c) Arropa garestiagoa balitz, gutxiago ____. (erosi · baldintza, guk)
+d) Jantzi zaharrak etxean ____. (konpondu · ahalera, zuk)
+e) Lehen, amonak jantziak ____ niri. (egin · ohiturazko lehenaldia)
+
+**A.3.5 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+
+a) Kamiseta baten prezioak ez du jasotzen haren benetako kostua.
+b) Tindagaiek ibaiak kutsatzen dituzte herrialde askotan.
+c) Langileek ordu luzeak egiten dituzte segurtasun-neurririk gabe.
+d) Moda azkarra deritzon ereduak denda handiak bete ditu.
+e) Nahikoa da jakitea arropa bakoitzak istorio bat duela.
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Zure ikasgelak arropa-truke azoka bat antolatu nahi du ikastetxean. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Zure ikastetxeko zientzia-aldizkariak kontsumoari buruzko ale berezi bat prestatu du. Idatzi **150-170 hitz**.
 
-- **A aukera — Gutuna** ikastetxeko zuzendariari, azoka egiteko baimena eskatuz eta proposamena azalduz. Lekua eta data, agurrak eta sinadura.
-- **B aukera — Iritzi-artikulua** ikastetxeko aldizkarirako: «Moda merkea: nork ordaintzen du?». Izenburua eta egilearen izen-deiturak (fikziozkoak).
+- **Azalpen-testu zientifiko dibulgatiboa** aldizkarirako: azaldu zergatik den hain kutsakorra ehun-industria, eta zer gertatzen den jantzi batekin sortzen denetik botatzen den arte. Izenburua eta sinadura (fikziozkoa) behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -103,7 +120,7 @@ Irakurri iragarki hau. Azaldu haren ideia nagusia eta lotu irakurgaiarekin, **50
 **A.2.1 Gaia:** Moda azkarraren ezkutuko kostuak eta kontsumo arduratsurako bideak.
 
 **A.2.2 Eredu-laburpena:**
-Arropa inoiz baino merkeago eta maizago erosten dugu, baina prezio baxuek kostu handiak ezkutatzen dituzte: ur asko xahutzen da, ibaiak kutsatzen dira, mikroplastikoak sortzen dira eta langileek baldintza gogorretan egiten dute lan. Kontsumitzaileok gutxiago eta hobeto eros dezakegu, bigarren eskuko arropa erabili eta jantziak konpondu, inor errudun sentiarazi gabe.
+Arropa inoiz baino merkeago eta maizago erosten dugu, baina prezio baxuek kostu handiak ezkutatzen dituzte: ur asko xahutzen da, ibaiak kutsatzen dira, mikroplastikoak sortzen dira eta langileek baldintza gogorretan egiten dute lan. Kontsumitzaileok gutxiago eta hobeto eros dezakegu, bigarren eskuko arropa erabili eta jantzi zaharrak konpondu, betiere inor errudun sentiarazi gabe.
 
 **A.3.1** (proposamenak)
 a) Jantzi iraunkor bat urte askoan irauteko gai da.
@@ -116,7 +133,18 @@ e) Gero eta gazte gehiagok egiten dute; gainera, modan egoteko modu bat bihurtu 
 
 **A.3.3** a) tindagai · b) lantegi · c) hondamendi · d) zuntz · e) erosle
 
-**B.1** Gutunean: lekua eta data, hasierako agurra (Zuzendari agurgarria…), amaierako agurra eta sinadura; erregistro jasoa. Artikuluan: izenburua + izen-deiturak. Ideia posibleak: ingurumen-kostua, lan-baldintzak, bigarren eskua, azokaren antolaketa (data, lekua, arauak).
+**A.3.4** a) antolatu zuten · b) ikasiko dut · c) erosiko genuke · d) konpon ditzakezu / konpondu ahal dituzu · e) egiten zizkidan
+
+**A.3.5** -tzaile (kutsatzaile, kontsumitzaile) · -tasun (ahultasun, segurtasun) · -keta (erosketa) · -gailu (garbigailu) · -tegi (lantegi) · -kor (iraunkor) · -gai (tindagai) · -le (erosle, langile)
+
+**A.3.6** (proposamenak)
+a) Kamiseta batek, egiaz, ordaintzen duguna baino kostu handiagoa du.
+b) Herrialde askotako ibaiak zikinduta daude, arropari kolorea emateko produktuen eraginez.
+c) Langileen lanaldiak amaigabeak dira, eta inork ez ditu arriskuetatik babesten.
+d) Saltoki handiak moda azkarreko jantziz beteta daude.
+e) Aski da kontuan hartzea jantzi ororen atzean kontakizun bat dagoela.
+
+**B.1** Derrigorrez: izenburua eta sinadura. Hirugarren pertsona eta tonu objektiboa: azaldu, ez iritzirik eman. Komeni da: sarrera, azalpena adibide edo konparazioekin eta laburbilduma. Ideia posibleak: kotoiaren ur-kontsumoa, tindagaiak, mikroplastikoak garbigailuan, jantziaren bizi-zikloa, bigarren eskua.
 
 **B.2 Eredu-erantzuna:**
 Iragarkiak kamisetak oso merke eta etengabe erostera bultzatzen du, erosketa bera plazer azkar bihurtuz. Irakurgaiak, aldiz, erakusten du prezio horrek ez dituela ingurumenaren eta langileen kostuak jasotzen. Beraz, iragarkiaren «merke» hitzak egiaren erdia baino ez du esaten.

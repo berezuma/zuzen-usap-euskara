@@ -27,10 +27,10 @@ d) Zer neurri hartu dituzte hiri batzuek, eta zer lortu dute?
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Udalak turismoari buruzko herri-galdeketa bat egingo du, eta bizilagunei bidaliko dien informazio-orrian testu honen gaia eta laburpena jarriko ditu.
+**Testuingurua:** Udalak turismoari buruzko herri-galdeketa bat egingo du, eta bizilagunei bidaliko dien informazio-orrian testu honen laburpena jarriko du.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
-- **A.2.2 Laburpena** (1 puntu): gehienez 60 hitz.
+- **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -50,14 +50,37 @@ c) Alokairuak merkeagoak balira, gazteak auzoan ____. (geratu · baldintza, haie
 d) Bisitariek garai lasaiagoetan ere herria ____. (ezagutu · ahalera)
 e) Bizilagunek udalari neurri gehiago ____. (eskatu · orainaldia)
 
+**A.3.4 Definizioak** (0,5 puntu). Aurkitu testuan definizio hauei dagozkien hitzak.
+
+a) Hondatuta edo zahartuta dagoen eraikin bat berritu eta egoera onera ekarri.
+b) Bidaia edo leku bat gogoratzeko erosten edo gordetzen den gauza.
+c) Etxe edo lokal bat aldi batez erabiltzeagatik ordaintzen den dirua.
+d) Dendetan, salgaiak kalera begira jartzeko leihoa.
+e) Norbait bere lekutik edo etxetik bota.
+
+**A.3.5 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+
+a) Turismoak ekonomia biziberritu du hiri askotan, baina arrakastak bere itzalak ere baditu.
+b) Etxebizitza asko turistentzako apartamentu bihurtu dira, eta alokairuen prezioak izugarri igo dira.
+c) Gazte askok ezin dute beren auzoan bizi.
+d) Neurri horiek ez dute arazoa guztiz konpondu, baina eztabaida mahai gainean jarri dute.
+e) Bidaiatzeak beste errealitate batzuk ezagutzen laguntzen digu.
+
+**A.3.6 Berridazketak** (0,5 puntu). Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.
+
+a) Turismoak ekonomia biziberritu du hiri askotan, baina arrakastak bere itzalak ere baditu. (arren)
+b) Etxebizitza asko turistentzako apartamentu bihurtu dira, eta alokairuen prezioak izugarri igo dira. (ondorioz)
+c) Gazte askok ezin dute beren auzoan bizi. (aukera)
+d) Neurri horiek ez dute arazoa guztiz konpondu, baina eztabaida mahai gainean jarri dute. (hala ere)
+e) Bidaiatzeak beste errealitate batzuk ezagutzen laguntzen digu. (-tzean)
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Udalak turismoari buruzko eztabaida ireki du. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Udalak turismoari buruzko eztabaida ireki du. Idatzi **150-170 hitz**.
 
-- **A aukera — Iritzi-artikulua** tokiko egunkarirako: «Turismoa: aberastasuna ala arriskua?». Izenburua eta egilearen izen-deiturak (fikziozkoak).
-- **B aukera — Mezu elektronikoa** udaleko turismo-sailari, bizilagunen eta bisitarien arteko bizikidetza hobetzeko proposamenak eginez. Hartzailea, gaia eta agurrak.
+- **Iritzi-artikulua** tokiko egunkarirako: «Turismoa: aberastasuna ala arriskua?». Izenburua eta sinadura (fikziozkoa) behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -80,7 +103,7 @@ d) Apartamentu turistikoak mugatu, turismo-zerga ezarri eta bisitariak garai las
 **A.2.1 Gaia:** Turismo masiboaren onurak eta kalteak, eta oreka bilatzeko beharra.
 
 **A.2.2 Eredu-laburpena:**
-Turismoak ekonomia biziberritu du, lanpostuak sortu eta ondarea zaharberritzen lagundu du. Hala ere, etxebizitzak apartamentu turistiko bihurtzeak alokairuak garestitu ditu, gazteak eta betiko dendak auzotik kanporatuz. Hiri batzuek apartamentuak mugatu edo zergak ezarri dituzte, arazoa konpondu ez badute ere. Helburua bisitariak hartzea da, bizilagunak baztertu gabe.
+Turismoak ekonomia biziberritu du, lanpostuak sortu eta ondarea zaharberritzen lagundu du. Hala ere, etxebizitzak apartamentu turistiko bihurtzeak alokairuak garestitu ditu, gazteak eta betiko dendak auzotik kanporatuz. Hiri batzuek apartamentuak mugatu edo zergak ezarri dituzte, arazoa konpondu ez badute ere. Helburua oreka lortzea da: bisitariak ondo hartzea, bertan bizi diren herritarrak auzotik baztertu gabe.
 
 **A.3.1** itxasoa → itsasoa · Turistak → Turistek · bost hotel berriak → bost hotel berri · zeuden → zegoen · Zergaitik → Zergatik · Gaztek → Gazteek
 
@@ -88,7 +111,23 @@ Turismoak ekonomia biziberritu du, lanpostuak sortu eta ondarea zaharberritzen l
 
 **A.3.3** a) etorri ziren · b) ezarriko du · c) geratuko lirateke · d) ezagut dezakete / ezagutu ahal dute · e) eskatzen dizkiote
 
-**B.1** Artikuluan: izenburua + izen-deiturak. Mezuan: hartzailea, gaia, agurrak, erregistro jasoa. Ideia posibleak: alokairuak, betiko dendak, turismo-zerga, garai lasaiak, bizilagunen parte-hartzea.
+**A.3.4** a) zaharberritu · b) oroigarri · c) alokairu · d) erakusleiho · e) kanporatu
+
+**A.3.5** (proposamenak)
+a) Hiri askotan, ekonomiak indarra hartu du bisitariei esker; hala ere, arrakasta horrek alde txarrak ere baditu.
+b) Etxe asko turistei alokatzeko erabiltzen dira orain, eta alokairuan bizitzea askoz garestiagoa da.
+c) Gazte askorentzat ezinezkoa da betiko auzoan geratzea.
+d) Neurri horiekin arazoa ez da erabat desagertu, baina jendea gaiaz hitz egiten hasi da.
+e) Bidaiei esker, beste bizimodu batzuk ezagutzen ditugu.
+
+**A.3.6** (proposamenak)
+a) Turismoak hiri askotan ekonomia biziberritu duen arren, arrakastak bere itzalak ere baditu.
+b) Etxebizitza asko turistentzako apartamentu bihurtu dira; ondorioz, alokairuen prezioak izugarri igo dira.
+c) Gazte askok ez dute beren auzoan bizitzeko aukerarik.
+d) Neurri horiek ez dute arazoa guztiz konpondu; hala ere, eztabaida mahai gainean jarri dute.
+e) Bidaiatzean, beste errealitate batzuk ezagutzen ditugu.
+
+**B.1** Derrigorrez: izenburua eta sinadura. Komeni da: tesi argia, argudioak adibideekin, kontra-argudio bat eta amaiera. Ideia posibleak: alokairuak, betiko dendak, turismo-zerga, garai lasaiak, bizilagunen parte-hartzea.
 
 **B.2 Eredu-erantzuna:**
 Komikiak umorez erakusten du bizilagunak ikusgarri bihurtu direla, turisten argazkietarako beste monumentu bat balira bezala. Irakurgaiak ideia bera azaltzen du: auzoak erakusleiho bihurtzen direnean, bizilagunak arrotz sentitzen dira beren etxean. Biek galdetzen dute norena den benetan hiria.

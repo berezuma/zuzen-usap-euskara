@@ -50,10 +50,10 @@ Aukeratu erantzun zuzena (bakarra).
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Ikastetxeko tutoretza-saio baterako «Pantailarik gabeko astea» erronka prestatu da, eta aurkezpen-orrian testu honen gaia eta laburpena jarriko dira.
+**Testuingurua:** Ikastetxeko tutoretza-saio baterako «Pantailarik gabeko astea» erronka prestatu da, eta aurkezpen-orrian testu honen laburpena jarriko da.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
-- **A.2.2 Laburpena** (1 puntu): gehienez 60 hitz.
+- **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -77,14 +77,31 @@ e) Psikologoek gurasoei aholku hau ____. (eman · orainaldia)
 
 a) eskura · b) atsedenaldi · c) aitortu · d) tarte · e) jasan
 
+**A.3.4 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+
+**A.3.5 Definizioak** (0,5 puntu). Aurkitu testuan definizio hauei dagozkien hitzak.
+
+a) Bata bestearen atzean txandaren zain dagoen jende-lerroa.
+b) Jaiotzetik nerabezarora arteko bizitza-aldia.
+c) Gogoa eta jokabidea aztertzen dituen aditua.
+d) Buruaren barruko organoa, pentsatzea ahalbidetzen duena.
+e) Zaratarik edo hotsik ez dagoeneko egoera.
+
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+
+a) Galdera arraroa dirudi, baina gazte askok ez dakite erantzuten.
+b) Mugikorra beti dago eskura hutsune bakoitza betetzeko.
+c) Aspertzea ia desagertu egin da gure bizitzetatik.
+d) Aspertzeak gure buruarekin egoten irakasten digu.
+e) Ez da mugikorra betiko itzaltzea kontua.
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Zure lehengusu txikiak, hamabi urte dituenak, lehen mugikorra jaso berri du. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Zure ikastetxeak «Pantailarik gabeko astea» antolatu du. Idatzi **150-170 hitz**.
 
-- **A aukera — Gutuna** lehengusuari, mugikorra erabiltzeko eta denbora librea bizitzeko aholkuak emanez. Lekua eta data, agurrak eta sinadura.
-- **B aukera — Dekalogoa**: «Pantailarik gabeko denbora: dekalogoa». Aurkezpena edo sarrera, puntu nagusiak eta itxiera.
+- **Dekalogoa** «Pantailarik gabeko denbora: dekalogoa», DBHko ikasleentzat. Izenburua eta gutxienez 8 aholku behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -103,7 +120,7 @@ Irakurri testu labur hau. Azaldu haren ideia nagusia eta lotu irakurgaiarekin, *
 **A.2.1 Gaia:** Aspertzearen balioa etengabeko estimuluen garaian.
 
 **A.2.2 Eredu-laburpena:**
-Mugikorrak hutsune guztiak betetzen dituenez, gazteak ia ez dira aspertzen. Hala ere, psikologoen ustez aspertzea burmuinaren atsedenaldi beharrezkoa da: estimulurik gabe, gogoak oroitzapenak antolatzen ditu eta ideia berriak sortzen ditu. Gainera, norberarekin egoten irakasten du. Beraz, noizean behin ezer egin gabe egotea ez da denbora galtzea.
+Mugikorrak hutsune guztiak betetzen dituenez, gazteak ia ez dira aspertzen. Hala ere, psikologoen ustez aspertzea burmuinaren atsedenaldi beharrezkoa da: estimulurik gabe, gogoak oroitzapenak antolatzen ditu eta ideia berriak sortzen ditu. Gainera, norberarekin egoten irakasten du. Beraz, noizean behin ezer egin gabe egotea ez da denbora galtzea, gaur egun landu beharreko gaitasun baliotsua baizik.
 
 **A.3.1** (proposamenak)
 a) Noiz izan zen aspertu zinen azken aldia?
@@ -116,7 +133,18 @@ e) Etengabeko estimuluekin, ezinezkoa da horretarako tarterik izatea.
 
 **A.3.3** a) eskuragarri, hurbil, gertu, esku-eskura, alboan, prest · b) atseden, etenaldi, deskantsu, geldialdi, atseden-tarte, pausaldi, lasaialdi · c) onartu, adierazi, esan, konfesatu, kontatu, jakinarazi · d) denbora, aukera, leku, toki, une, asti, beta, espazio · e) eraman, pairatu, aguantatu, eutsi, gainditu, onartu
 
-**B.1** Gutunean: lekua eta data, agur hurbila, amaierako agurra eta sinadura; erregistro hurbila. Dekalogoan: sarrera, puntuak, itxiera. Ideia posibleak: jakinarazpenak itzali, logelan pantailarik ez, aspertzeko tarteak, kanpoko jarduerak, lagunekin aurrez aurre.
+**A.3.4** -aro (haurtzaro) · -aldi (atsedenaldi) · -pen (oroitzapen) · -bide (irtenbide) · -tzaile (sortzaile) · -tasun (isiltasun, zailtasun) · -dade (bakardade) · -tsu (baliotsu)
+
+**A.3.5** a) ilara · b) haurtzaro · c) psikologo · d) burmuin · e) isiltasun
+
+**A.3.6** (proposamenak)
+a) Galdera bitxia iruditu arren, gazte asko erantzunik gabe geratzen dira.
+b) Libre dugun une bakoitzean telefonoa hartzen dugu, beti gertu baitaukagu.
+c) Gaur egun, ia inoiz ez gara aspertzen.
+d) Ezer egiteko ez dugunean, bakarrik egoten ikasten dugu.
+e) Inork ez du eskatzen telefonoa sekula gehiago ez erabiltzeko.
+
+**B.1** Derrigorrez: izenburua eta gutxienez 8 aholku. Komeni da: sarrera laburra, aholku guztiek egitura bera izatea eta amaierako gogoeta. Ideia posibleak: jakinarazpenak itzali, logelan pantailarik ez, aspertzeko tarteak, kanpoko jarduerak, lagunekin aurrez aurre.
 
 **B.2 Eredu-erantzuna:**
 Testuak erakusten du, itxuraz ezer egiteko ez dagoenean, gauza txikiei erreparatzeko aukera sortzen dela: euria bera ikuskizun bihurtzen da. Irakurgaiak ere dio aspertzeak gogoari bere kasa ibiltzeko tartea ematen diola, eta hortik sortzen direla ideia berriak.

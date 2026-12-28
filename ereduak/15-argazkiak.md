@@ -53,7 +53,7 @@ Aukeratu erantzun zuzena (bakarra).
 **Testuingurua:** Herriko argazkilaritza-elkarteak «Oroimena eta irudia» erakusketa antolatu du, eta katalogoaren sarreran testu honen gaia eta laburpena jarriko ditu.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
-- **A.2.2 Laburpena** (1 puntu): gehienez 60 hitz.
+- **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -77,14 +77,31 @@ c) Artista batek sortutako lana.
 d) Itxuraz kontraesankorra den moduan.
 e) Egunero gertatzen dena; eguneroko bizitza.
 
+**A.3.4 Aditza moldatu** (0,5 puntu). Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.
+
+a) Atzo, aitonak argazki zaharrak ____ guri. (erakutsi · lehenaldia)
+b) Hilaren amaieran, argazkirik onenak ____. (inprimatu · geroaldia, guk)
+c) Mugikorra galduko banu, argazki guztiak ____. (desagertu · baldintza)
+d) Argazki onenak album batean ____. (gorde · ahalera, zuk)
+e) Garai batean, familiek argazkiak arretaz ____. (aukeratu · ohiturazko lehenaldia)
+
+**A.3.5 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+
+a) Mugikorrak milaka irudi gordetzen ditu, eta egunero ehunka gehitzen ditugu.
+b) Artxibo digitalak dirudiena baino hauskorragoak dira.
+c) Askotan besteei erakusteko ateratzen ditugu argazkiak, eta ez guk gogoratzeko.
+d) Une politenak bakarrik gordetzen ditugu.
+e) Oroitzapen onenak ez daude hodeian; gugan daude.
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Zure ikastetxeak «Denbora-kapsula» egitasmoa abiatu du: ikasleek orain idatzitako testuak hamar urte barru irekiko dira. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Zure ikastetxeak «Denbora-kapsula» egitasmoa abiatu du: ikasleen testuak hamar urte barru irekiko dira. Idatzi **150-170 hitz**.
 
-- **A aukera — Gutuna** hamar urte barruko zeure buruari, gaur gogoratu nahi zenituzkeen uneei buruz. Lekua eta data, agurrak eta sinadura.
-- **B aukera — Iritzi-artikulua** ikastetxeko aldizkarirako: «Argazkiak ala bizipenak?». Izenburua eta egilearen izen-deiturak (fikziozkoak).
+- **Literatur testua: narrazio laburra** kapsularako: norbaitek argazki zahar bat aurkitu du, eta argazkiak istorio bat ezkutatzen du. Izenburua eta sinadura (fikziozkoa) behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -106,7 +123,7 @@ Irakurri poema labur hau. Azaldu haren ideia nagusia eta lotu irakurgaiarekin, *
 **A.2.1 Gaia:** Argazki digitalen ugaritasunak oroimenean dituen ondorioak.
 
 **A.2.2 Eredu-laburpena:**
-Inoiz ez dugu hainbeste argazki atera, baina gutxi begiratzen ditugu. Ikerketek diote fotografiatzen duguna gutxiago gogoratzen dugula, eta artxibo digitalak erraz gal daitezke. Gainera, sareetarako argazkiek une politenak bakarrik jasotzen dituzte. Horregatik, gutxiago eta kontzienteago ateratzea, onenak inprimatzea eta uneak bizitzea gomendatzen da.
+Inoiz ez dugu hainbeste argazki atera, baina gutxi begiratzen ditugu. Ikerketek diote fotografiatzen duguna gutxiago gogoratzen dugula, eta artxibo digitalak erraz gal daitezke. Gainera, sareetarako argazkiek une politenak bakarrik jasotzen dituzte. Horregatik, gutxiago eta kontzienteago ateratzea, onenak inprimatzea eta, batez ere, uneak bete-betean bizitzea gomendatzen da, oroitzapenik baliotsuenak gure barruan baitaude.
 
 **A.3.1** (proposamenak)
 a) Argazki bakoitza garestia zelako, arretaz aukeratzen zen zer fotografiatu.
@@ -119,7 +136,18 @@ e) Ez dugu argazkiak ateratzeari utzi behar.
 
 **A.3.3** a) jaunartze · b) artxibo · c) artelan · d) paradoxikoki · e) egunerokotasun
 
-**B.1** Gutunean: lekua eta data, agur hurbila (zeure buruari), amaierako agurra eta sinadura; erregistro hurbila baina zaindua. Artikuluan: izenburua + izen-deiturak. Ideia posibleak: oroimenaren eragina, artxiboen hauskortasuna, sareetako irudia, bizitzea vs. erregistratzea.
+**A.3.4** a) erakutsi zizkigun · b) inprimatuko ditugu · c) desagertuko lirateke · d) gorde ditzakezu / gorde ahal dituzu · e) aukeratzen zituzten
+
+**A.3.5** -tza (ezkontza) · -tzaile (ikertzaile) · -ari (zerbitzari) · -pen (oroitzapen) · -men (oroimen) · -tasun (egunerokotasun) · -kor (hauskor)
+
+**A.3.6** (proposamenak)
+a) Telefonoan argazki pila bat daukagu, eta egunetik egunera kopurua handitzen da.
+b) Fitxategi digitalak uste baino errazago galtzen dira.
+c) Sarritan, argazkiekin besteen arreta bilatzen dugu, eta ez gure oroitzapenak gordetzea.
+d) Ederrak ez diren momentuak ez ditugu gordetzen.
+e) Bizipenik ederrenak gure barruan gordetzen dira, ez Interneten.
+
+**B.1** Derrigorrez: izenburua eta sinadura. Komeni da: ikuspuntu eta denbora koherenteak, deskribapena eta elkarrizketa, eta amaiera iradokitzailea. Ideia posibleak: argazkia nork eta non aurkitu duen, atzera-jauzia, sekretu bat, amaiera irekia.
 
 **B.2 Eredu-erantzuna:**
 Poemak erakusten du paperezko argazki zahar batek urteak iraun dezakeela, sare sozialetako onespenik gabe ere. Irakurgaiak ere hala dio: paperezko argazkiak kutxetan aurki daitezke hamarkada geroago, eta artxibo digitalak, aldiz, erraz galtzen dira. Gainera, argazki hori ez zen besteei erakusteko atera.

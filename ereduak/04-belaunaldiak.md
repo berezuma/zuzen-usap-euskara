@@ -50,10 +50,10 @@ Aukeratu erantzun zuzena (bakarra).
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Zure ikastetxeak egoitza batekin egitasmo bat abiatu nahi du, eta testu honen gaia eta laburpena jasoko ditu familiei bidaliko dien zirkularrean.
+**Testuingurua:** Zure ikastetxeak egoitza batekin egitasmo bat abiatu nahi du, eta testu honen laburpena jasoko du familiei bidaliko dien zirkularrean.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
-- **A.2.2 Laburpena** (1 puntu): gehienez 60 hitz.
+- **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -77,14 +77,31 @@ e) Adinekoek gazteei laguntza ____. (eskatu · orainaldia)
 
 a) aurreiritzi · b) axolagabe · c) zaharkitu · d) estutu · e) trukean
 
+**A.3.4 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+
+**A.3.5 Definizioak** (0,5 puntu). Aurkitu testuan definizio hauei dagozkien hitzak.
+
+a) Seme edo alabaren semea edo alaba.
+b) Nekazaritzan edo abeltzaintzan aritzeko etxea, inguruko lurrekin.
+c) Iraganeko gertaera bati buruz gogoan gordetzen dena.
+d) Bakarrik dagoenaren edo sentitzen denaren egoera.
+e) Helburu baterako antolatutako lan-plana.
+
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+
+a) Haurrek, nahi gabe, ipuinak eta kantak jasotzen zituzten.
+b) Belaunaldiak gero eta urrunago bizi dira.
+c) Parte-hartzaileek diotenez, bakardadea gutxitzen da.
+d) Batak zein besteak badu zer eskaini.
+e) Gazte askok ez dute inor aurreko belaunaldien bizimoduaz hitz egingo dienik.
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Zure ikastetxeak eta herriko egoitzak «Belaunaldiak lotzen» egitasmoa abiatuko dute. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Zure ikastetxeak eta herriko egoitzak «Belaunaldiak lotzen» egitasmoa abiatuko dute. Idatzi **150-170 hitz**.
 
-- **A aukera — Gutuna** zure aiton edo amonari (edo adineko senide bati), egitasmoan parte hartzera gonbidatuz eta zergatia azalduz. Lekua eta data, agurrak eta sinadura.
-- **B aukera — Dekalogoa**: «Belaunaldiak lotzeko dekalogoa». Aurkezpena edo sarrera, puntu nagusiak (ez dute zertan hamar izan) eta itxiera.
+- **Dekalogoa** «Belaunaldiak lotzeko dekalogoa», egitasmoko parte-hartzaileentzat. Izenburua eta gutxienez 8 aholku behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -101,7 +118,7 @@ Irakurri atsotitz hau. Azaldu haren ideia nagusia eta lotu irakurgaiarekin, **50
 **A.2.1 Gaia:** Belaunaldien arteko harremana berreskuratzeko beharra eta haren onurak.
 
 **A.2.2 Eredu-laburpena:**
-Lehen hiru belaunaldi etxe berean bizi ziren, baina gaur egun gazteak eta adinekoak urrun daude, eta elkarren aurreiritziak dituzte. Ikastetxeen eta egoitzen arteko egitasmoek erakusten dute harremanak biei egiten diela mesede: adinekoen bakardadea arintzen da eta gazteek historia hobeto ulertzen dute. Gizarte zahartu batean, elkar entzutea beharrezkoa da.
+Lehen hiru belaunaldi etxe berean bizi ziren, baina gaur egun gazteak eta adinekoak urrun daude, eta elkarren aurreiritziak dituzte. Ikastetxeen eta egoitzen arteko egitasmoek erakusten dute harremanak biei egiten diela mesede: adinekoen bakardadea arintzen da eta gazteek historia hobeto ulertzen dute. Gizarte zahartu batean, elkar entzutea inoiz baino beharrezkoagoa da guztiontzat.
 
 **A.3.1** (proposamenak)
 a) Gurasoek lan egiten zutela, aiton-amonek bilobak zaintzen zituzten.
@@ -114,7 +131,18 @@ e) Agian ez da beharrezkoa etxe berean bizitzea.
 
 **A.3.3** a) aurrejuzku, aurrejuzgu, estereotipo, topiko · b) arduragabe, ezaxola, ezaxolati, interesgabe, indiferente · c) antzinakotu, modaz pasatu, zahartu, atzeratu, garaiz kanpo geratu · d) sendotu, indartu, hertsitu, hurbildu, sakondu, trinkotu · e) ordainean, truke gisa, horren truke, horren ordainean, ordain gisa
 
-**B.1** Gutunean: lekua eta data, agur hurbila baina errespetuzkoa, amaierako agurra eta sinadura. Dekalogoan: sarrera, puntuak (aginterazkoan edo -tzea erako egiturekin, koherentziaz) eta itxiera. Ideia posibleak: entzutea, galdetzea, teknologia irakastea, oroitzapenak jasotzea, aurreiritziak gainditzea.
+**A.3.4** -tzaile (parte-hartzaile) · -pen (oroitzapen) · -tegi (lantegi) · -dade (bakardade) · -tura (ohitura) · -aldi (belaunaldi)
+
+**A.3.5** a) biloba · b) baserri · c) oroitzapen · d) bakardade · e) egitasmo
+
+**A.3.6** (proposamenak)
+a) Umeek konturatu gabe ikasten zituzten kontakizunak eta abestiak.
+b) Adin desberdinetako jendearen arteko distantzia handitzen ari da.
+c) Egitasmoan dabiltzanen ustez, jendea ez da hain bakarrik sentitzen.
+d) Biek eman diezaiokete zerbait elkarri.
+e) Gazte askori inork ez die kontatzen nola bizi ziren lehengoak.
+
+**B.1** Derrigorrez: izenburua eta gutxienez 8 aholku. Komeni da: sarrera laburra, aholku guztiek egitura bera izatea eta amaierako gogoeta. Ideia posibleak: entzutea, galdetzea, teknologia irakastea, oroitzapenak jasotzea, aurreiritziak gainditzea.
 
 **B.2 Eredu-erantzuna:**
 Atsotitzaren arabera, adinekoen hitzak jakinduriaz beteta daude, bizitzak asko irakatsi dielako. Irakurgaiak ideia hori berresten du: adinekoek oroitzapenak kontatzen dizkietenean, gazteek historia liburuetan baino hobeto ulertzen dute. Beraz, haiek entzutea jakintza jasotzeko modu bat da.

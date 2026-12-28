@@ -50,10 +50,10 @@ Aukeratu erantzun zuzena (bakarra).
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Gazte-elkarte batek etxebizitzari buruzko txosten bat aurkeztuko du udalbatzan, eta sarreran testu honen gaia eta laburpena jarriko ditu.
+**Testuingurua:** Gazte-elkarte batek etxebizitzari buruzko txosten bat aurkeztuko du udalbatzan, eta sarreran testu honen laburpena jarriko du.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
-- **A.2.2 Laburpena** (1 puntu): gehienez 60 hitz.
+- **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -77,14 +77,31 @@ e) Bankuek aurrezki handiak ____ gazteei. (eskatu · orainaldia)
 
 a) ezegonkor · b) irentsi · c) aurrezki · d) asmatu · e) baldintzatu
 
+**A.3.4 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+
+**A.3.5 Definizioak** (0,5 puntu). Aurkitu testuan definizio hauei dagozkien hitzak.
+
+a) Besteren etxe edo gauza bat erabiltzeagatik aldian-aldian ordaintzen den dirua.
+b) Lanaren truke aldizka jasotzen den dirua.
+c) Bazkideek elkarrekin eta denen onerako kudeatzen duten elkartea edo enpresa.
+d) Produktuen eta zerbitzuen salerosketen multzoa.
+e) Erakunde batek zerbait ordaintzen laguntzeko ematen duen dirua.
+
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+
+a) Gure inguruan, batez besteko adina hogeita hamarretik gertu dago.
+b) Arrazoi nagusia ekonomikoa da.
+c) Lehen lanak ezegonkorrak eta soldata txikikoak izan ohi dira.
+d) Independentzia falta horrek frustrazioa sortzen du.
+e) Etxebizitza ez da merkatuko beste produktu bat; eskubide bat da.
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Zure herrian gazteentzako etxebizitza-plan bat eztabaidatzen ari dira. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Zure herrian gazteentzako etxebizitza-plan bat jarri dute martxan, eta lehen etxebizitza partekatuak ireki dituzte. Idatzi **150-170 hitz**.
 
-- **A aukera — Gutuna** alkateari, gazteentzako etxebizitza-neurriak eskatuz eta proposamen zehatzak eginez. Lekua eta data, agurrak eta sinadura.
-- **B aukera — Dekalogoa**: «Etxebizitza partekatuan bizitzeko dekalogoa». Aurkezpena edo sarrera, puntu nagusiak eta itxiera.
+- **Dekalogoa** «Etxebizitza partekatuan bizitzeko dekalogoa», bertara bizitzera doazen gazteentzat. Izenburua eta gutxienez 8 aholku behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -102,7 +119,7 @@ Irakurri elkarrizketa labur hau. Azaldu haren ideia nagusia eta lotu irakurgaiar
 **A.2.1 Gaia:** Gazteen emantzipazio berantiarra, haren zergatiak eta irtenbideak.
 
 **A.2.2 Eredu-laburpena:**
-Hemengo gazteek Europako iparraldekoek baino askoz beranduago uzten dute gurasoen etxea, ez nahi dutelako, baizik eta lanak ezegonkorrak, soldatak txikiak eta alokairuak garestiak direlako. Horrek bizitza-proiektuak atzeratzen ditu eta frustrazioa sortzen du. Alokairu sozialak, diru-laguntzak eta etxebizitza partekatuak dira irtenbideetako batzuk, etxebizitza eskubide bat baita.
+Hemengo gazteek Europako iparraldekoek baino askoz beranduago uzten dute gurasoen etxea, ez nahi dutelako, baizik eta lanak ezegonkorrak, soldatak txikiak eta alokairuak garestiak direlako. Horrek bizitza-proiektuak atzeratzen ditu eta frustrazioa sortzen du. Alokairu sozialak, diru-laguntzak eta etxebizitza partekatuak dira irtenbideetako batzuk, etxebizitza ez baita luxua, gazteen etorkizuna baldintzatzen duen oinarrizko eskubidea baizik.
 
 **A.3.1** (proposamenak)
 a) Gehienei lehenago alde egitea gustatuko litzaieke, baina ezin dute.
@@ -115,7 +132,18 @@ e) Gazte batek etxe bat izatea ez da luxutzat hartu behar.
 
 **A.3.3** a) behin-behineko, aldakor, prekario, ziurgabe, iragankor, segurtasunik gabeko, egonkortasunik gabeko · b) jan, xahutu, eraman, hartu, kendu · c) aurreztutako dirua, gordailu, gordetako dirua, diru-gordailu · d) sortu, irudikatu, aurkitu, topatu, diseinatu, eratu · e) mugatu, eragin, determinatu, markatu, eragina izan, zehaztu, erabaki
 
-**B.1** Gutunean: lekua eta data, agurrak, sinadura; erregistro jasoa. Dekalogoan: sarrera, puntuak (egitura koherentea), itxiera. Ideia posibleak: alokairu soziala, kooperatibak, belaunaldien arteko programak; dekalogoan: garbiketa-txandak, gastuak, isiltasun-orduak, bisitak.
+**A.3.4** -kor (ezegonkor) · -tza (laguntza) · -aro (helduaro) · -kizun (etorkizun) · -kunde (erakunde) · -bide (irtenbide, eskubide) · -zio (frustrazio)
+
+**A.3.5** a) alokairu · b) soldata · c) kooperatiba · d) merkatu · e) diru-laguntza
+
+**A.3.6** (proposamenak)
+a) Hemen, gazteek ia hogeita hamar urterekin alde egiten dute etxetik, batez beste.
+b) Batez ere, diru-kontuengatik gertatzen da hori.
+c) Lanean hastean, kontratuak ez dira seguruak izaten, eta gutxi irabazten da.
+d) Beren kabuz bizi ezin direnez, gazteak etsita sentitzen dira.
+e) Denok dugu etxe bat izateko eskubidea, ez baita salgai soila.
+
+**B.1** Derrigorrez: izenburua eta gutxienez 8 aholku. Komeni da: sarrera laburra, aholku guztiek egitura bera izatea eta amaierako gogoeta. Ideia posibleak: garbiketa-txandak, gastuak, isiltasun-orduak, bisitak, erosketak, gatazkak hitz eginez konpontzea.
 
 **B.2 Eredu-erantzuna:**
 Elkarrizketak umorez salatzen du gazteek ezin dutela gurasoen etxetik irten, soldata txikiengatik. Irakurgaiak arazo bera azaltzen du: lan ezegonkorrak eta alokairu garestiak direla eta, emantzipazioa hogeita hamar urtera atzeratzen da. Txantxaren azpian, benetako frustrazioa dago.

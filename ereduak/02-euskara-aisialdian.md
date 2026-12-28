@@ -27,10 +27,10 @@ d) Zein da aipatzen diren ekimenen helburua?
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Zure herriko gazte-asanbladak euskararen erabilerari buruzko eztabaida bat antolatu du, eta parte-hartzaileei testu honen gaia eta laburpena banatuko zaizkie.
+**Testuingurua:** Zure herriko gazte-asanbladak euskararen erabilerari buruzko eztabaida bat antolatu du, eta parte-hartzaileei testu honen gaia banatuko zaie.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
-- **A.2.2 Laburpena** (1 puntu): gehienez 60 hitz.
+- **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -52,14 +52,33 @@ e) Euskara bizirik egongo da gazteek beren bizitzako une onenekin lotzen badute.
 
 **A.3.3 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
 
+**A.3.4 Aditza moldatu** (0,5 puntu). Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.
+
+a) Iaz, gazte-taldeek euskarazko kontzertu bat ____. (antolatu · lehenaldia)
+b) Datorren astean, bertso-saio batera ____. (joan · geroaldia, gu)
+c) Euskarazko eduki gehiago balego, gazteek hura ____. (ikusi · baldintza)
+d) Zuk ere lagunekin euskaraz hitz ____. (egin · ahalera)
+e) Txikitan, aitona-amonek ipuinak ____ guri. (kontatu · ohiturazko lehenaldia)
+
+**A.3.5 Sinonimoak** (0,5 puntu). Eman sinonimo bana, testuko esanahiaren arabera.
+
+a) maiz · b) berebiziko · c) finkatu · d) ekimen · e) ugari
+
+**A.3.6 Berridazketak** (0,5 puntu). Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.
+
+a) Ohiturak berebiziko garrantzia du. (garrantzitsua)
+b) Harremanaren hizkuntza finkatu egiten da, eta aldaketak deserosotasuna sortzen du. (-nez)
+c) Gazteek kontsumitzen dituzten bideo gehienak beste hizkuntza batzuetan daude. (gutxi)
+d) Euskaraz aritzen diren youtuberren kopurua hazten ari da, eta jarraitzaile gazte ugari dituzte. (gainera)
+e) Ekimen horien helburua ez da inor behartzea, baizik eta euskaraz ondo pasatzeko aukerak sortzea. (ezpada)
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Gazte-asanbladak «Euskaraz bizi» egitasmoa jarri nahi du martxan. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Gazte-asanbladak «Euskaraz bizi» egitasmoa jarri nahi du martxan. Idatzi **150-170 hitz**.
 
-- **A aukera — Iritzi-artikulua** eskualdeko aldizkarirako: «Euskara, eskolako hizkuntza soilik?». Izenburua eta egilearen izen-deiturak (fikziozkoak).
-- **B aukera — Mezu elektronikoa** udaleko euskara-teknikariari, gazteentzako euskarazko jarduera bat proposatuz. Hartzailea, gaia eta agurrak.
+- **Mezu elektronikoa** udaleko euskara-teknikariari, gazteentzako euskarazko jarduera bat proposatuz. Igorlea, hartzailea, gai-lerroa, agurrak eta sinadura (fikziozkoa) behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -81,7 +100,7 @@ d) Euskaraz ondo pasatzeko aukerak sortzea, inor behartu gabe.
 **A.2.1 Gaia:** Gazteek euskara aisialdian gutxi erabiltzea eta hori aldatzeko bideak.
 
 **A.2.2 Eredu-laburpena:**
-Gazte askok euskara badakite, baina eskolatik kanpo gutxi erabiltzen dute: ohiturek harremanen hizkuntza finkatzen dute, eta aisialdiko eskaintza gehiena beste hizkuntzetan dago. Horrela, euskara betebeharrarekin lotzeko arriskua dago. Kontzertuek, bertso-saioek eta euskarazko sortzaile digitalek, aldiz, euskaraz gozatzeko aukerak eskaintzen dituzte, eta horrek erabakiko du hizkuntzaren etorkizuna.
+Gazte askok euskara badakite, baina eskolatik kanpo gutxi erabiltzen dute: ohiturek harremanen hizkuntza finkatzen dute, eta aisialdiko eskaintza gehiena beste hizkuntzetan dago. Horrela, euskara betebeharrarekin lotzeko arriskua dago. Kontzertuek, bertso-saioek eta euskarazko sortzaile digitalek, aldiz, euskaraz gozatzeko aukerak eskaintzen dituzte, eta kalean zein pantailetan egiten den erabilera horrek erabakiko du hizkuntzaren etorkizuna.
 
 **A.3.1** a) nagusitu · b) deserosotasun · c) lehenetsi · d) irauli · e) behartu
 
@@ -94,7 +113,18 @@ e) Gazteek euskara beren bizitzako une onenekin lotuz gero, bizirik egongo da.
 
 **A.3.3** -tasun (deserosotasun) · -keta (aldaketa) · -tza (eskaintza) · -aldi (aisialdi) · -tzaile (jarraitzaile) · -men (ekimen) · -tura (ohitura)
 
-**B.1** Artikuluan: izenburua + izen-deiturak. Mezuan: hartzailea, gaia, agurrak, erregistro jasoa. Ideia posibleak: ohituren indarra, aisialdiko eskaintza, euskarazko sortzaile digitalak, jarduera zehatz bat (data, lekua, nori zuzendua).
+**A.3.4** a) antolatu zuten · b) joango gara · c) ikusiko lukete · d) egin dezakezu / egin ahal duzu · e) kontatzen zizkiguten
+
+**A.3.5** a) sarri, askotan, usu · b) izugarrizko, ikaragarrizko, sekulako, itzelezko, aparteko · c) sendotu, ezarri, egonkortu, errotu · d) iniziatiba, egitasmo, proiektu, jarduera · e) asko, franko, hamaika, pila
+
+**A.3.6** (proposamenak)
+a) Ohitura oso garrantzitsua da.
+b) Harremanaren hizkuntza finkatu egiten denez, aldaketak deserosotasuna sortzen du.
+c) Gazteek kontsumitzen dituzten bideo gutxi daude euskaraz.
+d) Euskaraz aritzen diren youtuberren kopurua hazten ari da; gainera, jarraitzaile gazte ugari dituzte.
+e) Ekimen horien helburua ez da inor behartzea, ezpada euskaraz ondo pasatzeko aukerak sortzea.
+
+**B.1** Derrigorrez: igorlea eta hartzailea, gai-lerroa, agurrak eta sinadura. Komeni da: idazteko arrazoia hasieran, eskaera edo hurrengo urratsa amaieran. Ideia posibleak: ohituren indarra, aisialdiko eskaintza, euskarazko sortzaile digitalak, jarduera zehatz bat (data, lekua, nori zuzendua).
 
 **B.2 Eredu-erantzuna:**
 Esaldiaren arabera, hizkuntza bat arriskuan jartzen da hiztunek erabiltzen ez dutelako, ez ikasle faltagatik. Irakurgaiak gauza bera erakusten du: gazte askok euskara badakite, baina ohiturengatik eta aisialdiko eskaintzagatik ez dute erabiltzen. Beraz, euskararen etorkizuna erabileran dago, ez ezagutzan bakarrik.

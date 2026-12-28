@@ -37,9 +37,9 @@
    ]
   },
   "a2": {
-   "context": "Ikastetxeko osasun-astean, gurasoei buletin bat bidaliko zaie, eta testu honen gaia eta laburpena jasoko ditu.",
+   "context": "Ikastetxeko osasun-astean, gurasoei buletin bat bidaliko zaie, eta testu honen laburpena jasoko du.",
    "gaia": "Nerabeen lo-gabezia: zergatiak, ondorioak eta konponbideak.",
-   "laburpena": "Nerabe askok behar baino gutxiago egiten dute lo, ez alferkeriagatik, baizik eta barne-erlojua atzeratu egiten zaielako eta pantailek oheratzea luzatzen dutelako. Horren ondorioz, arreta, oroimena eta umorea kaltetzen dira, eta ikasitakoa ez da ondo finkatzen. Ohitura erregularrek, logelan mugikorrik ez izateak eta eskolak beranduago hasteak egoera hobetu dezakete."
+   "laburpena": "Nerabe askok behar baino gutxiago egiten dute lo, ez alferkeriagatik, baizik eta barne-erlojua atzeratu egiten zaielako eta pantailek oheratzea luzatzen dutelako. Horren ondorioz, arreta, oroimena eta umorea kaltetzen dira, eta ikasitakoa ez da ondo finkatzen. Ohitura erregularrek, logelan mugikorrik ez izateak eta eskolak beranduago hasteak egoera nabarmen hobetu dezakete, adituen ustez."
   },
   "a3": [
    {
@@ -187,23 +187,114 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "definizioak",
+    "title": "Definizioak",
+    "instr": "Aurkitu testuan definizio hauei dagozkien hitzak.",
+    "items": [
+     {
+      "def": "Lotan dagoena ezarritako orduan esnarazten duen tresna.",
+      "accepted": [
+       "iratzargailu"
+      ]
+     },
+     {
+      "def": "Lo egiteko gogoa edo beharra.",
+      "accepted": [
+       "logura"
+      ]
+     },
+     {
+      "def": "Gertatutakoa edo ikasitakoa gogoan gordetzeko gaitasuna.",
+      "accepted": [
+       "oroimen"
+      ]
+     },
+     {
+      "def": "Hurrengo eguna, beste baten ondorengoa.",
+      "accepted": [
+       "biharamun"
+      ]
+     },
+     {
+      "def": "Aditu batek zerbait hobetzeko ematen duen aholkua.",
+      "accepted": [
+       "gomendio"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Gazteek ez dute logurarik sentitzen gauerdia igaro arte.",
+      "element": null,
+      "proposal": "Gauerdia baino lehen, gazteak ez dira logaletzen."
+     },
+     {
+      "sentence": "Pantailek egoera okertu egiten dute.",
+      "element": null,
+      "proposal": "Pantailen eraginez, arazoa larriagotu egiten da."
+     },
+     {
+      "sentence": "Nerabe gehienek badakite gehiago lo egin beharko luketela, baina gutxik betetzen dute gomendio hori.",
+      "element": null,
+      "proposal": "Nerabeek, oro har, jakin badakite lo gehiago behar dutela, baina gutxi dira aholku horri jarraitzen diotenak."
+     },
+     {
+      "sentence": "Ikasitakoa loaldian finkatzen denez, gau txarra egiten duenak ikasitakoaren zati bat galtzen du.",
+      "element": null,
+      "proposal": "Gaizki lo egiten duenak ez du ikasitako guztia gogoan gordetzen, ezagutzak lo gaudela finkatzen baitira."
+     },
+     {
+      "sentence": "Loa ez da denbora galtzea; biharamuna prestatzeko modurik onena da.",
+      "element": null,
+      "proposal": "Lo egitea ez da alferrikakoa: hurrengo egunerako prest egoteko biderik egokiena da."
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Gazteek ez dute logurarik sentitzen gauerdia igaro arte.",
+      "element": "ondoren",
+      "proposal": "Gazteek gauerdiaren ondoren bakarrik sentitzen dute logura."
+     },
+     {
+      "sentence": "Pantailek egoera okertu egiten dute.",
+      "element": "okerragoa",
+      "proposal": "Pantailen erruz, egoera okerragoa da."
+     },
+     {
+      "sentence": "Nerabe gehienek badakite gehiago lo egin beharko luketela, baina gutxik betetzen dute gomendio hori.",
+      "element": "arren",
+      "proposal": "Nerabe gehienek gehiago lo egin beharko luketela jakin arren, gutxik betetzen dute gomendio hori."
+     },
+     {
+      "sentence": "Ikasitakoa loaldian finkatzen denez, gau txarra egiten duenak ikasitakoaren zati bat galtzen du.",
+      "element": "horregatik",
+      "proposal": "Ikasitakoa loaldian finkatzen da; horregatik, gau txarra egiten duenak ikasitakoaren zati bat galtzen du."
+     },
+     {
+      "sentence": "Loa ez da denbora galtzea; biharamuna prestatzeko modurik onena da.",
+      "element": "baizik eta",
+      "proposal": "Loa ez da denbora galtzea, baizik eta biharamuna prestatzeko modurik onena."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Zure herriko udalak gazteen osasunari buruzko kanpaina bat antolatu du, eta herritarren iritzia jaso nahi du. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Iritzi-artikulua",
-     "desc": "herriko aldizkarirako: «Eskolak beranduago hasi beharko lirateke?». Izenburua eta egilearen izen-deiturak (fikziozkoak) jarri behar dituzu."
-    },
-    {
-     "label": "B",
-     "genre": "Mezu elektronikoa",
-     "desc": "zure ikastetxeko zuzendaritzari, ikasleen loa zaintzeko neurri bat proposatuz. Hartzailea, gaia eta agurrak idatzi behar dituzu, erregistro egokian."
-    }
-   ],
-   "notes": "Artikuluan: izenburua + izen-deiturak. Mezuan: hartzailea, gaia, hasierako eta amaierako agurrak, erregistro jasoa. Ideia posibleak: barne-erlojua, errendimendua, garraio- eta lan-ordutegiak (kontrako argudioa), asteburuko lo-zorra."
+   "context": "Zure herriko udalak gazteen osasunari buruzko kanpaina bat antolatu du, eta herritarren iritzia jaso nahi du. Idatzi **150-170 hitz**.",
+   "genre": "Iritzi-artikulua",
+   "desc": "herriko aldizkarirako: «Eskolak beranduago hasi beharko lirateke?». Izenburua eta sinadura (fikziozkoa) behar ditu.",
+   "notes": "Derrigorrez: izenburua eta sinadura. Komeni da: tesi argia, argudioak adibideekin, kontra-argudio bat eta amaiera. Ideia posibleak: barne-erlojua, errendimendua, garraio- eta lan-ordutegiak (kontrako argudioa), asteburuko lo-zorra."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -255,9 +346,9 @@
    ]
   },
   "a2": {
-   "context": "Zure herriko gazte-asanbladak euskararen erabilerari buruzko eztabaida bat antolatu du, eta parte-hartzaileei testu honen gaia eta laburpena banatuko zaizkie.",
+   "context": "Zure herriko gazte-asanbladak euskararen erabilerari buruzko eztabaida bat antolatu du, eta parte-hartzaileei testu honen gaia banatuko zaie.",
    "gaia": "Gazteek euskara aisialdian gutxi erabiltzea eta hori aldatzeko bideak.",
-   "laburpena": "Gazte askok euskara badakite, baina eskolatik kanpo gutxi erabiltzen dute: ohiturek harremanen hizkuntza finkatzen dute, eta aisialdiko eskaintza gehiena beste hizkuntzetan dago. Horrela, euskara betebeharrarekin lotzeko arriskua dago. Kontzertuek, bertso-saioek eta euskarazko sortzaile digitalek, aldiz, euskaraz gozatzeko aukerak eskaintzen dituzte, eta horrek erabakiko du hizkuntzaren etorkizuna."
+   "laburpena": "Gazte askok euskara badakite, baina eskolatik kanpo gutxi erabiltzen dute: ohiturek harremanen hizkuntza finkatzen dute, eta aisialdiko eskaintza gehiena beste hizkuntzetan dago. Horrela, euskara betebeharrarekin lotzeko arriskua dago. Kontzertuek, bertso-saioek eta euskarazko sortzaile digitalek, aldiz, euskaraz gozatzeko aukerak eskaintzen dituzte, eta kalean zein pantailetan egiten den erabilera horrek erabakiko du hizkuntzaren etorkizuna."
   },
   "a3": [
    {
@@ -377,23 +468,140 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "aditzak",
+    "title": "Aditza moldatu",
+    "instr": "Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.",
+    "items": [
+     {
+      "sentence": "Iaz, gazte-taldeek euskarazko kontzertu bat ____.",
+      "hint": "antolatu · lehenaldia",
+      "accepted": [
+       "antolatu zuten"
+      ]
+     },
+     {
+      "sentence": "Datorren astean, bertso-saio batera ____.",
+      "hint": "joan · geroaldia, gu",
+      "accepted": [
+       "joango gara"
+      ]
+     },
+     {
+      "sentence": "Euskarazko eduki gehiago balego, gazteek hura ____.",
+      "hint": "ikusi · baldintza",
+      "accepted": [
+       "ikusiko lukete"
+      ]
+     },
+     {
+      "sentence": "Zuk ere lagunekin euskaraz hitz ____.",
+      "hint": "egin · ahalera",
+      "accepted": [
+       "egin dezakezu",
+       "egin ahal duzu"
+      ]
+     },
+     {
+      "sentence": "Txikitan, aitona-amonek ipuinak ____ guri.",
+      "hint": "kontatu · ohiturazko lehenaldia",
+      "accepted": [
+       "kontatzen zizkiguten"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sinonimoak",
+    "title": "Sinonimoak",
+    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "items": [
+     {
+      "w": "maiz",
+      "accepted": [
+       "sarri",
+       "askotan",
+       "usu"
+      ]
+     },
+     {
+      "w": "berebiziko",
+      "accepted": [
+       "izugarrizko",
+       "ikaragarrizko",
+       "sekulako",
+       "itzelezko",
+       "aparteko"
+      ]
+     },
+     {
+      "w": "finkatu",
+      "accepted": [
+       "sendotu",
+       "ezarri",
+       "egonkortu",
+       "errotu"
+      ]
+     },
+     {
+      "w": "ekimen",
+      "accepted": [
+       "iniziatiba",
+       "egitasmo",
+       "proiektu",
+       "jarduera"
+      ]
+     },
+     {
+      "w": "ugari",
+      "accepted": [
+       "asko",
+       "franko",
+       "hamaika",
+       "pila"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Ohiturak berebiziko garrantzia du.",
+      "element": "garrantzitsua",
+      "proposal": "Ohitura oso garrantzitsua da."
+     },
+     {
+      "sentence": "Harremanaren hizkuntza finkatu egiten da, eta aldaketak deserosotasuna sortzen du.",
+      "element": "-nez",
+      "proposal": "Harremanaren hizkuntza finkatu egiten denez, aldaketak deserosotasuna sortzen du."
+     },
+     {
+      "sentence": "Gazteek kontsumitzen dituzten bideo gehienak beste hizkuntza batzuetan daude.",
+      "element": "gutxi",
+      "proposal": "Gazteek kontsumitzen dituzten bideo gutxi daude euskaraz."
+     },
+     {
+      "sentence": "Euskaraz aritzen diren youtuberren kopurua hazten ari da, eta jarraitzaile gazte ugari dituzte.",
+      "element": "gainera",
+      "proposal": "Euskaraz aritzen diren youtuberren kopurua hazten ari da; gainera, jarraitzaile gazte ugari dituzte."
+     },
+     {
+      "sentence": "Ekimen horien helburua ez da inor behartzea, baizik eta euskaraz ondo pasatzeko aukerak sortzea.",
+      "element": "ezpada",
+      "proposal": "Ekimen horien helburua ez da inor behartzea, ezpada euskaraz ondo pasatzeko aukerak sortzea."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Gazte-asanbladak «Euskaraz bizi» egitasmoa jarri nahi du martxan. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Iritzi-artikulua",
-     "desc": "eskualdeko aldizkarirako: «Euskara, eskolako hizkuntza soilik?». Izenburua eta egilearen izen-deiturak (fikziozkoak)."
-    },
-    {
-     "label": "B",
-     "genre": "Mezu elektronikoa",
-     "desc": "udaleko euskara-teknikariari, gazteentzako euskarazko jarduera bat proposatuz. Hartzailea, gaia eta agurrak."
-    }
-   ],
-   "notes": "Artikuluan: izenburua + izen-deiturak. Mezuan: hartzailea, gaia, agurrak, erregistro jasoa. Ideia posibleak: ohituren indarra, aisialdiko eskaintza, euskarazko sortzaile digitalak, jarduera zehatz bat (data, lekua, nori zuzendua)."
+   "context": "Gazte-asanbladak «Euskaraz bizi» egitasmoa jarri nahi du martxan. Idatzi **150-170 hitz**.",
+   "genre": "Mezu elektronikoa",
+   "desc": "udaleko euskara-teknikariari, gazteentzako euskarazko jarduera bat proposatuz. Igorlea, hartzailea, gai-lerroa, agurrak eta sinadura (fikziozkoa) behar ditu.",
+   "notes": "Derrigorrez: igorlea eta hartzailea, gai-lerroa, agurrak eta sinadura. Komeni da: idazteko arrazoia hasieran, eskaera edo hurrengo urratsa amaieran. Ideia posibleak: ohituren indarra, aisialdiko eskaintza, euskarazko sortzaile digitalak, jarduera zehatz bat (data, lekua, nori zuzendua)."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -538,7 +746,7 @@
   "a2": {
    "context": "Ikastetxeko ingurumen-batzordeak kontsumo arduratsuari buruzko panel bat egingo du korridorean, eta testu honen gaia eta laburpena jarriko ditu bertan.",
    "gaia": "Moda azkarraren ezkutuko kostuak eta kontsumo arduratsurako bideak.",
-   "laburpena": "Arropa inoiz baino merkeago eta maizago erosten dugu, baina prezio baxuek kostu handiak ezkutatzen dituzte: ur asko xahutzen da, ibaiak kutsatzen dira, mikroplastikoak sortzen dira eta langileek baldintza gogorretan egiten dute lan. Kontsumitzaileok gutxiago eta hobeto eros dezakegu, bigarren eskuko arropa erabili eta jantziak konpondu, inor errudun sentiarazi gabe."
+   "laburpena": "Arropa inoiz baino merkeago eta maizago erosten dugu, baina prezio baxuek kostu handiak ezkutatzen dituzte: ur asko xahutzen da, ibaiak kutsatzen dira, mikroplastikoak sortzen dira eta langileek baldintza gogorretan egiten dute lan. Kontsumitzaileok gutxiago eta hobeto eros dezakegu, bigarren eskuko arropa erabili eta jantzi zaharrak konpondu, betiere inor errudun sentiarazi gabe."
   },
   "a3": [
    {
@@ -668,23 +876,146 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "aditzak",
+    "title": "Aditza moldatu",
+    "instr": "Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.",
+    "items": [
+     {
+      "sentence": "Iaz, nire lagunek arropa-truke bat ____.",
+      "hint": "antolatu · lehenaldia",
+      "accepted": [
+       "antolatu zuten"
+      ]
+     },
+     {
+      "sentence": "Datorren astean, botoiak josten ____.",
+      "hint": "ikasi · geroaldia, nik",
+      "accepted": [
+       "ikasiko dut"
+      ]
+     },
+     {
+      "sentence": "Arropa garestiagoa balitz, gutxiago ____.",
+      "hint": "erosi · baldintza, guk",
+      "accepted": [
+       "erosiko genuke"
+      ]
+     },
+     {
+      "sentence": "Jantzi zaharrak etxean ____.",
+      "hint": "konpondu · ahalera, zuk",
+      "accepted": [
+       "konpon ditzakezu",
+       "konpondu ahal dituzu"
+      ]
+     },
+     {
+      "sentence": "Lehen, amonak jantziak ____ niri.",
+      "hint": "egin · ohiturazko lehenaldia",
+      "accepted": [
+       "egiten zizkidan"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "eratorpena",
+    "title": "Eratorpena",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "options": [
+     {
+      "suffix": "-tzaile",
+      "words": [
+       "kutsatzaile",
+       "kontsumitzaile"
+      ]
+     },
+     {
+      "suffix": "-tasun",
+      "words": [
+       "ahultasun",
+       "segurtasun"
+      ]
+     },
+     {
+      "suffix": "-keta",
+      "words": [
+       "erosketa"
+      ]
+     },
+     {
+      "suffix": "-gailu",
+      "words": [
+       "garbigailu"
+      ]
+     },
+     {
+      "suffix": "-tegi",
+      "words": [
+       "lantegi"
+      ]
+     },
+     {
+      "suffix": "-kor",
+      "words": [
+       "iraunkor"
+      ]
+     },
+     {
+      "suffix": "-gai",
+      "words": [
+       "tindagai"
+      ]
+     },
+     {
+      "suffix": "-le",
+      "words": [
+       "erosle",
+       "langile"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Kamiseta baten prezioak ez du jasotzen haren benetako kostua.",
+      "element": null,
+      "proposal": "Kamiseta batek, egiaz, ordaintzen duguna baino kostu handiagoa du."
+     },
+     {
+      "sentence": "Tindagaiek ibaiak kutsatzen dituzte herrialde askotan.",
+      "element": null,
+      "proposal": "Herrialde askotako ibaiak zikinduta daude, arropari kolorea emateko produktuen eraginez."
+     },
+     {
+      "sentence": "Langileek ordu luzeak egiten dituzte segurtasun-neurririk gabe.",
+      "element": null,
+      "proposal": "Langileen lanaldiak amaigabeak dira, eta inork ez ditu arriskuetatik babesten."
+     },
+     {
+      "sentence": "Moda azkarra deritzon ereduak denda handiak bete ditu.",
+      "element": null,
+      "proposal": "Saltoki handiak moda azkarreko jantziz beteta daude."
+     },
+     {
+      "sentence": "Nahikoa da jakitea arropa bakoitzak istorio bat duela.",
+      "element": null,
+      "proposal": "Aski da kontuan hartzea jantzi ororen atzean kontakizun bat dagoela."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Zure ikasgelak arropa-truke azoka bat antolatu nahi du ikastetxean. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Gutuna",
-     "desc": "ikastetxeko zuzendariari, azoka egiteko baimena eskatuz eta proposamena azalduz. Lekua eta data, agurrak eta sinadura."
-    },
-    {
-     "label": "B",
-     "genre": "Iritzi-artikulua",
-     "desc": "ikastetxeko aldizkarirako: «Moda merkea: nork ordaintzen du?». Izenburua eta egilearen izen-deiturak (fikziozkoak)."
-    }
-   ],
-   "notes": "Gutunean: lekua eta data, hasierako agurra (Zuzendari agurgarria…), amaierako agurra eta sinadura; erregistro jasoa. Artikuluan: izenburua + izen-deiturak. Ideia posibleak: ingurumen-kostua, lan-baldintzak, bigarren eskua, azokaren antolaketa (data, lekua, arauak)."
+   "context": "Zure ikastetxeko zientzia-aldizkariak kontsumoari buruzko ale berezi bat prestatu du. Idatzi **150-170 hitz**.",
+   "genre": "Azalpen-testu zientifiko dibulgatiboa",
+   "desc": "aldizkarirako: azaldu zergatik den hain kutsakorra ehun-industria, eta zer gertatzen den jantzi batekin sortzen denetik botatzen den arte. Izenburua eta sinadura (fikziozkoa) behar ditu.",
+   "notes": "Derrigorrez: izenburua eta sinadura. Hirugarren pertsona eta tonu objektiboa: azaldu, ez iritzirik eman. Komeni da: sarrera, azalpena adibide edo konparazioekin eta laburbilduma. Ideia posibleak: kotoiaren ur-kontsumoa, tindagaiak, mikroplastikoak garbigailuan, jantziaren bizi-zikloa, bigarren eskua."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -828,9 +1159,9 @@
    ]
   },
   "a2": {
-   "context": "Zure ikastetxeak egoitza batekin egitasmo bat abiatu nahi du, eta testu honen gaia eta laburpena jasoko ditu familiei bidaliko dien zirkularrean.",
+   "context": "Zure ikastetxeak egoitza batekin egitasmo bat abiatu nahi du, eta testu honen laburpena jasoko du familiei bidaliko dien zirkularrean.",
    "gaia": "Belaunaldien arteko harremana berreskuratzeko beharra eta haren onurak.",
-   "laburpena": "Lehen hiru belaunaldi etxe berean bizi ziren, baina gaur egun gazteak eta adinekoak urrun daude, eta elkarren aurreiritziak dituzte. Ikastetxeen eta egoitzen arteko egitasmoek erakusten dute harremanak biei egiten diela mesede: adinekoen bakardadea arintzen da eta gazteek historia hobeto ulertzen dute. Gizarte zahartu batean, elkar entzutea beharrezkoa da."
+   "laburpena": "Lehen hiru belaunaldi etxe berean bizi ziren, baina gaur egun gazteak eta adinekoak urrun daude, eta elkarren aurreiritziak dituzte. Ikastetxeen eta egoitzen arteko egitasmoek erakusten dute harremanak biei egiten diela mesede: adinekoen bakardadea arintzen da eta gazteek historia hobeto ulertzen dute. Gizarte zahartu batean, elkar entzutea inoiz baino beharrezkoagoa da guztiontzat."
   },
   "a3": [
    {
@@ -964,23 +1295,125 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "eratorpena",
+    "title": "Eratorpena",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "options": [
+     {
+      "suffix": "-tzaile",
+      "words": [
+       "parte-hartzaile"
+      ]
+     },
+     {
+      "suffix": "-pen",
+      "words": [
+       "oroitzapen"
+      ]
+     },
+     {
+      "suffix": "-tegi",
+      "words": [
+       "lantegi"
+      ]
+     },
+     {
+      "suffix": "-dade",
+      "words": [
+       "bakardade"
+      ]
+     },
+     {
+      "suffix": "-tura",
+      "words": [
+       "ohitura"
+      ]
+     },
+     {
+      "suffix": "-aldi",
+      "words": [
+       "belaunaldi"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "definizioak",
+    "title": "Definizioak",
+    "instr": "Aurkitu testuan definizio hauei dagozkien hitzak.",
+    "items": [
+     {
+      "def": "Seme edo alabaren semea edo alaba.",
+      "accepted": [
+       "biloba"
+      ]
+     },
+     {
+      "def": "Nekazaritzan edo abeltzaintzan aritzeko etxea, inguruko lurrekin.",
+      "accepted": [
+       "baserri"
+      ]
+     },
+     {
+      "def": "Iraganeko gertaera bati buruz gogoan gordetzen dena.",
+      "accepted": [
+       "oroitzapen"
+      ]
+     },
+     {
+      "def": "Bakarrik dagoenaren edo sentitzen denaren egoera.",
+      "accepted": [
+       "bakardade"
+      ]
+     },
+     {
+      "def": "Helburu baterako antolatutako lan-plana.",
+      "accepted": [
+       "egitasmo"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Haurrek, nahi gabe, ipuinak eta kantak jasotzen zituzten.",
+      "element": null,
+      "proposal": "Umeek konturatu gabe ikasten zituzten kontakizunak eta abestiak."
+     },
+     {
+      "sentence": "Belaunaldiak gero eta urrunago bizi dira.",
+      "element": null,
+      "proposal": "Adin desberdinetako jendearen arteko distantzia handitzen ari da."
+     },
+     {
+      "sentence": "Parte-hartzaileek diotenez, bakardadea gutxitzen da.",
+      "element": null,
+      "proposal": "Egitasmoan dabiltzanen ustez, jendea ez da hain bakarrik sentitzen."
+     },
+     {
+      "sentence": "Batak zein besteak badu zer eskaini.",
+      "element": null,
+      "proposal": "Biek eman diezaiokete zerbait elkarri."
+     },
+     {
+      "sentence": "Gazte askok ez dute inor aurreko belaunaldien bizimoduaz hitz egingo dienik.",
+      "element": null,
+      "proposal": "Gazte askori inork ez die kontatzen nola bizi ziren lehengoak."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Zure ikastetxeak eta herriko egoitzak «Belaunaldiak lotzen» egitasmoa abiatuko dute. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Gutuna",
-     "desc": "zure aiton edo amonari (edo adineko senide bati), egitasmoan parte hartzera gonbidatuz eta zergatia azalduz. Lekua eta data, agurrak eta sinadura."
-    },
-    {
-     "label": "B",
-     "genre": "Dekalogoa",
-     "desc": "«Belaunaldiak lotzeko dekalogoa». Aurkezpena edo sarrera, puntu nagusiak (ez dute zertan hamar izan) eta itxiera."
-    }
-   ],
-   "notes": "Gutunean: lekua eta data, agur hurbila baina errespetuzkoa, amaierako agurra eta sinadura. Dekalogoan: sarrera, puntuak (aginterazkoan edo -tzea erako egiturekin, koherentziaz) eta itxiera. Ideia posibleak: entzutea, galdetzea, teknologia irakastea, oroitzapenak jasotzea, aurreiritziak gainditzea."
+   "context": "Zure ikastetxeak eta herriko egoitzak «Belaunaldiak lotzen» egitasmoa abiatuko dute. Idatzi **150-170 hitz**.",
+   "genre": "Dekalogoa",
+   "desc": "«Belaunaldiak lotzeko dekalogoa», egitasmoko parte-hartzaileentzat. Izenburua eta gutxienez 8 aholku behar ditu.",
+   "notes": "Derrigorrez: izenburua eta gutxienez 8 aholku. Komeni da: sarrera laburra, aholku guztiek egitura bera izatea eta amaierako gogoeta. Ideia posibleak: entzutea, galdetzea, teknologia irakastea, oroitzapenak jasotzea, aurreiritziak gainditzea."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -1028,9 +1461,9 @@
    ]
   },
   "a2": {
-   "context": "Udalak turismoari buruzko herri-galdeketa bat egingo du, eta bizilagunei bidaliko dien informazio-orrian testu honen gaia eta laburpena jarriko ditu.",
+   "context": "Udalak turismoari buruzko herri-galdeketa bat egingo du, eta bizilagunei bidaliko dien informazio-orrian testu honen laburpena jarriko du.",
    "gaia": "Turismo masiboaren onurak eta kalteak, eta oreka bilatzeko beharra.",
-   "laburpena": "Turismoak ekonomia biziberritu du, lanpostuak sortu eta ondarea zaharberritzen lagundu du. Hala ere, etxebizitzak apartamentu turistiko bihurtzeak alokairuak garestitu ditu, gazteak eta betiko dendak auzotik kanporatuz. Hiri batzuek apartamentuak mugatu edo zergak ezarri dituzte, arazoa konpondu ez badute ere. Helburua bisitariak hartzea da, bizilagunak baztertu gabe."
+   "laburpena": "Turismoak ekonomia biziberritu du, lanpostuak sortu eta ondarea zaharberritzen lagundu du. Hala ere, etxebizitzak apartamentu turistiko bihurtzeak alokairuak garestitu ditu, gazteak eta betiko dendak auzotik kanporatuz. Hiri batzuek apartamentuak mugatu edo zergak ezarri dituzte, arazoa konpondu ez badute ere. Helburua oreka lortzea da: bisitariak ondo hartzea, bertan bizi diren herritarrak auzotik baztertu gabe."
   },
   "a3": [
    {
@@ -1178,23 +1611,114 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "definizioak",
+    "title": "Definizioak",
+    "instr": "Aurkitu testuan definizio hauei dagozkien hitzak.",
+    "items": [
+     {
+      "def": "Hondatuta edo zahartuta dagoen eraikin bat berritu eta egoera onera ekarri.",
+      "accepted": [
+       "zaharberritu"
+      ]
+     },
+     {
+      "def": "Bidaia edo leku bat gogoratzeko erosten edo gordetzen den gauza.",
+      "accepted": [
+       "oroigarri"
+      ]
+     },
+     {
+      "def": "Etxe edo lokal bat aldi batez erabiltzeagatik ordaintzen den dirua.",
+      "accepted": [
+       "alokairu"
+      ]
+     },
+     {
+      "def": "Dendetan, salgaiak kalera begira jartzeko leihoa.",
+      "accepted": [
+       "erakusleiho"
+      ]
+     },
+     {
+      "def": "Norbait bere lekutik edo etxetik bota.",
+      "accepted": [
+       "kanporatu"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Turismoak ekonomia biziberritu du hiri askotan, baina arrakastak bere itzalak ere baditu.",
+      "element": null,
+      "proposal": "Hiri askotan, ekonomiak indarra hartu du bisitariei esker; hala ere, arrakasta horrek alde txarrak ere baditu."
+     },
+     {
+      "sentence": "Etxebizitza asko turistentzako apartamentu bihurtu dira, eta alokairuen prezioak izugarri igo dira.",
+      "element": null,
+      "proposal": "Etxe asko turistei alokatzeko erabiltzen dira orain, eta alokairuan bizitzea askoz garestiagoa da."
+     },
+     {
+      "sentence": "Gazte askok ezin dute beren auzoan bizi.",
+      "element": null,
+      "proposal": "Gazte askorentzat ezinezkoa da betiko auzoan geratzea."
+     },
+     {
+      "sentence": "Neurri horiek ez dute arazoa guztiz konpondu, baina eztabaida mahai gainean jarri dute.",
+      "element": null,
+      "proposal": "Neurri horiekin arazoa ez da erabat desagertu, baina jendea gaiaz hitz egiten hasi da."
+     },
+     {
+      "sentence": "Bidaiatzeak beste errealitate batzuk ezagutzen laguntzen digu.",
+      "element": null,
+      "proposal": "Bidaiei esker, beste bizimodu batzuk ezagutzen ditugu."
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Turismoak ekonomia biziberritu du hiri askotan, baina arrakastak bere itzalak ere baditu.",
+      "element": "arren",
+      "proposal": "Turismoak hiri askotan ekonomia biziberritu duen arren, arrakastak bere itzalak ere baditu."
+     },
+     {
+      "sentence": "Etxebizitza asko turistentzako apartamentu bihurtu dira, eta alokairuen prezioak izugarri igo dira.",
+      "element": "ondorioz",
+      "proposal": "Etxebizitza asko turistentzako apartamentu bihurtu dira; ondorioz, alokairuen prezioak izugarri igo dira."
+     },
+     {
+      "sentence": "Gazte askok ezin dute beren auzoan bizi.",
+      "element": "aukera",
+      "proposal": "Gazte askok ez dute beren auzoan bizitzeko aukerarik."
+     },
+     {
+      "sentence": "Neurri horiek ez dute arazoa guztiz konpondu, baina eztabaida mahai gainean jarri dute.",
+      "element": "hala ere",
+      "proposal": "Neurri horiek ez dute arazoa guztiz konpondu; hala ere, eztabaida mahai gainean jarri dute."
+     },
+     {
+      "sentence": "Bidaiatzeak beste errealitate batzuk ezagutzen laguntzen digu.",
+      "element": "-tzean",
+      "proposal": "Bidaiatzean, beste errealitate batzuk ezagutzen ditugu."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Udalak turismoari buruzko eztabaida ireki du. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Iritzi-artikulua",
-     "desc": "tokiko egunkarirako: «Turismoa: aberastasuna ala arriskua?». Izenburua eta egilearen izen-deiturak (fikziozkoak)."
-    },
-    {
-     "label": "B",
-     "genre": "Mezu elektronikoa",
-     "desc": "udaleko turismo-sailari, bizilagunen eta bisitarien arteko bizikidetza hobetzeko proposamenak eginez. Hartzailea, gaia eta agurrak."
-    }
-   ],
-   "notes": "Artikuluan: izenburua + izen-deiturak. Mezuan: hartzailea, gaia, agurrak, erregistro jasoa. Ideia posibleak: alokairuak, betiko dendak, turismo-zerga, garai lasaiak, bizilagunen parte-hartzea."
+   "context": "Udalak turismoari buruzko eztabaida ireki du. Idatzi **150-170 hitz**.",
+   "genre": "Iritzi-artikulua",
+   "desc": "tokiko egunkarirako: «Turismoa: aberastasuna ala arriskua?». Izenburua eta sinadura (fikziozkoa) behar ditu.",
+   "notes": "Derrigorrez: izenburua eta sinadura. Komeni da: tesi argia, argudioak adibideekin, kontra-argudio bat eta amaiera. Ideia posibleak: alokairuak, betiko dendak, turismo-zerga, garai lasaiak, bizilagunen parte-hartzea."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -1244,7 +1768,7 @@
    ]
   },
   "a2": {
-   "context": "Ikasleen ordezkaritzak ikasturte hasierako tutoretza-saio baterako materiala prestatu du, eta testu honen gaia eta laburpena sartuko ditu.",
+   "context": "Ikasleen ordezkaritzak ikasturte hasierako tutoretza-saio baterako materiala prestatu du, eta testu honen gaia sartuko du.",
    "gaia": "Akatsetatik ikastearen garrantzia eta haien beldurra gainditzeko beharra.",
    "laburpena": "Ikasle askok ez dute parte hartzen, oker egoteko lotsagatik, eta hezkuntza-sistemak beldur hori indartzen du, akatsak zigortuz eta notetan soilik oinarrituz. Hala ere, burmuinak akatsetatik ikasten du, eta zientzialariek, kirolariek eta musikariek porrotak bidearen zatitzat hartzen dituzte. Akatsak aztertu eta zuzentzeko, ordea, inork barre egingo ez duen giro segurua behar da."
   },
@@ -1379,23 +1903,136 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "aditzak",
+    "title": "Aditza moldatu",
+    "instr": "Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.",
+    "items": [
+     {
+      "sentence": "Atzo, ikasle batek eskua ____.",
+      "hint": "altxatu · lehenaldia",
+      "accepted": [
+       "altxatu zuen"
+      ]
+     },
+     {
+      "sentence": "Bihar, irakasleak akatsak ____ guri.",
+      "hint": "azaldu · geroaldia",
+      "accepted": [
+       "azalduko dizkigu"
+      ]
+     },
+     {
+      "sentence": "Okertzeko beldurrik ez bagenu, gehiago ____.",
+      "hint": "saiatu · baldintza, gu",
+      "accepted": [
+       "saiatuko ginateke"
+      ]
+     },
+     {
+      "sentence": "Akatsetatik asko ____.",
+      "hint": "ikasi · ahalera, guk",
+      "accepted": [
+       "ikas dezakegu",
+       "ikasi ahal dugu"
+      ]
+     },
+     {
+      "sentence": "Lehen, irakasleek puntuak ____ niri akatsengatik.",
+      "hint": "kendu · ohiturazko lehenaldia",
+      "accepted": [
+       "kentzen zizkidaten"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sinonimoak",
+    "title": "Sinonimoak",
+    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "items": [
+     {
+      "w": "beldur",
+      "accepted": [
+       "izu",
+       "ikara"
+      ]
+     },
+     {
+      "w": "porrot",
+      "accepted": [
+       "huts egite",
+       "hutsegite",
+       "frakaso"
+      ]
+     },
+     {
+      "w": "bukaera",
+      "accepted": [
+       "amaiera",
+       "azken",
+       "akabera"
+      ]
+     },
+     {
+      "w": "ospetsu",
+      "accepted": [
+       "famatu",
+       "ezagun",
+       "entzutetsu",
+       "izen handiko"
+      ]
+     },
+     {
+      "w": "eraginkor",
+      "accepted": [
+       "efikaz",
+       "emankor",
+       "egoki",
+       "baliagarri"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Akatsa lotsarekin lotzen dugu, eta lotsak isilarazi egiten gaitu.",
+      "element": "horregatik",
+      "proposal": "Akatsa lotsarekin lotzen dugu; horregatik, isildu egiten gara."
+     },
+     {
+      "sentence": "Azterketetan akats bakoitzak puntuak kentzen ditu.",
+      "element": "-gatik",
+      "proposal": "Azterketetan, akats bakoitzagatik puntuak kentzen dira."
+     },
+     {
+      "sentence": "Haientzat, porrota ez zen bukaera, bidearen zati bat baizik.",
+      "element": "ezpada",
+      "proposal": "Haientzat, porrota ez zen bukaera, ezpada bidearen zati bat."
+     },
+     {
+      "sentence": "Akatsei beldurra kentzea ez da arduragabekeria.",
+      "element": "esan nahi",
+      "proposal": "Akatsei beldurra kentzeak ez du esan nahi arduragabea izatea."
+     },
+     {
+      "sentence": "Ikasgela ez da agertoki bat; tailer bat da.",
+      "element": "baizik",
+      "proposal": "Ikasgela ez da agertoki bat, tailer bat baizik."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Zure ikastetxeak «Akatsetatik ikasi» izeneko jardunaldia antolatu du. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Iritzi-artikulua",
-     "desc": "ikastetxeko aldizkarirako: «Notak ala ikaskuntza?». Izenburua eta egilearen izen-deiturak (fikziozkoak)."
-    },
-    {
-     "label": "B",
-     "genre": "Hitzaldia",
-     "desc": "jardunaldiaren hasieran 1. Batxilergoko ikasleen aurrean irakurtzeko. Entzuleei zuzendutako agurra, sarrera, garapena eta amaierako eskerrak."
-    }
-   ],
-   "notes": "Artikuluan: izenburua + izen-deiturak. Hitzaldian: entzuleei agurra (Ikaskide maiteok…), sarrera, garapena, eskerrak amaieran; erregistro jasoa baina hurbila. Ideia posibleak: notaren presioa, giro segurua, akatsak aztertzeko ohiturak, adibide pertsonal bat."
+   "context": "Zure ikastetxeak «Akatsetatik ikasi» izeneko narrazio-lehiaketa antolatu du. Idatzi **150-170 hitz**.",
+   "genre": "Literatur testua: narrazio laburra",
+   "desc": "lehiaketarako: kontatu akats baten istorioa, protagonistari zerbait aldatu diona. Izenburua eta sinadura (fikziozkoa) behar ditu.",
+   "notes": "Derrigorrez: izenburua eta sinadura. Komeni da: ikuspuntu eta denbora koherenteak, deskribapena eta elkarrizketa, eta amaiera iradokitzailea. Ideia posibleak: azterketa, kirol-partida edo kontzertu bateko hutsegitea; beldurra eta lotsa; ustekabeko aurkikuntza; hasiera ekintzaren erdian (in media res)."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -1539,7 +2176,7 @@
   "a2": {
    "context": "Herriko liburutegiak bere urteurrena ospatuko du, eta egitarauaren atzealdean testu honen gaia eta laburpena argitaratuko ditu.",
    "gaia": "Liburutegien eginkizun berria gizartean eta haiek zaintzeko beharra.",
-   "laburpena": "Liburutegiak ez dira jada isiltasunerako toki hutsak, baizik eta jarduera askotarikoak eskaintzen dituzten topaguneak, denentzat irekiak eta doakoak. Informazio gehiegiren eta gezurren garaian, gainera, iturri fidagarriak bereizten irakasten dute. Hala ere, aurrekontu-murrizketek ordutegiak eta langileak gutxitu dituzte. Liburutegiak zaintzea elkarbizitza zaintzea da."
+   "laburpena": "Liburutegiak ez dira jada isiltasunerako toki hutsak, baizik eta jarduera askotarikoak eskaintzen dituzten topaguneak, denentzat irekiak eta doakoak. Informazio gehiegiren eta gezurren garaian, gainera, iturri fidagarriak bereizten irakasten dute. Hala ere, aurrekontu-murrizketek ordutegiak eta langileak gutxitu dituzte. Liburutegiak zaintzea, beraz, elkarbizitza zaintzea ere bada, jakintza guztion eskura jartzen baitute, inor baztertu gabe."
   },
   "a3": [
    {
@@ -1670,23 +2307,139 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "aditzak",
+    "title": "Aditza moldatu",
+    "instr": "Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.",
+    "items": [
+     {
+      "sentence": "Atzo, liburuzainak eleberri bat ____ niri.",
+      "hint": "gomendatu · lehenaldia",
+      "accepted": [
+       "gomendatu zidan"
+      ]
+     },
+     {
+      "sentence": "Datorren hilean, udalak liburutegia ____.",
+      "hint": "itxi · geroaldia",
+      "accepted": [
+       "itxiko du"
+      ]
+     },
+     {
+      "sentence": "Ordutegia luzeagoa balitz, ikasleak liburutegian ____.",
+      "hint": "gelditu · baldintza",
+      "accepted": [
+       "geldituko lirateke"
+      ]
+     },
+     {
+      "sentence": "Liburutegira doan ____.",
+      "hint": "sartu · ahalera, zuek",
+      "accepted": [
+       "sar zaitezkete",
+       "sartu ahal zarete"
+      ]
+     },
+     {
+      "sentence": "Txikitan, ipuin-kontaketetara ____.",
+      "hint": "joan · ohiturazko lehenaldia, ni",
+      "accepted": [
+       "joaten nintzen"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "eratorpena",
+    "title": "Eratorpena",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "options": [
+     {
+      "suffix": "-tegi",
+      "words": [
+       "liburutegi"
+      ]
+     },
+     {
+      "suffix": "-tasun",
+      "words": [
+       "isiltasun"
+      ]
+     },
+     {
+      "suffix": "-gailu",
+      "words": [
+       "inprimagailu"
+      ]
+     },
+     {
+      "suffix": "-zain",
+      "words": [
+       "liburuzain"
+      ]
+     },
+     {
+      "suffix": "-keta",
+      "words": [
+       "murrizketa",
+       "irakurketa"
+      ]
+     },
+     {
+      "suffix": "-garri",
+      "words": [
+       "fidagarri"
+      ]
+     },
+     {
+      "suffix": "-tza",
+      "words": [
+       "elkarbizitza",
+       "jakintza"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Herri txiki askotan, liburutegia da ezer erosi gabe egon daitekeen toki bakarra.",
+      "element": null,
+      "proposal": "Herri txiki askotan, beste inon ezin da egon dirurik gastatu gabe; liburutegian, bai."
+     },
+     {
+      "sentence": "Azken urteotan, liburutegiak herriko plaza bihurtu dira.",
+      "element": null,
+      "proposal": "Aspaldi honetan, jendea elkartzeko leku dira liburutegiak."
+     },
+     {
+      "sentence": "Informazio gehiegi dagoen garaian, beharrezkoagoa da hura aukeratzen laguntzen duen norbait.",
+      "element": null,
+      "proposal": "Zenbat eta informazio gehiago egon, orduan eta laguntza handiagoa behar da aukeratzeko."
+     },
+     {
+      "sentence": "Ordutegiak murriztu dira, eta langile gutxiagorekin lan egin behar da.",
+      "element": null,
+      "proposal": "Liburutegiek ordu gutxiago ematen dituzte irekita, eta langile-kopurua ere txikitu egin da."
+     },
+     {
+      "sentence": "Liburutegia, azken finean, gizarte baten ispilua da.",
+      "element": null,
+      "proposal": "Liburutegian ikusten da, funtsean, nolakoa den gizartea."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Udalak herriko liburutegiaren ordutegia murriztea erabaki du. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Gutuna",
-     "desc": "alkateari, erabakia berriz aztertzeko eta azterketa-garaian ordutegia luzatzeko eskatuz. Lekua eta data, agurrak eta sinadura."
-    },
-    {
-     "label": "B",
-     "genre": "Iritzi-artikulua",
-     "desc": "tokiko aldizkarirako: «Liburutegiak, Interneten garaian?». Izenburua eta egilearen izen-deiturak (fikziozkoak)."
-    }
-   ],
-   "notes": "Gutunean: lekua eta data, hasierako agurra (Alkate jauna/andrea…), amaierako agurra eta sinadura; erregistro jasoa. Artikuluan: izenburua + izen-deiturak. Ideia posibleak: azterketa-garaia, herri txikietako topagunea, iturri fidagarriak, kultura-mozketak."
+   "context": "Udalak herriko liburutegiaren ordutegia murriztea erabaki du. Idatzi **150-170 hitz**.",
+   "genre": "Gutun formala",
+   "desc": "alkateari, erabakia berriz aztertzeko eta azterketa-garaian ordutegia luzatzeko eskatuz. Goiburua (igorlearen datuak, data eta hartzailea), agurrak eta sinadura (fikziozkoa) behar ditu.",
+   "notes": "Derrigorrez: goiburua (igorlearen datuak, data eta hartzailea), agurrak eta sinadura. Erregistro formala, hasieratik amaierara. Ideia posibleak: azterketa-garaia, topagunea izatea, iturri fidagarriak, kultura-mozketak."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -1829,9 +2582,9 @@
    ]
   },
   "a2": {
-   "context": "Gazte-elkarte batek etxebizitzari buruzko txosten bat aurkeztuko du udalbatzan, eta sarreran testu honen gaia eta laburpena jarriko ditu.",
+   "context": "Gazte-elkarte batek etxebizitzari buruzko txosten bat aurkeztuko du udalbatzan, eta sarreran testu honen laburpena jarriko du.",
    "gaia": "Gazteen emantzipazio berantiarra, haren zergatiak eta irtenbideak.",
-   "laburpena": "Hemengo gazteek Europako iparraldekoek baino askoz beranduago uzten dute gurasoen etxea, ez nahi dutelako, baizik eta lanak ezegonkorrak, soldatak txikiak eta alokairuak garestiak direlako. Horrek bizitza-proiektuak atzeratzen ditu eta frustrazioa sortzen du. Alokairu sozialak, diru-laguntzak eta etxebizitza partekatuak dira irtenbideetako batzuk, etxebizitza eskubide bat baita."
+   "laburpena": "Hemengo gazteek Europako iparraldekoek baino askoz beranduago uzten dute gurasoen etxea, ez nahi dutelako, baizik eta lanak ezegonkorrak, soldatak txikiak eta alokairuak garestiak direlako. Horrek bizitza-proiektuak atzeratzen ditu eta frustrazioa sortzen du. Alokairu sozialak, diru-laguntzak eta etxebizitza partekatuak dira irtenbideetako batzuk, etxebizitza ez baita luxua, gazteen etorkizuna baldintzatzen duen oinarrizko eskubidea baizik."
   },
   "a3": [
    {
@@ -1969,23 +2722,132 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "eratorpena",
+    "title": "Eratorpena",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "options": [
+     {
+      "suffix": "-kor",
+      "words": [
+       "ezegonkor"
+      ]
+     },
+     {
+      "suffix": "-tza",
+      "words": [
+       "laguntza"
+      ]
+     },
+     {
+      "suffix": "-aro",
+      "words": [
+       "helduaro"
+      ]
+     },
+     {
+      "suffix": "-kizun",
+      "words": [
+       "etorkizun"
+      ]
+     },
+     {
+      "suffix": "-kunde",
+      "words": [
+       "erakunde"
+      ]
+     },
+     {
+      "suffix": "-bide",
+      "words": [
+       "irtenbide",
+       "eskubide"
+      ]
+     },
+     {
+      "suffix": "-zio",
+      "words": [
+       "frustrazio"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "definizioak",
+    "title": "Definizioak",
+    "instr": "Aurkitu testuan definizio hauei dagozkien hitzak.",
+    "items": [
+     {
+      "def": "Besteren etxe edo gauza bat erabiltzeagatik aldian-aldian ordaintzen den dirua.",
+      "accepted": [
+       "alokairu"
+      ]
+     },
+     {
+      "def": "Lanaren truke aldizka jasotzen den dirua.",
+      "accepted": [
+       "soldata"
+      ]
+     },
+     {
+      "def": "Bazkideek elkarrekin eta denen onerako kudeatzen duten elkartea edo enpresa.",
+      "accepted": [
+       "kooperatiba"
+      ]
+     },
+     {
+      "def": "Produktuen eta zerbitzuen salerosketen multzoa.",
+      "accepted": [
+       "merkatu"
+      ]
+     },
+     {
+      "def": "Erakunde batek zerbait ordaintzen laguntzeko ematen duen dirua.",
+      "accepted": [
+       "diru-laguntza"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Gure inguruan, batez besteko adina hogeita hamarretik gertu dago.",
+      "element": null,
+      "proposal": "Hemen, gazteek ia hogeita hamar urterekin alde egiten dute etxetik, batez beste."
+     },
+     {
+      "sentence": "Arrazoi nagusia ekonomikoa da.",
+      "element": null,
+      "proposal": "Batez ere, diru-kontuengatik gertatzen da hori."
+     },
+     {
+      "sentence": "Lehen lanak ezegonkorrak eta soldata txikikoak izan ohi dira.",
+      "element": null,
+      "proposal": "Lanean hastean, kontratuak ez dira seguruak izaten, eta gutxi irabazten da."
+     },
+     {
+      "sentence": "Independentzia falta horrek frustrazioa sortzen du.",
+      "element": null,
+      "proposal": "Beren kabuz bizi ezin direnez, gazteak etsita sentitzen dira."
+     },
+     {
+      "sentence": "Etxebizitza ez da merkatuko beste produktu bat; eskubide bat da.",
+      "element": null,
+      "proposal": "Denok dugu etxe bat izateko eskubidea, ez baita salgai soila."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Zure herrian gazteentzako etxebizitza-plan bat eztabaidatzen ari dira. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Gutuna",
-     "desc": "alkateari, gazteentzako etxebizitza-neurriak eskatuz eta proposamen zehatzak eginez. Lekua eta data, agurrak eta sinadura."
-    },
-    {
-     "label": "B",
-     "genre": "Dekalogoa",
-     "desc": "«Etxebizitza partekatuan bizitzeko dekalogoa». Aurkezpena edo sarrera, puntu nagusiak eta itxiera."
-    }
-   ],
-   "notes": "Gutunean: lekua eta data, agurrak, sinadura; erregistro jasoa. Dekalogoan: sarrera, puntuak (egitura koherentea), itxiera. Ideia posibleak: alokairu soziala, kooperatibak, belaunaldien arteko programak; dekalogoan: garbiketa-txandak, gastuak, isiltasun-orduak, bisitak."
+   "context": "Zure herrian gazteentzako etxebizitza-plan bat jarri dute martxan, eta lehen etxebizitza partekatuak ireki dituzte. Idatzi **150-170 hitz**.",
+   "genre": "Dekalogoa",
+   "desc": "«Etxebizitza partekatuan bizitzeko dekalogoa», bertara bizitzera doazen gazteentzat. Izenburua eta gutxienez 8 aholku behar ditu.",
+   "notes": "Derrigorrez: izenburua eta gutxienez 8 aholku. Komeni da: sarrera laburra, aholku guztiek egitura bera izatea eta amaierako gogoeta. Ideia posibleak: garbiketa-txandak, gastuak, isiltasun-orduak, bisitak, erosketak, gatazkak hitz eginez konpontzea."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -2034,9 +2896,9 @@
    ]
   },
   "a2": {
-   "context": "Ikastetxeko guraso-elkarteak bideojokoei buruzko hitzaldi bat antolatu du, eta gonbidapenean testu honen gaia eta laburpena jarriko ditu.",
+   "context": "Ikastetxeko guraso-elkarteak bideojokoei buruzko hitzaldi bat antolatu du, eta gonbidapenean testu honen laburpena jarriko du.",
    "gaia": "Bideojokoen onurak eta arriskuak, eta haiekin harreman osasuntsua izateko gakoa.",
-   "laburpena": "Bideojokoak denbora-galtzetzat hartu izan dira, baina joko askok plangintza, lankidetza eta arazoak ebazteko trebetasuna lantzen dituzte. Hala ere, batzuk jokalaria harrapatzeko diseinatuta daude, eta sari-kutxek apustuen antza dute. Arazoa jokoarekiko harremana da, loa edo ikasketak ordezkatzen dituenean. Horregatik, debekuen ordez, elkarrizketa eta adostutako mugak gomendatzen dira."
+   "laburpena": "Bideojokoak denbora-galtzetzat hartu izan dira, baina joko askok plangintza, lankidetza eta arazoak ebazteko trebetasuna lantzen dituzte. Hala ere, batzuk jokalaria harrapatzeko diseinatuta daude, eta sari-kutxek apustuen antza dute. Arazoa jokoarekiko harremana da, loa edo ikasketak ordezkatzen dituenean. Horregatik, debekuen ordez, gurasoen eta seme-alaben arteko elkarrizketa eta elkarrekin adostutako mugak gomendatzen dira."
   },
   "a3": [
    {
@@ -2185,23 +3047,114 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "definizioak",
+    "title": "Definizioak",
+    "instr": "Aurkitu testuan definizio hauei dagozkien hitzak.",
+    "items": [
+     {
+      "def": "Norbaiti zerbait txarraren errua egotzi.",
+      "accepted": [
+       "leporatu"
+      ]
+     },
+     {
+      "def": "Beste batzuekin batera, helburu bererako lan egitea.",
+      "accepted": [
+       "lankidetza"
+      ]
+     },
+     {
+      "def": "Dirua jokoan jartzea, emaitza asmatuz gero gehiago irabazteko.",
+      "accepted": [
+       "apustu"
+      ]
+     },
+     {
+      "def": "Zerbait egitea edo erabiltzea galarazten duen agindua.",
+      "accepted": [
+       "debeku"
+      ]
+     },
+     {
+      "def": "Besteengandik bereizita edo bakartuta egotearen egoera.",
+      "accepted": [
+       "isolamendu"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Bideojokoek ospe txarra izan dute aspalditik.",
+      "element": null,
+      "proposal": "Aspaldidanik, jende askok iritzi txarra du bideojokoei buruz."
+     },
+     {
+      "sentence": "Estrategia-jokoek plangintza eta erabakiak hartzeko trebetasuna sustatzen dute.",
+      "element": null,
+      "proposal": "Estrategia-jokoetan, hobeto antolatzen eta erabakitzen ikasten da."
+     },
+     {
+      "sentence": "Gakoa ez dago jokoan bertan, harekin dugun harremanean baizik.",
+      "element": null,
+      "proposal": "Jokoa bera baino garrantzitsuagoa da hura nola erabiltzen dugun."
+     },
+     {
+      "sentence": "Arazoa sortzen da jokoak loa, ikasketak edo harremanak ordezkatzen dituenean.",
+      "element": null,
+      "proposal": "Kezkatzekoa da jokatzeagatik lo egiteari, ikasteari edo jendearekin egoteari uztea."
+     },
+     {
+      "sentence": "Adituek debekuak baino gehiago elkarrizketa gomendatzen dute.",
+      "element": null,
+      "proposal": "Gaia ezagutzen dutenen ustez, hobe da hitz egitea debekatzea baino."
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Bideojokoek ospe txarra izan dute aspalditik.",
+      "element": "gaizki ikusita",
+      "proposal": "Bideojokoak gaizki ikusita egon dira aspalditik."
+     },
+     {
+      "sentence": "Estrategia-jokoek plangintza eta erabakiak hartzeko trebetasuna sustatzen dute.",
+      "element": "-i esker",
+      "proposal": "Estrategia-jokoei esker, plangintza eta erabakiak hartzeko trebetasuna garatzen dira."
+     },
+     {
+      "sentence": "Gakoa ez dago jokoan bertan, harekin dugun harremanean baizik.",
+      "element": "ezpada",
+      "proposal": "Gakoa ez dago jokoan bertan, ezpada harekin dugun harremanean."
+     },
+     {
+      "sentence": "Arazoa sortzen da jokoak loa, ikasketak edo harremanak ordezkatzen dituenean.",
+      "element": "baldin",
+      "proposal": "Jokoak loa, ikasketak edo harremanak ordezkatzen baldin baditu, arazoa sortzen da."
+     },
+     {
+      "sentence": "Adituek debekuak baino gehiago elkarrizketa gomendatzen dute.",
+      "element": "ordez",
+      "proposal": "Debekuen ordez, elkarrizketa gomendatzen dute adituek."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Zure ikastetxean bideojokoei buruzko eztabaida sortu da, eta batzuek eskola-orduetan joko hezitzaileak erabiltzea proposatu dute. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Iritzi-artikulua",
-     "desc": "ikastetxeko aldizkarirako: «Bideojokoak: debekatu ala ulertu?». Izenburua eta egilearen izen-deiturak (fikziozkoak)."
-    },
-    {
-     "label": "B",
-     "genre": "Mezu elektronikoa",
-     "desc": "ikastetxeko zuzendaritzari, bideojokoen erabilera arduratsuari buruzko tailer bat proposatuz. Hartzailea, gaia eta agurrak."
-    }
-   ],
-   "notes": "Artikuluan: izenburua + izen-deiturak. Mezuan: hartzailea, gaia, agurrak, erregistro jasoa. Ideia posibleak: gaitasunak, diseinu harrapatzaileak, sari-kutxak, familiako mugak, tailerraren egitura (nori, noiz, zer)."
+   "context": "Zure ikastetxean bideojokoei buruzko eztabaida sortu da, eta batzuek eskola-orduetan joko hezitzaileak erabiltzea proposatu dute. Idatzi **150-170 hitz**.",
+   "genre": "Mezu elektronikoa",
+   "desc": "ikastetxeko zuzendaritzari, bideojokoen erabilera arduratsuari buruzko tailer bat proposatuz. Igorlea, hartzailea, gai-lerroa, agurrak eta sinadura (fikziozkoa) behar ditu.",
+   "notes": "Derrigorrez: igorlea eta hartzailea, gai-lerroa, agurrak eta sinadura. Komeni da: idazteko arrazoia hasieran, eskaera edo hurrengo urratsa amaieran. Ideia posibleak: gaitasunak, diseinu harrapatzaileak, sari-kutxak, familiako mugak, tailerraren egitura (nori, noiz, zer)."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -2250,9 +3203,9 @@
    ]
   },
   "a2": {
-   "context": "Herriko kirol-elkarteak Emakumeen Nazioarteko Egunerako erakusketa bat prestatu du, eta sarrerako panelean testu honen gaia eta laburpena jarriko ditu.",
+   "context": "Herriko kirol-elkarteak Emakumeen Nazioarteko Egunerako erakusketa bat prestatu du, eta sarrerako panelean testu honen gaia jarriko du.",
    "gaia": "Emakumeen kirolaren aurrerapena eta oraindik dauden desberdintasunak.",
-   "laburpena": "Emakumeen kirolak inoiz baino ikusle eta hedabide-arreta gehiago du, baina urte luzez ikusezina izan da, eta horrek babesa eta profesionalizazioa galarazi ditu. Gaur, klubek, babesleek eta idolo berriek gurpil hori hausten lagundu dute. Hala ere, soldatetan, instalazioetan eta komunikabideetan desberdintasun handiak daude oraindik, baita sareetako iruzkin matxistak ere."
+   "laburpena": "Emakumeen kirolak inoiz baino ikusle eta hedabide-arreta gehiago du, baina urte luzez ikusezina izan da, eta horrek babesa eta profesionalizazioa galarazi ditu. Gaur, klubek, babesleek eta idolo berriek gurpil hori hausten lagundu dute. Hala ere, soldatetan, instalazioetan eta komunikabideetan desberdintasun handiak daude oraindik, baita sare sozialetan jasotzen diren iruzkin matxistak ere."
   },
   "a3": [
    {
@@ -2383,23 +3336,136 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "aditzak",
+    "title": "Aditza moldatu",
+    "instr": "Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.",
+    "items": [
+     {
+      "sentence": "Iaz, gure taldeak txapelketa ____.",
+      "hint": "irabazi · lehenaldia",
+      "accepted": [
+       "irabazi zuen"
+      ]
+     },
+     {
+      "sentence": "Datorren denboraldian, nire ahizpek futbolean ____.",
+      "hint": "jokatu · geroaldia",
+      "accepted": [
+       "jokatuko dute"
+      ]
+     },
+     {
+      "sentence": "Sarrera merkeagoa balitz, ikusleak harmailetara ____.",
+      "hint": "etorri · baldintza",
+      "accepted": [
+       "etorriko lirateke"
+      ]
+     },
+     {
+      "sentence": "Zuek ere partida ikustera ____.",
+      "hint": "joan · ahalera, zuek",
+      "accepted": [
+       "joan zaitezkete",
+       "joan ahal zarete"
+      ]
+     },
+     {
+      "sentence": "Garai batean, hedabideek emakumeen kirolari leku gutxi ____.",
+      "hint": "eskaini · ohiturazko lehenaldia",
+      "accepted": [
+       "eskaintzen zioten"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sinonimoak",
+    "title": "Sinonimoak",
+    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "items": [
+     {
+      "w": "senide",
+      "accepted": [
+       "ahaide",
+       "familiako",
+       "familiarteko"
+      ]
+     },
+     {
+      "w": "fidel",
+      "accepted": [
+       "leial",
+       "zintzo",
+       "tinko"
+      ]
+     },
+     {
+      "w": "albiste",
+      "accepted": [
+       "berri",
+       "notizia"
+      ]
+     },
+     {
+      "w": "nabarmen",
+      "accepted": [
+       "ageriko",
+       "nabari",
+       "bistako",
+       "argi",
+       "handi"
+      ]
+     },
+     {
+      "w": "jasan",
+      "accepted": [
+       "pairatu",
+       "sufritu",
+       "eraman"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Aldaketa ikusgarria izan da, baina oraindik bide luzea dago egiteko.",
+      "element": "arren",
+      "proposal": "Aldaketa ikusgarria izan den arren, oraindik bide luzea dago egiteko."
+     },
+     {
+      "sentence": "Emakumeek beti egin dute kirola, baina haien lorpenak ez dira ikusgai egon.",
+      "element": "hala ere",
+      "proposal": "Emakumeek beti egin dute kirola; hala ere, haien lorpenak ez dira ikusgai egon."
+     },
+     {
+      "sentence": "Babesik gabe ezin da profesionalizatu.",
+      "element": "ezinezkoa",
+      "proposal": "Babesik gabe, ezinezkoa da profesionalizatzea."
+     },
+     {
+      "sentence": "Emakumeen soldatak gizonezkoenak baino askoz txikiagoak dira.",
+      "element": "handiagoak",
+      "proposal": "Gizonezkoen soldatak emakumeenak baino askoz handiagoak dira."
+     },
+     {
+      "sentence": "Berdintasuna ez da egun batetik bestera lortuko.",
+      "element": "denbora",
+      "proposal": "Berdintasuna lortzeko denbora beharko da."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Zure herriko kiroldegian, neskentzako taldeek ordutegi okerrenak eta instalazio txarrenak dituzte. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Iritzi-artikulua",
-     "desc": "herriko aldizkarirako: «Berdintasuna, kiroldegian ere». Izenburua eta egilearen izen-deiturak (fikziozkoak)."
-    },
-    {
-     "label": "B",
-     "genre": "Mezu elektronikoa",
-     "desc": "udaleko kirol-batzordeari, egoera azaldu eta konponbideak proposatuz. Hartzailea, gaia eta agurrak."
-    }
-   ],
-   "notes": "Artikuluan: izenburua + izen-deiturak. Mezuan: hartzailea, gaia, agurrak, erregistro jasoa. Ideia posibleak: ordutegien txandaketa, instalazioen banaketa, ereduen garrantzia, nerabezaroko utzialdia."
+   "context": "Zure herriko kiroldegian, neskentzako taldeek ordutegi okerrenak eta instalazio txarrenak dituzte. Idatzi **150-170 hitz**.",
+   "genre": "Iritzi-artikulua",
+   "desc": "herriko aldizkarirako: «Berdintasuna, kiroldegian ere». Izenburua eta sinadura (fikziozkoa) behar ditu.",
+   "notes": "Derrigorrez: izenburua eta sinadura. Komeni da: tesi argia, argudioak adibideekin, kontra-argudio bat eta amaiera. Ideia posibleak: ordutegien txandaketa, instalazioen banaketa, ereduen garrantzia, nerabezaroko utzialdia."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -2546,7 +3612,7 @@
   "a2": {
    "context": "Ur-partzuergoak ikastetxeetan banatuko duen esku-orri batean testu honen gaia eta laburpena jarriko ditu.",
    "gaia": "Uraren urritasunaren zergatiak eta hura zaintzeko neurriak.",
-   "laburpena": "Euskal Herrian ere lehorteak ugaritzen ari dira: klima-aldaketaren ondorioz, euria desorekatuago egiten du eta beroak lurrunketa areagotzen du. Gainera, nekazaritzak, etxeek eta industriak asko kontsumitzen dute, eta hodi zaharretan ur asko galtzen da. Erakundeek, nekazariek eta herritarrek ura aurrezteko neurriak hartu behar dituzte, ezin baita ordezkatu."
+   "laburpena": "Euskal Herrian ere lehorteak ugaritzen ari dira: klima-aldaketaren ondorioz, euria desorekatuago egiten du eta beroak lurrunketa areagotzen du. Gainera, nekazaritzak, etxeek eta industriak asko kontsumitzen dute, eta hodi zaharretan ur asko galtzen da. Erakundeek, nekazariek eta herritarrek ura aurrezteko neurriak hartu behar dituzte, ezin baita beste ezerekin ordezkatu, eta hura gabe bizitza ezinezkoa da."
   },
   "a3": [
    {
@@ -2678,23 +3744,151 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "aditzak",
+    "title": "Aditza moldatu",
+    "instr": "Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.",
+    "items": [
+     {
+      "sentence": "Iaz, udalak hodi zaharrak ____.",
+      "hint": "aldatu · lehenaldia",
+      "accepted": [
+       "aldatu zituen"
+      ]
+     },
+     {
+      "sentence": "Datorren udan, ura ____.",
+      "hint": "aurreztu · geroaldia, guk",
+      "accepted": [
+       "aurreztuko dugu"
+      ]
+     },
+     {
+      "sentence": "Euri gehiago egingo balu, urtegiak ____.",
+      "hint": "bete · baldintza",
+      "accepted": [
+       "beteko lirateke"
+      ]
+     },
+     {
+      "sentence": "Lorategiak gauez ____.",
+      "hint": "ureztatu · ahalera, zuk",
+      "accepted": [
+       "urezta ditzakezu",
+       "ureztatu ahal dituzu"
+      ]
+     },
+     {
+      "sentence": "Garai batean, herritarrak iturrira ____ ur bila.",
+      "hint": "joan · ohiturazko lehenaldia",
+      "accepted": [
+       "joaten ziren"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "eratorpena",
+    "title": "Eratorpena",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "options": [
+     {
+      "suffix": "-keta",
+      "words": [
+       "aldaketa",
+       "lurrunketa"
+      ]
+     },
+     {
+      "suffix": "-tegi",
+      "words": [
+       "urtegi"
+      ]
+     },
+     {
+      "suffix": "-te",
+      "words": [
+       "lehorte"
+      ]
+     },
+     {
+      "suffix": "-tza",
+      "words": [
+       "nekazaritza",
+       "bizitza"
+      ]
+     },
+     {
+      "suffix": "-tzaile",
+      "words": [
+       "kontsumitzaile"
+      ]
+     },
+     {
+      "suffix": "-ari",
+      "words": [
+       "nekazari"
+      ]
+     },
+     {
+      "suffix": "-kor",
+      "words": [
+       "eraginkor"
+      ]
+     },
+     {
+      "suffix": "-keria",
+      "words": [
+       "zekenkeria"
+      ]
+     },
+     {
+      "suffix": "-bide",
+      "words": [
+       "konponbide"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Ura beti hor egongo dela pentsatzeko joera dugu.",
+      "element": null,
+      "proposal": "Urik inoiz ez zaigula faltako uste izaten dugu."
+     },
+     {
+      "sentence": "Urtegi batzuk erdi hutsik ikusteak kezka piztu du.",
+      "element": null,
+      "proposal": "Jendea arduratuta dago, zenbait urtegitan ur gutxi dagoelako."
+     },
+     {
+      "sentence": "Nekazaritzak erabiltzen du urik gehiena.",
+      "element": null,
+      "proposal": "Ura batez ere soroetan gastatzen da."
+     },
+     {
+      "sentence": "Urak ez du ordezkorik.",
+      "element": null,
+      "proposal": "Ezin dugu ura beste ezerekin ordeztu."
+     },
+     {
+      "sentence": "Ur-tanta bakoitza zaintzea ez da zekenkeria; etorkizunarekiko ardura baizik.",
+      "element": null,
+      "proposal": "Ura aurrezten duena ez da zikoitza: biharko egunean pentsatzen du."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Zure eskualdean lehorte-alerta ezarri dute. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Gutuna",
-     "desc": "udaleko ingurumen-zinegotziari, ikastetxean ura aurrezteko kanpaina bat proposatuz. Lekua eta data, agurrak eta sinadura."
-    },
-    {
-     "label": "B",
-     "genre": "Dekalogoa",
-     "desc": "«Ura etxean aurrezteko dekalogoa». Aurkezpena edo sarrera, puntu nagusiak eta itxiera."
-    }
-   ],
-   "notes": "Gutunean: lekua eta data, agurrak, sinadura; erregistro jasoa. Dekalogoan: sarrera, puntuak (egitura koherentea) eta itxiera. Ideia posibleak: dutxak, txorrotak, garbigailua beteta, euri-ura biltzea, ihesak konpontzea."
+   "context": "Zure eskualdean lehorte-alerta ezarri dute, eta ikastetxeko webguneak gaia azaldu nahi die ikasleei. Idatzi **150-170 hitz**.",
+   "genre": "Azalpen-testu zientifiko dibulgatiboa",
+   "desc": "webgunerako: azaldu nola eragiten dien klima-aldaketak euriari eta ur-erreserbei. Izenburua eta sinadura (fikziozkoa) behar ditu.",
+   "notes": "Derrigorrez: izenburua eta sinadura. Hirugarren pertsona eta tonu objektiboa: azaldu, ez iritzirik eman. Komeni da: sarrera, azalpena adibide edo konparazioekin eta laburbilduma. Ideia posibleak: euri desorekatua, ur-jasak eta lurraren xurgatze-ahalmena, lurrunketa, urtegiak, hodietako galerak."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -2840,9 +4034,9 @@
    ]
   },
   "a2": {
-   "context": "Landa-garapeneko elkarte batek herri txikiei buruzko dokumental bat aurkeztuko du, eta egitarauan testu honen gaia eta laburpena jarriko ditu.",
+   "context": "Landa-garapeneko elkarte batek herri txikiei buruzko dokumental bat aurkeztuko du, eta egitarauan testu honen laburpena jarriko du.",
    "gaia": "Herri txikien hustutzea, haren zergatiak eta biziberritzeko baldintzak.",
-   "laburpena": "Barnealdeko herri txiki asko hustu egin dira, gazteak hirira joan baitira lan, zerbitzu eta aisialdi bila. Telelanak, baserriak berreskuratzeak eta etxe merkeek biztanle berriak erakarri dituzte leku batzuetan, baina geratzeko Internet, eskola, garraioa eta osasun-arreta behar dira. Herri bat galtzean, ohiturak, toponimoak eta jakintza ere galtzen dira."
+   "laburpena": "Barnealdeko herri txiki asko hustu egin dira, gazteak hirira joan baitira lan, zerbitzu eta aisialdi bila. Telelanak, baserriak berreskuratzeak eta etxe merkeek biztanle berriak erakarri dituzte leku batzuetan, baina geratzeko Internet, eskola, garraioa eta osasun-arreta behar dira. Herri bat galtzean, aurreko belaunaldien ohiturak, toponimoak eta paisaia zaintzeko jakintza ere betiko galtzen dira."
   },
   "a3": [
    {
@@ -2980,23 +4174,126 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "eratorpena",
+    "title": "Eratorpena",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "options": [
+     {
+      "suffix": "-pen",
+      "words": [
+       "ekoizpen"
+      ]
+     },
+     {
+      "suffix": "-aldi",
+      "words": [
+       "aisialdi"
+      ]
+     },
+     {
+      "suffix": "-tza",
+      "words": [
+       "eskaintza",
+       "jakintza"
+      ]
+     },
+     {
+      "suffix": "-tura",
+      "words": [
+       "ohitura"
+      ]
+     },
+     {
+      "suffix": "-era",
+      "words": [
+       "aldaera"
+      ]
+     },
+     {
+      "suffix": "-tze",
+      "words": [
+       "hustutze"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "definizioak",
+    "title": "Definizioak",
+    "instr": "Aurkitu testuan definizio hauei dagozkien hitzak.",
+    "items": [
+     {
+      "def": "Herri edo leku batean bizi den pertsona.",
+      "accepted": [
+       "biztanle"
+      ]
+     },
+     {
+      "def": "Enpresara joan gabe, etxetik edo urrutitik egiten den lana.",
+      "accepted": [
+       "telelan"
+      ]
+     },
+     {
+      "def": "Leku baten izen berezia.",
+      "accepted": [
+       "toponimo"
+      ]
+     },
+     {
+      "def": "Leku batetik ikusten den lurraldearen itxura.",
+      "accepted": [
+       "paisaia"
+      ]
+     },
+     {
+      "def": "Baratzean jateko lantzen den landarea.",
+      "accepted": [
+       "barazki"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Eguneroko bizitza zailagoa da autorik ez dutenentzat.",
+      "element": null,
+      "proposal": "Autorik gabe, egunerokoa ez da hain erraza."
+     },
+     {
+      "sentence": "Herri txikietan, autobusak gutxitan pasatzen dira.",
+      "element": null,
+      "proposal": "Herri txikiek autobus-zerbitzu eskasa dute."
+     },
+     {
+      "sentence": "Etortzea ez da nahikoa; geratzea da erronka.",
+      "element": null,
+      "proposal": "Zailena ez da herrira iristea, bertan bizitzen jarraitzea baizik."
+     },
+     {
+      "sentence": "Herri txiki bat ixten denean, ez dira etxeak bakarrik galtzen.",
+      "element": null,
+      "proposal": "Herri txiki bat husten bada, eraikinak baino gehiago desagertzen da."
+     },
+     {
+      "sentence": "Haiek zaintzea denon kontua da.",
+      "element": null,
+      "proposal": "Guztion ardura da haiei eustea."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Zure aitona-amonen herrian autobus-zerbitzua kentzeko asmoa dago. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Gutuna",
-     "desc": "Foru Aldundiko garraio-sailari, zerbitzua mantentzeko eskatuz eta arrazoiak emanez. Lekua eta data, agurrak eta sinadura."
-    },
-    {
-     "label": "B",
-     "genre": "Dekalogoa",
-     "desc": "«Herri txiki batera bizitzera etortzen direnentzako dekalogoa». Aurkezpena edo sarrera, puntu nagusiak eta itxiera."
-    }
-   ],
-   "notes": "Gutunean: lekua eta data, agurrak, sinadura; erregistro jasoa. Dekalogoan: sarrera, puntuak, itxiera. Ideia posibleak: adinekoen mugikortasuna, ikasleak, osasun-zentroa; dekalogoan: bizilagunak ezagutu, tokiko ohiturak errespetatu, euskara erabili, herriko jardueretan parte hartu."
+   "context": "Zure aitona-amonen herrian autobus-zerbitzua kentzeko asmoa dago. Idatzi **150-170 hitz**.",
+   "genre": "Gutun formala",
+   "desc": "Foru Aldundiko garraio-sailari, zerbitzua mantentzeko eskatuz eta arrazoiak emanez. Goiburua (igorlearen datuak, data eta hartzailea), agurrak eta sinadura (fikziozkoa) behar ditu.",
+   "notes": "Derrigorrez: goiburua (igorlearen datuak, data eta hartzailea), agurrak eta sinadura. Erregistro formala, hasieratik amaierara. Ideia posibleak: adinekoen mugikortasuna, ikasleak, osasun-zentroa, ordutegi moldatuak."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -3047,9 +4344,9 @@
    ]
   },
   "a2": {
-   "context": "Gazte-bulegoak boluntario berriak bilatzeko kanpaina bat egingo du, eta esku-orrian testu honen gaia eta laburpena jarriko ditu.",
+   "context": "Gazte-bulegoak boluntario berriak bilatzeko kanpaina bat egingo du, eta esku-orrian testu honen laburpena jarriko du.",
    "gaia": "Gazteen boluntariotzaren onurak eta mugak.",
-   "laburpena": "Auzolanaren tradizioa jarraituz, gazte askok boluntario-lana egiten dute elikagai-bankuetan, adinekoekin edo ingurumen-ekimenetan. Horrek zentzua ematen dio denborari, errealitate berriak erakusten ditu eta talde-lana bezalako gaitasunak lantzen ditu. Hala ere, kritikek diote ezin duela zerbitzu publikoa ordezkatu ezta langileen lekua hartu ere. Dena den, gizarte bizi baten seinale da."
+   "laburpena": "Auzolanaren tradizioa jarraituz, gazte askok boluntario-lana egiten dute elikagai-bankuetan, adinekoekin edo ingurumen-ekimenetan. Horrek zentzua ematen dio denborari, errealitate berriak erakusten ditu eta talde-lana bezalako gaitasunak lantzen ditu. Hala ere, kritikek diote ezin duela zerbitzu publikoa ordezkatu ezta langileen lekua hartu ere. Dena den, boluntariotza gizarte bizi eta solidario baten seinale da."
   },
   "a3": [
    {
@@ -3197,23 +4494,115 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "definizioak",
+    "title": "Definizioak",
+    "instr": "Aurkitu testuan definizio hauei dagozkien hitzak.",
+    "items": [
+     {
+      "def": "Auzokoek elkarrekin eta soldatarik gabe egiten duten lana, denen onerako.",
+      "accepted": [
+       "auzolan"
+      ]
+     },
+     {
+      "def": "Lanaren truke aldizka jasotzen den dirua.",
+      "accepted": [
+       "soldata"
+      ]
+     },
+     {
+      "def": "Inguru berean edo hurbil bizi den pertsona.",
+      "accepted": [
+       "bizilagun"
+      ]
+     },
+     {
+      "def": "Zerbait txarra edo bidegabea dela jendaurrean adierazi.",
+      "accepted": [
+       "salatu",
+       "salatzen"
+      ]
+     },
+     {
+      "def": "Norbait lanerako hartu, hitzarmen bat sinatuta.",
+      "accepted": [
+       "kontratatu"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Duela urtebete hasi zen boluntario, eta harrezkero ez du hutsik egin.",
+      "element": null,
+      "proposal": "Urtebete darama boluntario-lanean, eta egun guztietan joan da."
+     },
+     {
+      "sentence": "Boluntariotza ez da berria Euskal Herrian.",
+      "element": null,
+      "proposal": "Euskal Herrian, antzinako ohitura da besteen alde musu truk lan egitea."
+     },
+     {
+      "sentence": "Bizilagunak elkartu egiten ziren, inork soldatarik kobratu gabe.",
+      "element": null,
+      "proposal": "Auzokoek elkarrekin egiten zuten lan, dirurik jaso gabe."
+     },
+     {
+      "sentence": "Boluntariotzak ezin du ordezkatu administrazioak bete beharko lukeen zerbitzua.",
+      "element": null,
+      "proposal": "Boluntarioek ez lukete egin behar administrazioari dagokion lana."
+     },
+     {
+      "sentence": "Erakunde batzuek boluntarioak erabiltzen dituzte langileak kontratatu ordez.",
+      "element": null,
+      "proposal": "Zenbait erakundek ez dute langilerik hartzen, boluntarioek egiten baitute lana."
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Duela urtebete hasi zen boluntario, eta harrezkero ez du hutsik egin.",
+      "element": "-netik",
+      "proposal": "Duela urtebete boluntario hasi zenetik, ez du hutsik egin."
+     },
+     {
+      "sentence": "Boluntariotza ez da berria Euskal Herrian.",
+      "element": "aspalditik",
+      "proposal": "Euskal Herrian aspalditik dago boluntariotza."
+     },
+     {
+      "sentence": "Bizilagunak elkartu egiten ziren, inork soldatarik kobratu gabe.",
+      "element": "ez zuen",
+      "proposal": "Bizilagunak elkartu egiten ziren, eta inork ez zuen soldatarik kobratzen."
+     },
+     {
+      "sentence": "Boluntariotzak ezin du ordezkatu administrazioak bete beharko lukeen zerbitzua.",
+      "element": "ezinezkoa",
+      "proposal": "Ezinezkoa da boluntariotzak administrazioaren zerbitzua ordezkatzea."
+     },
+     {
+      "sentence": "Erakunde batzuek boluntarioak erabiltzen dituzte langileak kontratatu ordez.",
+      "element": "beharrean",
+      "proposal": "Erakunde batzuek, langileak kontratatu beharrean, boluntarioak erabiltzen dituzte."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Zure ikastetxeak boluntario-astea antolatu nahi du, eta ikasleen iritzia jaso nahi du. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Iritzi-artikulua",
-     "desc": "ikastetxeko aldizkarirako: «Boluntariotza: elkartasuna ala zerbitzu publikoen ordezkoa?». Izenburua eta egilearen izen-deiturak (fikziozkoak)."
-    },
-    {
-     "label": "B",
-     "genre": "Mezu elektronikoa",
-     "desc": "herriko elkarte bati (elikagai-bankua, adinekoen egoitza…), boluntario gisa aritzeko eskaintza eginez. Hartzailea, gaia eta agurrak."
-    }
-   ],
-   "notes": "Artikuluan: izenburua + izen-deiturak. Mezuan: hartzailea, gaia, agurrak, erregistro jasoa. Ideia posibleak: auzolana, onurak, zerbitzu publikoen eztabaida, eskaintza zehatza (noiz, zer egin dezakezun)."
+   "context": "Boluntario-lanetan hasi zara herriko elikagai-bankuan, eta esperientzia gustatu zaizu. Idatzi **150-170 hitz**.",
+   "genre": "Mezu elektronikoa",
+   "desc": "lagun bati, esperientzia kontatuz eta zurekin etortzera animatuz. Erregistro ez-formala erabili. Igorlea, hartzailea, gai-lerroa, agurrak eta sinadura (fikziozkoa) behar ditu.",
+   "notes": "Derrigorrez: igorlea eta hartzailea, gai-lerroa, agurrak eta sinadura. Komeni da: idazteko arrazoia hasieran, eskaera edo hurrengo urratsa amaieran. Ideia posibleak: zer egiten duzun, zer ikasi duzun, noiz eta non elkartu; ahozkotasun-markak, baina hizkuntza zuzena. Kontuz: hemen erregistro formala ez litzateke egokia."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -3265,9 +4654,9 @@
    ]
   },
   "a2": {
-   "context": "Ikastetxeko jantokiko batzordeak elikadura osasungarriari buruzko kartel bat prestatu du, eta testu honen gaia eta laburpena jarriko ditu.",
+   "context": "Ikastetxeko jantokiko batzordeak elikadura osasungarriari buruzko kartel bat prestatu du, eta testu honen gaia jarriko du.",
    "gaia": "Sukaldatzen jakitearen garrantzia eta galtzen ari den ohitura berreskuratzeko beharra.",
-   "laburpena": "Lan-ordutegiek, presak eta janari prestatuek sukaldatzeko ohitura ahuldu dute, eta belaunaldien arteko jakintza galtzen ari da. Janari prestatuak erosoak dira, baina osasungaitzak. Sukaldatzen jakiteak, aldiz, osasuna, aurrezpena, autonomia eta harremanak eskaintzen ditu. Horregatik, ikastetxe batzuek tailerrak antolatzen dituzte: sukaldatzea denon oinarrizko trebetasuna da."
+   "laburpena": "Lan-ordutegiek, presak eta janari prestatuek sukaldatzeko ohitura ahuldu dute, eta belaunaldien arteko jakintza galtzen ari da. Janari prestatuak erosoak dira, baina osasungaitzak. Sukaldatzen jakiteak, aldiz, osasuna, aurrezpena, autonomia eta harremanak eskaintzen ditu. Horregatik, ikastetxe batzuek tailerrak antolatzen dituzte: sukaldatzea ez da emakumeen edo sukaldarien kontua soilik, guztiok bizitzeko behar dugun oinarrizko trebetasuna baizik."
   },
   "a3": [
    {
@@ -3390,23 +4779,137 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "aditzak",
+    "title": "Aditza moldatu",
+    "instr": "Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.",
+    "items": [
+     {
+      "sentence": "Atzo, amonak errezeta bat ____ niri.",
+      "hint": "irakatsi · lehenaldia",
+      "accepted": [
+       "irakatsi zidan"
+      ]
+     },
+     {
+      "sentence": "Igandean, guk bazkaria ____.",
+      "hint": "prestatu · geroaldia",
+      "accepted": [
+       "prestatuko dugu"
+      ]
+     },
+     {
+      "sentence": "Denbora gehiago banu, afaria egunero ____.",
+      "hint": "prestatu · baldintza, nik",
+      "accepted": [
+       "prestatuko nuke"
+      ]
+     },
+     {
+      "sentence": "Ikasleek merkatuan sasoiko produktuak ____.",
+      "hint": "aukeratu · ahalera",
+      "accepted": [
+       "aukera ditzakete",
+       "aukeratu ahal dituzte"
+      ]
+     },
+     {
+      "sentence": "Lehen, senideak mahaiaren inguruan ____.",
+      "hint": "bildu · ohiturazko lehenaldia",
+      "accepted": [
+       "biltzen ziren"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sinonimoak",
+    "title": "Sinonimoak",
+    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "items": [
+     {
+      "w": "ahuldu",
+      "accepted": [
+       "makaldu",
+       "indargabetu",
+       "moteldu",
+       "gutxitu"
+      ]
+     },
+     {
+      "w": "erosotasun",
+      "accepted": [
+       "erraztasun",
+       "komoditate"
+      ]
+     },
+     {
+      "w": "ordain",
+      "accepted": [
+       "prezio",
+       "kostu",
+       "truke"
+      ]
+     },
+     {
+      "w": "onura",
+      "accepted": [
+       "mesede",
+       "abantaila",
+       "etekin",
+       "alde on"
+      ]
+     },
+     {
+      "w": "trebetasun",
+      "accepted": [
+       "gaitasun",
+       "abilezia",
+       "abilidade",
+       "trebezia"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Erosotasun horrek ordaina du: produktu horiek gatz gehiegi izan ohi dute.",
+      "element": "izan ere",
+      "proposal": "Erosotasun horrek ordaina du; izan ere, produktu horiek gatz gehiegi izan ohi dute."
+     },
+     {
+      "sentence": "Elikadura txarra gaixotasun kroniko askoren atzean dago.",
+      "element": "eragin",
+      "proposal": "Elikadura txarrak gaixotasun kroniko asko eragiten ditu."
+     },
+     {
+      "sentence": "Sukaldatzen jakiteak, osasunaz gain, beste onura batzuk ere baditu.",
+      "element": "ez ezik",
+      "proposal": "Sukaldatzen jakitea osasunerako ez ezik, beste gauza batzuetarako ere ona da."
+     },
+     {
+      "sentence": "Sukaldatzea ez da emakumeen zeregina.",
+      "element": "dagokie",
+      "proposal": "Sukaldatzea ez dagokie emakumeei bakarrik."
+     },
+     {
+      "sentence": "Ikasgai gutxik ematen dute halako saririk.",
+      "element": "gehienek",
+      "proposal": "Ikasgai gehienek ez dute halako saririk ematen."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Zure ikastetxeak hautazko ikasgai berri bat sortu nahi du, eta sukaldaritza da aukeretako bat. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Iritzi-artikulua",
-     "desc": "ikastetxeko aldizkarirako: «Sukaldaritza, derrigorrezko ikasgaia?». Izenburua eta egilearen izen-deiturak (fikziozkoak)."
-    },
-    {
-     "label": "B",
-     "genre": "Mezu elektronikoa",
-     "desc": "ikastetxeko zuzendaritzari, sukaldaritza-tailer bat proposatuz eta antolaketa azalduz. Hartzailea, gaia eta agurrak."
-    }
-   ],
-   "notes": "Artikuluan: izenburua + izen-deiturak. Mezuan: hartzailea, gaia, agurrak, erregistro jasoa. Ideia posibleak: osasuna, autonomia, genero-rolak, tailerraren egitura (noiz, non, nork irakatsi)."
+   "context": "Herriko liburutegiak «Sukaldeko istorioak» izeneko bilduma argitaratuko du, gazteen narrazioekin. Idatzi **150-170 hitz**.",
+   "genre": "Literatur testua: narrazio laburra",
+   "desc": "bildumarako: sukalde batean gertatzen den istorio bat, plater batek gogora ekarritako oroitzapen batekin. Izenburua eta sinadura (fikziozkoa) behar ditu.",
+   "notes": "Derrigorrez: izenburua eta sinadura. Komeni da: ikuspuntu eta denbora koherenteak, deskribapena eta elkarrizketa, eta amaiera iradokitzailea. Ideia posibleak: usainak eta zaporeak, amonaren errezeta galdua, elkarrizketa mahaian, objektu bat ardatz (koilara, koadernoa)."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -3552,7 +5055,7 @@
   "a2": {
    "context": "Herriko argazkilaritza-elkarteak «Oroimena eta irudia» erakusketa antolatu du, eta katalogoaren sarreran testu honen gaia eta laburpena jarriko ditu.",
    "gaia": "Argazki digitalen ugaritasunak oroimenean dituen ondorioak.",
-   "laburpena": "Inoiz ez dugu hainbeste argazki atera, baina gutxi begiratzen ditugu. Ikerketek diote fotografiatzen duguna gutxiago gogoratzen dugula, eta artxibo digitalak erraz gal daitezke. Gainera, sareetarako argazkiek une politenak bakarrik jasotzen dituzte. Horregatik, gutxiago eta kontzienteago ateratzea, onenak inprimatzea eta uneak bizitzea gomendatzen da."
+   "laburpena": "Inoiz ez dugu hainbeste argazki atera, baina gutxi begiratzen ditugu. Ikerketek diote fotografiatzen duguna gutxiago gogoratzen dugula, eta artxibo digitalak erraz gal daitezke. Gainera, sareetarako argazkiek une politenak bakarrik jasotzen dituzte. Horregatik, gutxiago eta kontzienteago ateratzea, onenak inprimatzea eta, batez ere, uneak bete-betean bizitzea gomendatzen da, oroitzapenik baliotsuenak gure barruan baitaude."
   },
   "a3": [
    {
@@ -3687,23 +5190,137 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "aditzak",
+    "title": "Aditza moldatu",
+    "instr": "Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.",
+    "items": [
+     {
+      "sentence": "Atzo, aitonak argazki zaharrak ____ guri.",
+      "hint": "erakutsi · lehenaldia",
+      "accepted": [
+       "erakutsi zizkigun"
+      ]
+     },
+     {
+      "sentence": "Hilaren amaieran, argazkirik onenak ____.",
+      "hint": "inprimatu · geroaldia, guk",
+      "accepted": [
+       "inprimatuko ditugu"
+      ]
+     },
+     {
+      "sentence": "Mugikorra galduko banu, argazki guztiak ____.",
+      "hint": "desagertu · baldintza",
+      "accepted": [
+       "desagertuko lirateke"
+      ]
+     },
+     {
+      "sentence": "Argazki onenak album batean ____.",
+      "hint": "gorde · ahalera, zuk",
+      "accepted": [
+       "gorde ditzakezu",
+       "gorde ahal dituzu"
+      ]
+     },
+     {
+      "sentence": "Garai batean, familiek argazkiak arretaz ____.",
+      "hint": "aukeratu · ohiturazko lehenaldia",
+      "accepted": [
+       "aukeratzen zituzten"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "eratorpena",
+    "title": "Eratorpena",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "options": [
+     {
+      "suffix": "-tza",
+      "words": [
+       "ezkontza"
+      ]
+     },
+     {
+      "suffix": "-tzaile",
+      "words": [
+       "ikertzaile"
+      ]
+     },
+     {
+      "suffix": "-ari",
+      "words": [
+       "zerbitzari"
+      ]
+     },
+     {
+      "suffix": "-pen",
+      "words": [
+       "oroitzapen"
+      ]
+     },
+     {
+      "suffix": "-men",
+      "words": [
+       "oroimen"
+      ]
+     },
+     {
+      "suffix": "-tasun",
+      "words": [
+       "egunerokotasun"
+      ]
+     },
+     {
+      "suffix": "-kor",
+      "words": [
+       "hauskor"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Mugikorrak milaka irudi gordetzen ditu, eta egunero ehunka gehitzen ditugu.",
+      "element": null,
+      "proposal": "Telefonoan argazki pila bat daukagu, eta egunetik egunera kopurua handitzen da."
+     },
+     {
+      "sentence": "Artxibo digitalak dirudiena baino hauskorragoak dira.",
+      "element": null,
+      "proposal": "Fitxategi digitalak uste baino errazago galtzen dira."
+     },
+     {
+      "sentence": "Askotan besteei erakusteko ateratzen ditugu argazkiak, eta ez guk gogoratzeko.",
+      "element": null,
+      "proposal": "Sarritan, argazkiekin besteen arreta bilatzen dugu, eta ez gure oroitzapenak gordetzea."
+     },
+     {
+      "sentence": "Une politenak bakarrik gordetzen ditugu.",
+      "element": null,
+      "proposal": "Ederrak ez diren momentuak ez ditugu gordetzen."
+     },
+     {
+      "sentence": "Oroitzapen onenak ez daude hodeian; gugan daude.",
+      "element": null,
+      "proposal": "Bizipenik ederrenak gure barruan gordetzen dira, ez Interneten."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Zure ikastetxeak «Denbora-kapsula» egitasmoa abiatu du: ikasleek orain idatzitako testuak hamar urte barru irekiko dira. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Gutuna",
-     "desc": "hamar urte barruko zeure buruari, gaur gogoratu nahi zenituzkeen uneei buruz. Lekua eta data, agurrak eta sinadura."
-    },
-    {
-     "label": "B",
-     "genre": "Iritzi-artikulua",
-     "desc": "ikastetxeko aldizkarirako: «Argazkiak ala bizipenak?». Izenburua eta egilearen izen-deiturak (fikziozkoak)."
-    }
-   ],
-   "notes": "Gutunean: lekua eta data, agur hurbila (zeure buruari), amaierako agurra eta sinadura; erregistro hurbila baina zaindua. Artikuluan: izenburua + izen-deiturak. Ideia posibleak: oroimenaren eragina, artxiboen hauskortasuna, sareetako irudia, bizitzea vs. erregistratzea."
+   "context": "Zure ikastetxeak «Denbora-kapsula» egitasmoa abiatu du: ikasleen testuak hamar urte barru irekiko dira. Idatzi **150-170 hitz**.",
+   "genre": "Literatur testua: narrazio laburra",
+   "desc": "kapsularako: norbaitek argazki zahar bat aurkitu du, eta argazkiak istorio bat ezkutatzen du. Izenburua eta sinadura (fikziozkoa) behar ditu.",
+   "notes": "Derrigorrez: izenburua eta sinadura. Komeni da: ikuspuntu eta denbora koherenteak, deskribapena eta elkarrizketa, eta amaiera iradokitzailea. Ideia posibleak: argazkia nork eta non aurkitu duen, atzera-jauzia, sekretu bat, amaiera irekia."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -3850,9 +5467,9 @@
    ]
   },
   "a2": {
-   "context": "Animalia-babesleku batek adopzio-kanpaina bat egingo du, eta webgunean testu honen gaia eta laburpena argitaratuko ditu.",
+   "context": "Animalia-babesleku batek adopzio-kanpaina bat egingo du, eta webgunean testu honen laburpena argitaratuko du.",
    "gaia": "Etxeko animalia bat izateak dakarren ardura.",
-   "laburpena": "Etxeko animaliak familiako kide bihurtu dira, konpainia eta maitasuna eskaintzen baitituzte. Hala ere, asko bulkadaz hartzen dira eta gero abandonatu, batez ere udan. Animalia batek urte askotan zainketa, denbora eta dirua behar ditu, eta legeek izaki sentikortzat babesten dituzte. Horregatik, adopzioa sustatzen da, eta konpromiso luzea onartu behar da."
+   "laburpena": "Etxeko animaliak familiako kide bihurtu dira, konpainia eta maitasuna eskaintzen baitituzte. Hala ere, asko bulkadaz hartzen dira eta gero abandonatu, batez ere udan. Animalia batek urte askotan zainketa, denbora eta dirua behar ditu, eta legeek izaki sentikortzat babesten dituzte. Horregatik, adopzioa sustatzen da, eta, hartu aurretik, konpromiso luzea onartu behar da."
   },
   "a3": [
    {
@@ -3990,23 +5607,133 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "eratorpena",
+    "title": "Eratorpena",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "options": [
+     {
+      "suffix": "-tasun",
+      "words": [
+       "maitasun",
+       "gaixotasun",
+       "sentikortasun"
+      ]
+     },
+     {
+      "suffix": "-dade",
+      "words": [
+       "bakardade"
+      ]
+     },
+     {
+      "suffix": "-leku",
+      "words": [
+       "babesleku"
+      ]
+     },
+     {
+      "suffix": "-bide",
+      "words": [
+       "konponbide"
+      ]
+     },
+     {
+      "suffix": "-ari",
+      "words": [
+       "albaitari"
+      ]
+     },
+     {
+      "suffix": "-dura",
+      "words": [
+       "elikadura"
+      ]
+     },
+     {
+      "suffix": "-kunde",
+      "words": [
+       "erakunde"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "definizioak",
+    "title": "Definizioak",
+    "instr": "Aurkitu testuan definizio hauei dagozkien hitzak.",
+    "items": [
+     {
+      "def": "Animaliak sendatzen dituen medikua.",
+      "accepted": [
+       "albaitari"
+      ]
+     },
+     {
+      "def": "Gaixotasun bat saihesteko gorputzean sartzen den gaia.",
+      "accepted": [
+       "txerto"
+      ]
+     },
+     {
+      "def": "Etxerik ez duten animaliak hartzen eta zaintzen dituen tokia.",
+      "accepted": [
+       "babesleku"
+      ]
+     },
+     {
+      "def": "Norbaiti, ordainik eskatu gabe, ematen zaion gauza.",
+      "accepted": [
+       "opari"
+      ]
+     },
+     {
+      "def": "Zerbait egiteko norberak hartzen duen betebeharra.",
+      "accepted": [
+       "konpromiso"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Askorentzat, txakurra familiako kide bat gehiago da.",
+      "element": null,
+      "proposal": "Jende askok etxekotzat hartzen du txakurra."
+     },
+     {
+      "sentence": "Txakurrak ibiltzera behartzen gaitu.",
+      "element": null,
+      "proposal": "Txakurra izanda, nahitaez irten behar dugu paseatzera."
+     },
+     {
+      "sentence": "Animalia bat izatea erabaki handia da.",
+      "element": null,
+      "proposal": "Ondo pentsatu behar da animalia bat etxera ekarri aurretik."
+     },
+     {
+      "sentence": "Ustekabeko gaixotasunek diru asko eska dezakete.",
+      "element": null,
+      "proposal": "Animalia bat-batean gaixotzen bada, gastu handia izan daiteke."
+     },
+     {
+      "sentence": "Animaliei tratu txarrak ematea zigortu egiten da.",
+      "element": null,
+      "proposal": "Legeak zigorra jartzen die animaliei min egiten dietenei."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Zure herrian, udaren aurretik, animalien abandonuaren aurkako kanpaina bat egingo da. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Gutuna",
-     "desc": "alkateari, herrian animalien babesa hobetzeko neurriak proposatuz (babesleku bat, txakurrentzako parkea, informazio-kanpaina…). Lekua eta data, agurrak eta sinadura."
-    },
-    {
-     "label": "B",
-     "genre": "Dekalogoa",
-     "desc": "«Animalia bat adoptatu aurretik: dekalogoa». Aurkezpena edo sarrera, puntu nagusiak eta itxiera."
-    }
-   ],
-   "notes": "Gutunean: lekua eta data, agurrak, sinadura; erregistro jasoa. Dekalogoan: sarrera, puntuak (egitura koherentea), itxiera. Ideia posibleak: denbora, dirua, oporrak, etxebizitza, albaitaria, adopzioa erosketaren aurrean."
+   "context": "Zure herrian, udaren aurretik, animalien abandonuaren aurkako kanpaina bat egingo da. Idatzi **150-170 hitz**.",
+   "genre": "Gutun formala",
+   "desc": "alkateari, herrian animalien babesa hobetzeko neurriak proposatuz. Goiburua (igorlearen datuak, data eta hartzailea), agurrak eta sinadura (fikziozkoa) behar ditu.",
+   "notes": "Derrigorrez: goiburua (igorlearen datuak, data eta hartzailea), agurrak eta sinadura. Erregistro formala, hasieratik amaierara. Ideia posibleak: babeslekua, txakurrentzako parkea, informazio-kanpaina, adopzioa sustatzea."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -4056,7 +5783,7 @@
    ]
   },
   "a2": {
-   "context": "Ikasleen ordezkaritzak adimen artifizialaren erabilerari buruzko eztabaida bat antolatu du, eta deialdian testu honen gaia eta laburpena jarriko ditu.",
+   "context": "Ikasleen ordezkaritzak adimen artifizialaren erabilerari buruzko eztabaida bat antolatu du, eta deialdian testu honen laburpena jarriko du.",
    "gaia": "Adimen artifizialak etxeko lanetan duen eragina eta haren erabilera egokia.",
    "laburpena": "Adimen artifizialak minutu gutxitan egin ditzake etxeko lanak, eta irakasleek nekez bereizten dute nork idatzi duen. Batzuen ustez tranpa da, ikasteko prozesua saltatzen delako; besteentzat, ondo erabiliz gero, tresna baliagarria da. Horregatik, ikastetxe batzuek lanak gelan egiten dituzte edo arauak adostu dituzte. Azken batean, pentsatzen ikastea ezin da makinaren esku utzi."
   },
@@ -4214,23 +5941,114 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "definizioak",
+    "title": "Definizioak",
+    "instr": "Aurkitu testuan definizio hauei dagozkien hitzak.",
+    "items": [
+     {
+      "def": "Arauak hautsiz edo engainuz abantaila lortzeko egiten dena.",
+      "accepted": [
+       "tranpa"
+      ]
+     },
+     {
+      "def": "Lan edo prozesu baten amaieran lortzen dena.",
+      "accepted": [
+       "emaitza"
+      ]
+     },
+     {
+      "def": "Zerbaitetarako balio duena.",
+      "accepted": [
+       "baliagarri"
+      ]
+     },
+     {
+      "def": "Zenbakiekin eragiketak egiteko gailua.",
+      "accepted": [
+       "kalkulagailu"
+      ]
+     },
+     {
+      "def": "Ariketa edo arazo bati erantzuna aurkitzea.",
+      "accepted": [
+       "ebazpen"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Nahikoa da adimen artifizialeko txat bati eskatzea.",
+      "element": null,
+      "proposal": "Aski da makinari galdetzea, besterik egin gabe."
+     },
+     {
+      "sentence": "Irakasle askok ezin dute bereizi zer idatzi duen ikasleak eta zer makinak.",
+      "element": null,
+      "proposal": "Irakasle askorentzat ezinezkoa da jakitea testua ikaslearena edo makinarena den."
+     },
+     {
+      "sentence": "Etxeko lanen helburua ez da emaitza bat ematea, ikasteko prozesua baizik.",
+      "element": null,
+      "proposal": "Etxeko lanetan, azken emaitzak baino garrantzi handiagoa du bidean ikasten denak."
+     },
+     {
+      "sentence": "Makinari lana eskatzen dionak emaitza du, baina ez du ezer ikasi.",
+      "element": null,
+      "proposal": "Lana makinaren esku uzten duenak erantzuna lortzen du, baina ezer ikasi gabe."
+     },
+     {
+      "sentence": "Erantzuna «nota bat lortzeko» bada, makinak irabaziko du beti.",
+      "element": null,
+      "proposal": "Notak beste helbururik ez badugu, makina beti izango da gu baino hobea."
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Nahikoa da adimen artifizialeko txat bati eskatzea.",
+      "element": "besterik ez",
+      "proposal": "Adimen artifizialeko txat bati eskatzea besterik ez da behar."
+     },
+     {
+      "sentence": "Irakasle askok ezin dute bereizi zer idatzi duen ikasleak eta zer makinak.",
+      "element": "gai",
+      "proposal": "Irakasle asko ez dira gai ikasleak eta makinak idatzitakoa bereizteko."
+     },
+     {
+      "sentence": "Etxeko lanen helburua ez da emaitza bat ematea, ikasteko prozesua baizik.",
+      "element": "ezpada",
+      "proposal": "Etxeko lanen helburua ez da emaitza bat ematea, ezpada ikasteko prozesua."
+     },
+     {
+      "sentence": "Makinari lana eskatzen dionak emaitza du, baina ez du ezer ikasi.",
+      "element": "arren",
+      "proposal": "Makinari lana eskatzen dionak emaitza izan arren, ez du ezer ikasi."
+     },
+     {
+      "sentence": "Erantzuna «nota bat lortzeko» bada, makinak irabaziko du beti.",
+      "element": "-z gero",
+      "proposal": "Erantzuna «nota bat lortzeko» izanez gero, makinak irabaziko du beti."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Zure ikastetxeak adimen artifiziala erabiltzeko arauak idatzi nahi ditu, eta ikasleen iritzia jaso nahi du. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Iritzi-artikulua",
-     "desc": "ikastetxeko aldizkarirako: «Adimen artifiziala ikasgelan: tranpa ala tresna?». Izenburua eta egilearen izen-deiturak (fikziozkoak)."
-    },
-    {
-     "label": "B",
-     "genre": "Mezu elektronikoa",
-     "desc": "zure tutoreari, ikasgelarako erabilera-arau batzuk proposatuz. Hartzailea, gaia eta agurrak."
-    }
-   ],
-   "notes": "Artikuluan: izenburua + izen-deiturak. Mezuan: hartzailea, gaia, agurrak, erregistro jasoa. Ideia posibleak: prozesua vs. emaitza, kalkulagailuaren adibidea, gelako idazketa, gardentasuna (nola erabili den adieraztea)."
+   "context": "Zure ikastetxeak adimen artifiziala erabiltzeko arauak idatzi nahi ditu, eta ikasleen iritzia jaso nahi du. Idatzi **150-170 hitz**.",
+   "genre": "Iritzi-artikulua",
+   "desc": "ikastetxeko aldizkarirako: «Adimen artifiziala ikasgelan: tranpa ala tresna?». Izenburua eta sinadura (fikziozkoa) behar ditu.",
+   "notes": "Derrigorrez: izenburua eta sinadura. Komeni da: tesi argia, argudioak adibideekin, kontra-argudio bat eta amaiera. Ideia posibleak: prozesua vs. emaitza, kalkulagailuaren adibidea, gelako idazketa, gardentasuna (nola erabili den adieraztea)."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -4280,9 +6098,9 @@
    ]
   },
   "a2": {
-   "context": "Herriko mendi-elkarteak udako irteeren egutegia argitaratuko du, eta sarreran testu honen gaia eta laburpena jarriko ditu.",
+   "context": "Herriko mendi-elkarteak udako irteeren egutegia argitaratuko du, eta sarreran testu honen gaia jarriko du.",
    "gaia": "Mendi-ibilaldien ugaritzeak dakartzan arriskuak eta mendian arduraz jokatzeko arauak.",
-   "laburpena": "Gero eta jende gehiago doa mendira, osasunerako onuragarria baita. Hala ere, jendetzak bideak hondatzen ditu, zaborra pilatzen du eta animaliak uxatzen ditu, eta mendizale berri askok prestaketarik gabe jokatzen dute, istripuak eraginez. Horregatik, ibilaldiak prestatu, bideetatik ez irten, zaborra eraman eta beharrezkoa denean atzera egin behar da."
+   "laburpena": "Gero eta jende gehiago doa mendira, osasunerako onuragarria baita. Hala ere, jendetzak bideak hondatzen ditu, zaborra pilatzen du eta animaliak uxatzen ditu, eta mendizale berri askok prestaketarik gabe jokatzen dute, istripuak eraginez. Horregatik, ibilaldiak prestatu, bideetatik ez irten, zaborra etxera eraman eta eguraldiak okerrera egiten duenean atzera egiten jakin behar da."
   },
   "a3": [
    {
@@ -4404,23 +6222,140 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "aditzak",
+    "title": "Aditza moldatu",
+    "instr": "Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.",
+    "items": [
+     {
+      "sentence": "Joan den igandean, mendizale bat bidean ____.",
+      "hint": "galdu · lehenaldia",
+      "accepted": [
+       "galdu zen"
+      ]
+     },
+     {
+      "sentence": "Bihar, goizean goiz ____.",
+      "hint": "abiatu · geroaldia, gu",
+      "accepted": [
+       "abiatuko gara"
+      ]
+     },
+     {
+      "sentence": "Eguraldia okertuko balitz, etxera ____.",
+      "hint": "itzuli · baldintza, gu",
+      "accepted": [
+       "itzuliko ginateke"
+      ]
+     },
+     {
+      "sentence": "Zaborra etxera ____.",
+      "hint": "eraman · ahalera, zuek",
+      "accepted": [
+       "eraman dezakezue",
+       "eraman ahal duzue"
+      ]
+     },
+     {
+      "sentence": "Txikitan, aitonak mendiko istorioak ____ guri.",
+      "hint": "kontatu · ohiturazko lehenaldia",
+      "accepted": [
+       "kontatzen zizkigun"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sinonimoak",
+    "title": "Sinonimoak",
+    "instr": "Eman sinonimo bana, testuko esanahiaren arabera.",
+    "items": [
+     {
+      "w": "ugaritze",
+      "accepted": [
+       "gehikuntza",
+       "hazkunde",
+       "gehitze",
+       "ugalketa"
+      ]
+     },
+     {
+      "w": "erakarri",
+      "accepted": [
+       "ekarri",
+       "bildu",
+       "limurtu",
+       "tentatu"
+      ]
+     },
+     {
+      "w": "abiatu",
+      "accepted": [
+       "hasi",
+       "irten",
+       "atera",
+       "joan"
+      ]
+     },
+     {
+      "w": "gogorarazi",
+      "accepted": [
+       "oroitarazi",
+       "gogora ekarri",
+       "burura ekarri"
+      ]
+     },
+     {
+      "w": "zuhurtzia",
+      "accepted": [
+       "zentzu",
+       "zuhurtasun",
+       "kontu",
+       "ardura",
+       "prudentzia"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Berridatzi esaldiak parentesi arteko elementua erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Medikuek naturan ibiltzea gomendatzen dute: bihotza indartzen du.",
+      "element": "-lako",
+      "proposal": "Medikuek naturan ibiltzea gomendatzen dute, bihotza indartzen duelako."
+     },
+     {
+      "sentence": "Mendizale berri askok ez dituzte arriskuak ezagutzen.",
+      "element": "gutxik",
+      "proposal": "Mendizale berri gutxik ezagutzen dituzte arriskuak."
+     },
+     {
+      "sentence": "Zaborra etxera eraman behar da, baita fruta-azalak ere.",
+      "element": "ez ezik",
+      "proposal": "Zaborra ez ezik, fruta-azalak ere etxera eraman behar dira."
+     },
+     {
+      "sentence": "Bidezidorretatik ez da irten behar, landaredia ez zapaltzeko.",
+      "element": "bestela",
+      "proposal": "Bidezidorretatik ez da irten behar; bestela, landaredia zapalduko dugu."
+     },
+     {
+      "sentence": "Mendia denona da, eta horregatik da denon ardura.",
+      "element": "-nez",
+      "proposal": "Mendia denona denez, denon ardura da."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Zure ikastetxeak ikasturte amaierako mendi-irteera bat antolatu nahi du. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Iritzi-artikulua",
-     "desc": "eskualdeko aldizkarirako: «Mendia, sare sozialetako agertoki?». Izenburua eta egilearen izen-deiturak (fikziozkoak)."
-    },
-    {
-     "label": "B",
-     "genre": "Mezu elektronikoa",
-     "desc": "herriko mendi-elkarteari, irteera antolatzeko laguntza eskatuz eta taldearen ezaugarriak azalduz. Hartzailea, gaia eta agurrak."
-    }
-   ],
-   "notes": "Artikuluan: izenburua + izen-deiturak. Mezuan: hartzailea, gaia, agurrak, erregistro jasoa. Ideia posibleak: argazki-jendetza, ingurumen-kaltea, prestaketa, mendia ondorengoentzat; mezuan: ikasle kopurua, maila, data, segurtasuna."
+   "context": "Eskualdeko mendi-elkarteak aldizkari bat argitaratzen du, eta naturari buruzko atal bat du. Idatzi **150-170 hitz**.",
+   "genre": "Azalpen-testu zientifiko dibulgatiboa",
+   "desc": "aldizkarirako: azaldu zer eragin duen jendetzak mendiko ekosistemetan, eta zergatik. Izenburua eta sinadura (fikziozkoa) behar ditu.",
+   "notes": "Derrigorrez: izenburua eta sinadura. Hirugarren pertsona eta tonu objektiboa: azaldu, ez iritzirik eman. Komeni da: sarrera, azalpena adibide edo konparazioekin eta laburbilduma. Ideia posibleak: bideen higadura, landaredia zapaltzea, animalien habitata, zaborra, sare sozialen eragina."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -4568,7 +6503,7 @@
   "a2": {
    "context": "Herriko gaztetxeak kontzertu-ziklo bat antolatu du, eta egitarauaren sarreran testu honen gaia eta laburpena jarriko ditu.",
    "gaia": "Zuzeneko musikaren garestitzea, haren zergatiak eta eredu alternatiboak.",
-   "laburpena": "Musika grabatua ia doan dago, baina kontzertuak inoiz baino garestiagoak dira: plataformek gutxi ordaintzen dietenez, musikariek zuzenekoetatik bizi behar dute, eta enpresa handiek jaialdien merkatua menderatzen dute. Areto txikiak, talde berrien ezinbesteko agertokiak, ixten ari dira. Jaietako kontzertu doakoek eta gaztetxeek, ordea, musika komunitatean gozatzeko aukera mantentzen dute."
+   "laburpena": "Musika grabatua ia doan dago, baina kontzertuak inoiz baino garestiagoak dira: plataformek gutxi ordaintzen dietenez, musikariek zuzenekoetatik bizi behar dute, eta enpresa handiek jaialdien merkatua menderatzen dute. Areto txikiak, talde berrien ezinbesteko agertokiak, ixten ari dira. Jaietako kontzertu doakoek eta gaztetxeek, ordea, musika komunitatean gozatzeko aukera herrikoi eta merkea mantentzen dute."
   },
   "a3": [
    {
@@ -4703,23 +6638,133 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "aditzak",
+    "title": "Aditza moldatu",
+    "instr": "Osatu esaldiak, parentesi arteko aditza adierazitako moduan jarrita.",
+    "items": [
+     {
+      "sentence": "Joan den ostiralean, herriko taldeak plazan ____.",
+      "hint": "jo · lehenaldia",
+      "accepted": [
+       "jo zuen"
+      ]
+     },
+     {
+      "sentence": "Datorren urtean, jaialdira ____.",
+      "hint": "joan · geroaldia, ni",
+      "accepted": [
+       "joango naiz"
+      ]
+     },
+     {
+      "sentence": "Sarrerak merkeagoak balira, kontzertu gehiagotara ____.",
+      "hint": "joan · baldintza, gu",
+      "accepted": [
+       "joango ginateke"
+      ]
+     },
+     {
+      "sentence": "Gaztetxeek talde berriei lekua ____.",
+      "hint": "egin · ahalera",
+      "accepted": [
+       "egin diezaiekete",
+       "egin ahal diete"
+      ]
+     },
+     {
+      "sentence": "Lehen, musikariek diskoak ____ jendeari.",
+      "hint": "saldu · ohiturazko lehenaldia",
+      "accepted": [
+       "saltzen zizkioten"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "eratorpena",
+    "title": "Eratorpena",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "options": [
+     {
+      "suffix": "-ari",
+      "words": [
+       "musikari"
+      ]
+     },
+     {
+      "suffix": "-aldi",
+      "words": [
+       "entzunaldi",
+       "emanaldi",
+       "jaialdi"
+      ]
+     },
+     {
+      "suffix": "-koi",
+      "words": [
+       "herrikoi"
+      ]
+     },
+     {
+      "suffix": "-era",
+      "words": [
+       "sarrera"
+      ]
+     },
+     {
+      "suffix": "-menta",
+      "words": [
+       "salmenta"
+      ]
+     },
+     {
+      "suffix": "-te",
+      "words": [
+       "elkarte"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Inoiz ez da hain erraza izan musika entzutea.",
+      "element": null,
+      "proposal": "Musika entzutea sekula baino errazagoa da orain."
+     },
+     {
+      "sentence": "Enpresa gutxi batzuek antolatzen dituzte ekitaldi gehienak.",
+      "element": null,
+      "proposal": "Ikuskizun ia guztiak enpresa-talde txiki baten esku daude."
+     },
+     {
+      "sentence": "Haien helburua irabazia da, ez kultura.",
+      "element": null,
+      "proposal": "Dirua egitea axola zaie, eta ez kultura zabaltzea."
+     },
+     {
+      "sentence": "Herri askotan, jaietako kontzertuak doakoak dira.",
+      "element": null,
+      "proposal": "Herri askotan, ez da ezer ordaindu behar jaietan musika ikusteko."
+     },
+     {
+      "sentence": "Zuzeneko musikak ez luke luxua izan behar.",
+      "element": null,
+      "proposal": "Edonork izan beharko luke kontzertuetara joateko modua."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Zure herrian ez dago gazteentzako kontzertu-aretorik, eta bertako taldeek ez dute non jo. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Gutuna",
-     "desc": "udaleko kultura-zinegotziari, gazteentzako areto bat eskatuz eta proposamena azalduz. Lekua eta data, agurrak eta sinadura."
-    },
-    {
-     "label": "B",
-     "genre": "Iritzi-artikulua",
-     "desc": "tokiko aldizkarirako: «Kultura, luxua ala eskubidea?». Izenburua eta egilearen izen-deiturak (fikziozkoak)."
-    }
-   ],
-   "notes": "Gutunean: lekua eta data, agurrak, sinadura; erregistro jasoa. Artikuluan: izenburua + izen-deiturak. Ideia posibleak: talde berrien beharra, prezioak, herri-ereduak, aretoaren kudeaketa (nork, nola, ordutegiak, bizilagunak)."
+   "context": "Zure herrian ez dago gazteentzako kontzertu-aretorik, eta bertako taldeek ez dute non jo. Idatzi **150-170 hitz**.",
+   "genre": "Gutun formala",
+   "desc": "udaleko kultura-zinegotziari, gazteentzako areto bat eskatuz eta proposamena azalduz. Goiburua (igorlearen datuak, data eta hartzailea), agurrak eta sinadura (fikziozkoa) behar ditu.",
+   "notes": "Derrigorrez: goiburua (igorlearen datuak, data eta hartzailea), agurrak eta sinadura. Erregistro formala, hasieratik amaierara. Ideia posibleak: talde berrien beharra, prezioak, herri-ereduak, aretoaren kudeaketa (nork, nola, ordutegiak, bizilagunak)."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",
@@ -4863,9 +6908,9 @@
    ]
   },
   "a2": {
-   "context": "Ikastetxeko tutoretza-saio baterako «Pantailarik gabeko astea» erronka prestatu da, eta aurkezpen-orrian testu honen gaia eta laburpena jarriko dira.",
+   "context": "Ikastetxeko tutoretza-saio baterako «Pantailarik gabeko astea» erronka prestatu da, eta aurkezpen-orrian testu honen laburpena jarriko da.",
    "gaia": "Aspertzearen balioa etengabeko estimuluen garaian.",
-   "laburpena": "Mugikorrak hutsune guztiak betetzen dituenez, gazteak ia ez dira aspertzen. Hala ere, psikologoen ustez aspertzea burmuinaren atsedenaldi beharrezkoa da: estimulurik gabe, gogoak oroitzapenak antolatzen ditu eta ideia berriak sortzen ditu. Gainera, norberarekin egoten irakasten du. Beraz, noizean behin ezer egin gabe egotea ez da denbora galtzea."
+   "laburpena": "Mugikorrak hutsune guztiak betetzen dituenez, gazteak ia ez dira aspertzen. Hala ere, psikologoen ustez aspertzea burmuinaren atsedenaldi beharrezkoa da: estimulurik gabe, gogoak oroitzapenak antolatzen ditu eta ideia berriak sortzen ditu. Gainera, norberarekin egoten irakasten du. Beraz, noizean behin ezer egin gabe egotea ez da denbora galtzea, gaur egun landu beharreko gaitasun baliotsua baizik."
   },
   "a3": [
    {
@@ -5007,23 +7052,138 @@
       ]
      }
     ]
+   },
+   {
+    "kind": "eratorpena",
+    "title": "Eratorpena",
+    "instr": "Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.",
+    "options": [
+     {
+      "suffix": "-aro",
+      "words": [
+       "haurtzaro"
+      ]
+     },
+     {
+      "suffix": "-aldi",
+      "words": [
+       "atsedenaldi"
+      ]
+     },
+     {
+      "suffix": "-pen",
+      "words": [
+       "oroitzapen"
+      ]
+     },
+     {
+      "suffix": "-bide",
+      "words": [
+       "irtenbide"
+      ]
+     },
+     {
+      "suffix": "-tzaile",
+      "words": [
+       "sortzaile"
+      ]
+     },
+     {
+      "suffix": "-tasun",
+      "words": [
+       "isiltasun",
+       "zailtasun"
+      ]
+     },
+     {
+      "suffix": "-dade",
+      "words": [
+       "bakardade"
+      ]
+     },
+     {
+      "suffix": "-tsu",
+      "words": [
+       "baliotsu"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "definizioak",
+    "title": "Definizioak",
+    "instr": "Aurkitu testuan definizio hauei dagozkien hitzak.",
+    "items": [
+     {
+      "def": "Bata bestearen atzean txandaren zain dagoen jende-lerroa.",
+      "accepted": [
+       "ilara"
+      ]
+     },
+     {
+      "def": "Jaiotzetik nerabezarora arteko bizitza-aldia.",
+      "accepted": [
+       "haurtzaro"
+      ]
+     },
+     {
+      "def": "Gogoa eta jokabidea aztertzen dituen aditua.",
+      "accepted": [
+       "psikologo"
+      ]
+     },
+     {
+      "def": "Buruaren barruko organoa, pentsatzea ahalbidetzen duena.",
+      "accepted": [
+       "burmuin"
+      ]
+     },
+     {
+      "def": "Zaratarik edo hotsik ez dagoeneko egoera.",
+      "accepted": [
+       "isiltasun"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "berridazketak",
+    "title": "Berridazketak",
+    "instr": "Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.",
+    "items": [
+     {
+      "sentence": "Galdera arraroa dirudi, baina gazte askok ez dakite erantzuten.",
+      "element": null,
+      "proposal": "Galdera bitxia iruditu arren, gazte asko erantzunik gabe geratzen dira."
+     },
+     {
+      "sentence": "Mugikorra beti dago eskura hutsune bakoitza betetzeko.",
+      "element": null,
+      "proposal": "Libre dugun une bakoitzean telefonoa hartzen dugu, beti gertu baitaukagu."
+     },
+     {
+      "sentence": "Aspertzea ia desagertu egin da gure bizitzetatik.",
+      "element": null,
+      "proposal": "Gaur egun, ia inoiz ez gara aspertzen."
+     },
+     {
+      "sentence": "Aspertzeak gure buruarekin egoten irakasten digu.",
+      "element": null,
+      "proposal": "Ezer egiteko ez dugunean, bakarrik egoten ikasten dugu."
+     },
+     {
+      "sentence": "Ez da mugikorra betiko itzaltzea kontua.",
+      "element": null,
+      "proposal": "Inork ez du eskatzen telefonoa sekula gehiago ez erabiltzeko."
+     }
+    ]
    }
   ],
   "b1": {
-   "context": "Zure lehengusu txikiak, hamabi urte dituenak, lehen mugikorra jaso berri du. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.",
-   "options": [
-    {
-     "label": "A",
-     "genre": "Gutuna",
-     "desc": "lehengusuari, mugikorra erabiltzeko eta denbora librea bizitzeko aholkuak emanez. Lekua eta data, agurrak eta sinadura."
-    },
-    {
-     "label": "B",
-     "genre": "Dekalogoa",
-     "desc": "«Pantailarik gabeko denbora: dekalogoa». Aurkezpena edo sarrera, puntu nagusiak eta itxiera."
-    }
-   ],
-   "notes": "Gutunean: lekua eta data, agur hurbila, amaierako agurra eta sinadura; erregistro hurbila. Dekalogoan: sarrera, puntuak, itxiera. Ideia posibleak: jakinarazpenak itzali, logelan pantailarik ez, aspertzeko tarteak, kanpoko jarduerak, lagunekin aurrez aurre."
+   "context": "Zure ikastetxeak «Pantailarik gabeko astea» antolatu du. Idatzi **150-170 hitz**.",
+   "genre": "Dekalogoa",
+   "desc": "«Pantailarik gabeko denbora: dekalogoa», DBHko ikasleentzat. Izenburua eta gutxienez 8 aholku behar ditu.",
+   "notes": "Derrigorrez: izenburua eta gutxienez 8 aholku. Komeni da: sarrera laburra, aholku guztiek egitura bera izatea eta amaierako gogoeta. Ideia posibleak: jakinarazpenak itzali, logelan pantailarik ez, aspertzeko tarteak, kanpoko jarduerak, lagunekin aurrez aurre."
   },
   "b2": {
    "intro": "Egin lotura (1 puntu)",

@@ -6,9 +6,11 @@ USaPeko Euskara eta Literatura II azterketa simulatzeko web aplikazio estatikoa.
 
 - `index.html`, `styles.css`, `app.js`: interfazea (hasiera, simulazioa, emaitzak eta autoebaluazioa, gimnasioa)
 - `count.js`: GoatCounter-en script-a (ISC lizentzia), webgune beretik zerbitzatzeko kopiatuta
-- `grading.js`: zuzenketa-logika (2025–2026ko irizpide ofizialak)
+- `grading.js`: zuzenketa-logika (EHUren 2027ko azterketarako irizpideak, 2026ko urriko gidaren arabera) eta saiakera zaharren migrazioa (`migrate()`)
 - `data/ereduak.json`: ereduak, `../ereduak/*.md` fitxategietatik sortuak
+- `data/gizartea.json`, `data/literatura.json`, `data/ikasi.json`: galdera-bankuak eta Ikasi fitxak (sei testu-generoak barne)
 - `tools/build-data.py`: Markdown → JSON bihurgailua
+- `tools/build-seo.py`: `ereduak/` orri estatikoak (inprimatzekoak), `sitemap.xml` eta `robots.txt`. `picks()` eta `COMBOS` `grading.js`-koen kopiak dira: aldatzekotan, biak batera
 
 ## Ereduak aldatzeko
 
@@ -16,6 +18,7 @@ USaPeko Euskara eta Literatura II azterketa simulatzeko web aplikazio estatikoa.
 2. Sortu berriro datuak:
    ```
    python3 tools/build-data.py ../ereduak data/ereduak.json
+   python3 tools/build-seo.py
    ```
 
 ## Lokalean probatzeko

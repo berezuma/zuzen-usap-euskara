@@ -50,10 +50,10 @@ Aukeratu erantzun zuzena (bakarra).
 
 ### A.2 Gaia eta laburpena (1,5 puntu)
 
-**Testuingurua:** Landa-garapeneko elkarte batek herri txikiei buruzko dokumental bat aurkeztuko du, eta egitarauan testu honen gaia eta laburpena jarriko ditu.
+**Testuingurua:** Landa-garapeneko elkarte batek herri txikiei buruzko dokumental bat aurkeztuko du, eta egitarauan testu honen laburpena jarriko du.
 
 - **A.2.1 Gaia** (0,5 puntu): esaldi bakarrean, zure hitzekin.
-- **A.2.2 Laburpena** (1 puntu): gehienez 60 hitz.
+- **A.2.2 Laburpena** (1 puntu): 50-60 hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -77,14 +77,31 @@ e) Bizilagunek udalari garraio publikoa ____. (eskatu · orainaldia)
 
 a) hustutze · b) erakarri · c) erronka · d) aldaera · e) landa-eremu
 
+**A.3.4 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
+
+**A.3.5 Definizioak** (0,5 puntu). Aurkitu testuan definizio hauei dagozkien hitzak.
+
+a) Herri edo leku batean bizi den pertsona.
+b) Enpresara joan gabe, etxetik edo urrutitik egiten den lana.
+c) Leku baten izen berezia.
+d) Leku batetik ikusten den lurraldearen itxura.
+e) Baratzean jateko lantzen den landarea.
+
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+
+a) Eguneroko bizitza zailagoa da autorik ez dutenentzat.
+b) Herri txikietan, autobusak gutxitan pasatzen dira.
+c) Etortzea ez da nahikoa; geratzea da erronka.
+d) Herri txiki bat ixten denean, ez dira etxeak bakarrik galtzen.
+e) Haiek zaintzea denon kontua da.
+
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
-### B.1 Idazlan nagusia (4 puntu)
+### B.1 Idazlana (2 puntu)
 
-**Testuingurua:** Zure aitona-amonen herrian autobus-zerbitzua kentzeko asmoa dago. Aukeratu **bat** eta idatzi gutxienez **150 hitz**.
+**Testuingurua:** Zure aitona-amonen herrian autobus-zerbitzua kentzeko asmoa dago. Idatzi **150-170 hitz**.
 
-- **A aukera — Gutuna** Foru Aldundiko garraio-sailari, zerbitzua mantentzeko eskatuz eta arrazoiak emanez. Lekua eta data, agurrak eta sinadura.
-- **B aukera — Dekalogoa**: «Herri txiki batera bizitzera etortzen direnentzako dekalogoa». Aurkezpena edo sarrera, puntu nagusiak eta itxiera.
+- **Gutun formala** Foru Aldundiko garraio-sailari, zerbitzua mantentzeko eskatuz eta arrazoiak emanez. Goiburua (igorlearen datuak, data eta hartzailea), agurrak eta sinadura (fikziozkoa) behar ditu.
 
 ### B.2 Egin lotura (1 puntu)
 
@@ -104,7 +121,7 @@ Irakurri iragarki ironiko hau. Azaldu haren ideia nagusia eta lotu irakurgaiarek
 **A.2.1 Gaia:** Herri txikien hustutzea, haren zergatiak eta biziberritzeko baldintzak.
 
 **A.2.2 Eredu-laburpena:**
-Barnealdeko herri txiki asko hustu egin dira, gazteak hirira joan baitira lan, zerbitzu eta aisialdi bila. Telelanak, baserriak berreskuratzeak eta etxe merkeek biztanle berriak erakarri dituzte leku batzuetan, baina geratzeko Internet, eskola, garraioa eta osasun-arreta behar dira. Herri bat galtzean, ohiturak, toponimoak eta jakintza ere galtzen dira.
+Barnealdeko herri txiki asko hustu egin dira, gazteak hirira joan baitira lan, zerbitzu eta aisialdi bila. Telelanak, baserriak berreskuratzeak eta etxe merkeek biztanle berriak erakarri dituzte leku batzuetan, baina geratzeko Internet, eskola, garraioa eta osasun-arreta behar dira. Herri bat galtzean, aurreko belaunaldien ohiturak, toponimoak eta paisaia zaintzeko jakintza ere betiko galtzen dira.
 
 **A.3.1** (proposamenak)
 a) Gazteak hirira joan dira, eta gehienek ez dute atzera egin.
@@ -117,7 +134,18 @@ e) Zerbitzu horiek izan ezean, herri txikiak asteburuak pasatzeko toki polit bih
 
 **A.3.3** a) despopulatze, jendez hustea, despopulazio, biztanle-galera, populazio-galera, hustuketa · b) beregana ekarri, bildu, ekarri, lortu · c) desafio, proba, zailtasun, helburu, zeregin zail, apustu · d) aldakuntza, bariante, aldaki, hizkera, euskalki, dialekto, berezitasun · e) nekazal eremu, landa-gune, landa, nekazaritza-eremu, baserri-eremu, herri txiki
 
-**B.1** Gutunean: lekua eta data, agurrak, sinadura; erregistro jasoa. Dekalogoan: sarrera, puntuak, itxiera. Ideia posibleak: adinekoen mugikortasuna, ikasleak, osasun-zentroa; dekalogoan: bizilagunak ezagutu, tokiko ohiturak errespetatu, euskara erabili, herriko jardueretan parte hartu.
+**A.3.4** -pen (ekoizpen) · -aldi (aisialdi) · -tza (eskaintza, jakintza) · -tura (ohitura) · -era (aldaera) · -tze (hustutze)
+
+**A.3.5** a) biztanle · b) telelan · c) toponimo · d) paisaia · e) barazki
+
+**A.3.6** (proposamenak)
+a) Autorik gabe, egunerokoa ez da hain erraza.
+b) Herri txikiek autobus-zerbitzu eskasa dute.
+c) Zailena ez da herrira iristea, bertan bizitzen jarraitzea baizik.
+d) Herri txiki bat husten bada, eraikinak baino gehiago desagertzen da.
+e) Guztion ardura da haiei eustea.
+
+**B.1** Derrigorrez: goiburua (igorlearen datuak, data eta hartzailea), agurrak eta sinadura. Erregistro formala, hasieratik amaierara. Ideia posibleak: adinekoen mugikortasuna, ikasleak, osasun-zentroa, ordutegi moldatuak.
 
 **B.2 Eredu-erantzuna:**
 Iragarki ironikoak salatzen du herri txikiak abandonatuta geratzen ari direla, inork ez baitu haien balioa ikusten. Irakurgaiak ere hustutzearen ondorioak azaltzen ditu: herri bat ixten denean, etxeekin batera istorioak, ohiturak eta jakintza galtzen dira. Biek gogorarazten digute zer galtzen dugun.
