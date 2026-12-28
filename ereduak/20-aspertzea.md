@@ -85,9 +85,9 @@ a) Bata bestearen atzean txandaren zain dagoen jende-lerroa.
 b) Jaiotzetik nerabezarora arteko bizitza-aldia.
 c) Gogoa eta jokabidea aztertzen dituen aditua.
 d) Buruaren barruko organoa, pentsatzea ahalbidetzen duena.
-e) Zaratarik edo hotsik ez dagoeneko egoera.
+e) Zaratarik edo hotsik ez dagoen egoera.
 
-**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 
 a) Galdera arraroa dirudi, baina gazte askok ez dakite erantzuten.
 b) Mugikorra beti dago eskura hutsune bakoitza betetzeko.

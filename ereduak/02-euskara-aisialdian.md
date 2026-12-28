@@ -111,16 +111,16 @@ c) Biek euskara jakin arren, zaila da harekin euskarara aldatzea.
 d) Sare sozialetako algoritmoek ez diote lehentasunik ematen euskarazko edukiari.
 e) Gazteek euskara beren bizitzako une onenekin lotuz gero, bizirik egongo da.
 
-**A.3.3** -tasun (deserosotasun) · -keta (aldaketa) · -tza (eskaintza) · -aldi (aisialdi) · -tzaile (jarraitzaile) · -men (ekimen) · -tura (ohitura)
+**A.3.3** -tasun (deserosotasun) · -keta (aldaketa) · -tza (eskaintza) · -aldi (aisialdi) · -tzaile (jarraitzaile) · -men (ekimen) · -tura (ohitura) · -kuntza (hizkuntza)
 
 **A.3.4** a) antolatu zuten · b) joango gara · c) ikusiko lukete · d) egin dezakezu / egin ahal duzu · e) kontatzen zizkiguten
 
-**A.3.5** a) sarri, askotan, usu · b) izugarrizko, ikaragarrizko, sekulako, itzelezko, aparteko · c) sendotu, ezarri, egonkortu, errotu · d) iniziatiba, egitasmo, proiektu, jarduera · e) asko, franko, hamaika, pila
+**A.3.5** a) sarri, askotan, usu · b) izugarrizko, ikaragarrizko, sekulako, itzelezko, itzel, aparteko, oso handi, guztiz handi · c) sendotu, ezarri, egonkortu, errotu · d) iniziatiba, egitasmo, proiektu, jarduera · e) asko, franko, anitz, hamaika, pila
 
 **A.3.6** (proposamenak)
 a) Ohitura oso garrantzitsua da.
 b) Harremanaren hizkuntza finkatu egiten denez, aldaketak deserosotasuna sortzen du.
-c) Gazteek kontsumitzen dituzten bideo gutxi daude euskaraz.
+c) Gazteek kontsumitzen dituzten bideoetatik gutxi daude euskaraz.
 d) Euskaraz aritzen diren youtuberren kopurua hazten ari da; gainera, jarraitzaile gazte ugari dituzte.
 e) Ekimen horien helburua ez da inor behartzea, ezpada euskaraz ondo pasatzeko aukerak sortzea.
 

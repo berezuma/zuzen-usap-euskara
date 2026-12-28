@@ -113,11 +113,11 @@ c) Bizi ahal izateko, kirolari askok beste lan bat izan behar dute.
 d) Lehen, futbolari izan nahi zuen neskak ez zuen eredurik.
 e) Neskek kirola egiten jarraituz gero, etorkizuneko txapeldunak ez dira salbuespena izango.
 
-**A.3.3** -tasun (ikusgaitasun, desberdintasun, berdintasun) · -keta (txapelketa, aldaketa) · -lari (txirrindulari, pilotari) · -ari (futbolari) · -le (babesle, ikusle) · -pen (lorpen) · -garri (ikusgarri) · -dun (txapeldun)
+**A.3.3** -tasun (ikusgaitasun, desberdintasun, berdintasun) · -keta (txapelketa, aldaketa) · -lari (txirrindulari) · -ari (futbolari, pilotari, kirolari, txirrindulari) · -le (babesle, ikusle) · -pen (lorpen) · -garri (ikusgarri) · -dun (txapeldun) · -aro (nerabezaro) · -bide (hedabide, komunikabide)
 
 **A.3.4** a) irabazi zuen · b) jokatuko dute · c) etorriko lirateke · d) joan zaitezkete / joan ahal zarete · e) eskaintzen zioten
 
-**A.3.5** a) ahaide, familiako, familiarteko · b) leial, zintzo, tinko · c) berri, notizia · d) ageriko, nabari, bistako, argi, handi · e) pairatu, sufritu, eraman
+**A.3.5** a) ahaide, familiako, familiarteko · b) leial, zintzo, tinko · c) berri, notizia · d) ageriko, nabari, bistako, argi · e) pairatu, nozitu, sufritu, eraman
 
 **A.3.6** (proposamenak)
 a) Aldaketa ikusgarria izan den arren, oraindik bide luzea dago egiteko.

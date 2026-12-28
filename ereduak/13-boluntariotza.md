@@ -58,7 +58,7 @@ c) Inguru berean edo hurbil bizi den pertsona.
 d) Zerbait txarra edo bidegabea dela jendaurrean adierazi.
 e) Norbait lanerako hartu, hitzarmen bat sinatuta.
 
-**A.3.5 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+**A.3.5 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 
 a) Duela urtebete hasi zen boluntario, eta harrezkero ez du hutsik egin.
 b) Boluntariotza ez da berria Euskal Herrian.
@@ -116,7 +116,7 @@ Auzolanaren tradizioa jarraituz, gazte askok boluntario-lana egiten dute elikaga
 **A.3.4** a) auzolan · b) soldata · c) bizilagun · d) salatu, salatzen · e) kontratatu
 
 **A.3.5** (proposamenak)
-a) Urtebete darama boluntario-lanean, eta egun guztietan joan da.
+a) Urtebete darama boluntario-lanean, eta ordutik ez du behin ere kale egin.
 b) Euskal Herrian, antzinako ohitura da besteen alde musu truk lan egitea.
 c) Auzokoek elkarrekin egiten zuten lan, dirurik jaso gabe.
 d) Boluntarioek ez lukete egin behar administrazioari dagokion lana.
@@ -126,7 +126,7 @@ e) Zenbait erakundek ez dute langilerik hartzen, boluntarioek egiten baitute lan
 a) Duela urtebete boluntario hasi zenetik, ez du hutsik egin.
 b) Euskal Herrian aspalditik dago boluntariotza.
 c) Bizilagunak elkartu egiten ziren, eta inork ez zuen soldatarik kobratzen.
-d) Ezinezkoa da boluntariotzak administrazioaren zerbitzua ordezkatzea.
+d) Ezinezkoa da boluntariotzak administrazioak bete beharko lukeen zerbitzua ordezkatzea.
 e) Erakunde batzuek, langileak kontratatu beharrean, boluntarioak erabiltzen dituzte.
 
 **B.1** Derrigorrez: igorlea eta hartzailea, gai-lerroa, agurrak eta sinadura. Komeni da: idazteko arrazoia hasieran, eskaera edo hurrengo urratsa amaieran. Ideia posibleak: zer egiten duzun, zer ikasi duzun, noiz eta non elkartu; ahozkotasun-markak, baina hizkuntza zuzena. Kontuz: hemen erregistro formala ez litzateke egokia.

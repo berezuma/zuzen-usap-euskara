@@ -58,7 +58,7 @@ c) Zerbaitetarako balio duena.
 d) Zenbakiekin eragiketak egiteko gailua.
 e) Ariketa edo arazo bati erantzuna aurkitzea.
 
-**A.3.5 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+**A.3.5 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 
 a) Nahikoa da adimen artifizialeko txat bati eskatzea.
 b) Irakasle askok ezin dute bereizi zer idatzi duen ikasleak eta zer makinak.
@@ -118,7 +118,7 @@ a) Aski da makinari galdetzea, besterik egin gabe.
 b) Irakasle askorentzat ezinezkoa da jakitea testua ikaslearena edo makinarena den.
 c) Etxeko lanetan, azken emaitzak baino garrantzi handiagoa du bidean ikasten denak.
 d) Lana makinaren esku uzten duenak erantzuna lortzen du, baina ezer ikasi gabe.
-e) Notak beste helbururik ez badugu, makina beti izango da gu baino hobea.
+e) Notaz beste helbururik ez badugu, makina beti izango da gu baino hobea.
 
 **A.3.6** (proposamenak)
 a) Adimen artifizialeko txat bati eskatzea besterik ez da behar.

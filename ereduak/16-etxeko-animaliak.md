@@ -85,9 +85,9 @@ a) Animaliak sendatzen dituen medikua.
 b) Gaixotasun bat saihesteko gorputzean sartzen den gaia.
 c) Etxerik ez duten animaliak hartzen eta zaintzen dituen tokia.
 d) Norbaiti, ordainik eskatu gabe, ematen zaion gauza.
-e) Zerbait egiteko norberak hartzen duen betebeharra.
+e) Norbaitekin edo zerbaitekin, hitza emanda, hartzen den betebeharra.
 
-**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 
 a) Askorentzat, txakurra familiako kide bat gehiago da.
 b) Txakurrak ibiltzera behartzen gaitu.
@@ -147,7 +147,7 @@ e) Erakunde askoren ustez, hobe da animalia bat adoptatzea erostea baino.
 
 **A.3.3** a) gutxitu, leundu, murriztu, apaldu, eztitu, txikitu · b) argi eta garbi, asko, ikaragarri, izugarri, dezente, nabariki · c) inpultso, gogo-une, kapritxo, apeta, bat-bateko gogo, une bateko gogo · d) ezusteko, bat-bateko, ustegabeko, aurreikusi gabeko, espero gabeko · e) bultzatu, indartu, gomendatu, akuilatu, zabaldu, defendatu
 
-**A.3.4** -tasun (maitasun, gaixotasun, sentikortasun) · -dade (bakardade) · -leku (babesleku) · -bide (konponbide) · -ari (albaitari) · -dura (elikadura) · -kunde (erakunde)
+**A.3.4** -tasun (maitasun, gaixotasun, sentikortasun) · -dade (bakardade) · -leku (babesleku) · -bide (konponbide) · -ari (janari) · -dura (elikadura) · -kunde (erakunde)
 
 **A.3.5** a) albaitari · b) txerto · c) babesleku · d) opari · e) konpromiso
 

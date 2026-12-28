@@ -87,7 +87,7 @@ c) Iraganeko gertaera bati buruz gogoan gordetzen dena.
 d) Bakarrik dagoenaren edo sentitzen denaren egoera.
 e) Helburu baterako antolatutako lan-plana.
 
-**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 
 a) Haurrek, nahi gabe, ipuinak eta kantak jasotzen zituzten.
 b) Belaunaldiak gero eta urrunago bizi dira.
@@ -131,7 +131,7 @@ e) Agian ez da beharrezkoa etxe berean bizitzea.
 
 **A.3.3** a) aurrejuzku, aurrejuzgu, estereotipo, topiko · b) arduragabe, ezaxola, ezaxolati, interesgabe, indiferente · c) antzinakotu, modaz pasatu, zahartu, atzeratu, garaiz kanpo geratu · d) sendotu, indartu, hertsitu, hurbildu, sakondu, trinkotu · e) ordainean, truke gisa, horren truke, horren ordainean, ordain gisa
 
-**A.3.4** -tzaile (parte-hartzaile) · -pen (oroitzapen) · -tegi (lantegi) · -dade (bakardade) · -tura (ohitura) · -aldi (belaunaldi)
+**A.3.4** -tzaile (parte-hartzaile, hartzaile) · -pen (oroitzapen) · -tegi (lantegi) · -dade (bakardade) · -tura (ohitura) · -aldi (belaunaldi) · -bide (lanbide)
 
 **A.3.5** a) biloba · b) baserri · c) oroitzapen · d) bakardade · e) egitasmo
 

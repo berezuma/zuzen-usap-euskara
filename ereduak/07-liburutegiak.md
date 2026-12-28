@@ -87,7 +87,7 @@ e) Txikitan, ipuin-kontaketetara ____. (joan · ohiturazko lehenaldia, ni)
 
 **A.3.5 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
 
-**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 
 a) Herri txiki askotan, liburutegia da ezer erosi gabe egon daitekeen toki bakarra.
 b) Azken urteotan, liburutegiak herriko plaza bihurtu dira.
@@ -134,7 +134,7 @@ e) Hura zaintzea liburuak zaintzea da, baita elkarbizitza zaintzea ere.
 
 **A.3.4** a) gomendatu zidan · b) itxiko du · c) geldituko lirateke · d) sar zaitezkete / sartu ahal zarete · e) joaten nintzen
 
-**A.3.5** -tegi (liburutegi) · -tasun (isiltasun) · -gailu (inprimagailu) · -zain (liburuzain) · -keta (murrizketa, irakurketa) · -garri (fidagarri) · -tza (elkarbizitza, jakintza)
+**A.3.5** -tegi (liburutegi) · -tasun (isiltasun) · -gailu (inprimagailu) · -zain (liburuzain) · -keta (murrizketa, irakurketa, kontaketa) · -garri (fidagarri) · -tza (elkarbizitza, jakintza) · -kizun (eginkizun) · -kin (etorkin) · -era (jarduera) · -kuntza (hizkuntza) · -gile (langile)
 
 **A.3.6** (proposamenak)
 a) Herri txiki askotan, beste inon ezin da egon dirurik gastatu gabe; liburutegian, bai.

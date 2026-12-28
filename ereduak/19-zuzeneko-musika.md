@@ -87,7 +87,7 @@ e) Lehen, musikariek diskoak ____ jendeari. (saldu · ohiturazko lehenaldia)
 
 **A.3.5 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
 
-**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 
 a) Inoiz ez da hain erraza izan musika entzutea.
 b) Enpresa gutxi batzuek antolatzen dituzte ekitaldi gehienak.
@@ -149,13 +149,13 @@ e) Eredu horiek ez baleude, euskal musika-eszena askoz pobreagoa izango litzatek
 
 **A.3.4** a) jo zuen · b) joango naiz · c) joango ginateke · d) egin diezaiekete / egin ahal diete · e) saltzen zizkioten
 
-**A.3.5** -ari (musikari) · -aldi (entzunaldi, emanaldi, jaialdi) · -koi (herrikoi) · -era (sarrera) · -menta (salmenta) · -te (elkarte)
+**A.3.5** -ari (musikari) · -aldi (entzunaldi, emanaldi, jaialdi, ekitaldi) · -koi (herrikoi) · -era (sarrera) · -menta (salmenta) · -te (elkarte) · -keta (aldaketa)
 
 **A.3.6** (proposamenak)
 a) Musika entzutea sekula baino errazagoa da orain.
-b) Ikuskizun ia guztiak enpresa-talde txiki baten esku daude.
+b) Ikuskizunik gehienak enpresa bakan batzuen esku daude.
 c) Dirua egitea axola zaie, eta ez kultura zabaltzea.
-d) Herri askotan, ez da ezer ordaindu behar jaietan musika ikusteko.
+d) Herri askotan, ez da ezer ordaindu behar jaietan musika entzuteko.
 e) Edonork izan beharko luke kontzertuetara joateko modua.
 
 **B.1** Derrigorrez: goiburua (igorlearen datuak, data eta hartzailea), agurrak eta sinadura. Erregistro formala, hasieratik amaierara. Ideia posibleak: talde berrien beharra, prezioak, herri-ereduak, aretoaren kudeaketa (nork, nola, ordutegiak, bizilagunak).

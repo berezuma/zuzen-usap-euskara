@@ -87,7 +87,7 @@ e) Garai batean, familiek argazkiak arretaz ____. (aukeratu · ohiturazko lehena
 
 **A.3.5 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
 
-**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 
 a) Mugikorrak milaka irudi gordetzen ditu, eta egunero ehunka gehitzen ditugu.
 b) Artxibo digitalak dirudiena baino hauskorragoak dira.

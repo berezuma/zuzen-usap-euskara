@@ -87,7 +87,7 @@ c) Bazkideek elkarrekin eta denen onerako kudeatzen duten elkartea edo enpresa.
 d) Produktuen eta zerbitzuen salerosketen multzoa.
 e) Erakunde batek zerbait ordaintzen laguntzeko ematen duen dirua.
 
-**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 
 a) Gure inguruan, batez besteko adina hogeita hamarretik gertu dago.
 b) Arrazoi nagusia ekonomikoa da.
@@ -147,12 +147,12 @@ e) Gazte batek etxe bat izatea ez da luxutzat hartu behar.
 
 **A.3.3** a) behin-behineko, aldakor, prekario, ziurgabe, iragankor, segurtasunik gabeko, egonkortasunik gabeko · b) jan, xahutu, eraman, hartu, kendu · c) aurreztutako dirua, gordailu, gordetako dirua, diru-gordailu · d) sortu, irudikatu, aurkitu, topatu, diseinatu, eratu · e) mugatu, eragin, determinatu, markatu, eragina izan, zehaztu, erabaki
 
-**A.3.4** -kor (ezegonkor) · -tza (laguntza) · -aro (helduaro) · -kizun (etorkizun) · -kunde (erakunde) · -bide (irtenbide, eskubide) · -zio (frustrazio)
+**A.3.4** -kor (ezegonkor) · -tza (laguntza, bizitza, etxebizitza) · -aro (helduaro) · -kizun (etorkizun) · -kunde (erakunde) · -bide (irtenbide, eskubide) · -zio (frustrazio) · -kada (hamarkada)
 
 **A.3.5** a) alokairu · b) soldata · c) kooperatiba · d) merkatu · e) diru-laguntza
 
 **A.3.6** (proposamenak)
-a) Hemen, gazteek ia hogeita hamar urterekin alde egiten dute etxetik, batez beste.
+a) Hemen, gazteek hogeita hamar urte inguru dituztela alde egiten dute etxetik, batez beste.
 b) Batez ere, diru-kontuengatik gertatzen da hori.
 c) Lanean hastean, kontratuak ez dira seguruak izaten, eta gutxi irabazten da.
 d) Beren kabuz bizi ezin direnez, gazteak etsita sentitzen dira.

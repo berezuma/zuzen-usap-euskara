@@ -32,7 +32,7 @@ d) Zer neurri proposatzen dira egoera hobetzeko?
 **Testuingurua:** Ikastetxeko osasun-astean, gurasoei buletin bat bidaliko zaie, eta testu honen laburpena jasoko du.
 
 - **A.2.1 Gaia** (0,5 puntu): adierazi testuaren gaia esaldi bakarrean, zure hitzak erabiliz.
-- **A.2.2 Laburpena** (1 puntu): idatzi testuaren laburpena, 50-60 hitzetan. Ez kopiatu testuko esaldiak eta ez erabili «egileak dioenez» erako egiturarik.
+- **A.2.2 Laburpena** (1 puntu): idatzi testuaren laburpena, 50-60 hitzetan. Ez kopiatu testuko esaldiak hitzez hitz.
 
 ### A.3 Hizkuntzari buruzko galderak (1,5 puntu)
 
@@ -60,7 +60,7 @@ c) Gertatutakoa edo ikasitakoa gogoan gordetzeko gaitasuna.
 d) Hurrengo eguna, beste baten ondorengoa.
 e) Aditu batek zerbait hobetzeko ematen duen aholkua.
 
-**A.3.5 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+**A.3.5 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 
 a) Gazteek ez dute logurarik sentitzen gauerdia igaro arte.
 b) Pantailek egoera okertu egiten dute.

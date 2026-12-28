@@ -85,9 +85,9 @@ a) Herri edo leku batean bizi den pertsona.
 b) Enpresara joan gabe, etxetik edo urrutitik egiten den lana.
 c) Leku baten izen berezia.
 d) Leku batetik ikusten den lurraldearen itxura.
-e) Baratzean jateko lantzen den landarea.
+e) Jateko, baratzean lantzen den landarea.
 
-**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 
 a) Eguneroko bizitza zailagoa da autorik ez dutenentzat.
 b) Herri txikietan, autobusak gutxitan pasatzen dira.
@@ -134,7 +134,7 @@ e) Zerbitzu horiek izan ezean, herri txikiak asteburuak pasatzeko toki polit bih
 
 **A.3.3** a) despopulatze, jendez hustea, despopulazio, biztanle-galera, populazio-galera, hustuketa · b) beregana ekarri, bildu, ekarri, lortu · c) desafio, proba, zailtasun, helburu, zeregin zail, apustu · d) aldakuntza, bariante, aldaki, hizkera, euskalki, dialekto, berezitasun · e) nekazal eremu, landa-gune, landa, nekazaritza-eremu, baserri-eremu, herri txiki
 
-**A.3.4** -pen (ekoizpen) · -aldi (aisialdi) · -tza (eskaintza, jakintza) · -tura (ohitura) · -era (aldaera) · -tze (hustutze)
+**A.3.4** -pen (ekoizpen) · -aldi (aisialdi) · -tza (eskaintza, jakintza, bizitza, etxebizitza) · -tura (ohitura) · -era (aldaera, joera) · -tze (hustutze)
 
 **A.3.5** a) biztanle · b) telelan · c) toponimo · d) paisaia · e) barazki
 

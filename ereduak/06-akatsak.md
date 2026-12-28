@@ -110,11 +110,11 @@ c) Aurkikuntza handi batera iritsi baino lehen, asmatzaile askok behin eta berri
 d) Saiatu ezean, saskibaloi-jokalari batek ez du inoiz jaurtiketarik sartuko.
 e) Ikasteko modurik eraginkorrena akatsa aztertu, ulertu eta zuzentzea da.
 
-**A.3.3** -tasun (isiltasun) · -tzaile (asmatzaile) · -kuntza (aurkikuntza) · -keta (jaurtiketa) · -keria (arduragabekeria) · -lari (jokalari, zientzialari) · -ari (musikari) · -kor (eraginkor) · -tsu (ospetsu)
+**A.3.3** -tasun (isiltasun) · -tzaile (asmatzaile) · -kuntza (aurkikuntza, hezkuntza) · -keta (jaurtiketa) · -keria (arduragabekeria) · -lari (jokalari, zientzialari) · -ari (musikari) · -kor (eraginkor) · -tsu (ospetsu) · -bide (eskubide)
 
 **A.3.4** a) altxatu zuen · b) azalduko dizkigu · c) saiatuko ginateke · d) ikas dezakegu / ikasi ahal dugu · e) kentzen zizkidaten
 
-**A.3.5** a) izu, ikara · b) huts egite, hutsegite, frakaso · c) amaiera, azken, akabera · d) famatu, ezagun, entzutetsu, izen handiko · e) efikaz, emankor, egoki, baliagarri
+**A.3.5** a) izu, ikara · b) huts egite, hutsegite · c) amaiera, azken, akabera · d) famatu, ezagun, entzutetsu, izen handiko · e) efikaz, efiziente, emankor
 
 **A.3.6** (proposamenak)
 a) Akatsa lotsarekin lotzen dugu; horregatik, isildu egiten gara.

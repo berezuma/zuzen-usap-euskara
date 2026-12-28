@@ -87,7 +87,7 @@ e) Lehen, amonak jantziak ____ niri. (egin · ohiturazko lehenaldia)
 
 **A.3.5 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
 
-**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 
 a) Kamiseta baten prezioak ez du jasotzen haren benetako kostua.
 b) Tindagaiek ibaiak kutsatzen dituzte herrialde askotan.
@@ -150,7 +150,7 @@ e) Gero eta gazte gehiagok egiten dute; gainera, modan egoteko modu bat bihurtu 
 
 **A.3.4** a) antolatu zuten · b) ikasiko dut · c) erosiko genuke · d) konpon ditzakezu / konpondu ahal dituzu · e) egiten zizkidan
 
-**A.3.5** -tzaile (kutsatzaile, kontsumitzaile) · -tasun (ahultasun, segurtasun) · -keta (erosketa) · -gailu (garbigailu) · -tegi (lantegi) · -kor (iraunkor) · -gai (tindagai) · -le (erosle, langile)
+**A.3.5** -tzaile (kutsatzaile, kontsumitzaile) · -tasun (ahultasun, segurtasun) · -keta (erosketa) · -gailu (garbigailu) · -tegi (lantegi) · -kor (iraunkor) · -gai (tindagai) · -le (erosle) · -gile (langile) · -mendi (hondamendi)
 
 **A.3.6** (proposamenak)
 a) Kamiseta batek, egiaz, ordaintzen duguna baino kostu handiagoa du.

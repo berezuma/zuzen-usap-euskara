@@ -87,7 +87,7 @@ e) Garai batean, herritarrak iturrira ____ ur bila. (joan · ohiturazko lehenald
 
 **A.3.5 Eratorpena** (0,5 puntu). Aurkitu testuan eratorpen-atzizki desberdinak dituzten bost hitz, eta adierazi atzizkia.
 
-**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+**A.3.6 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 
 a) Ura beti hor egongo dela pentsatzeko joera dugu.
 b) Urtegi batzuk erdi hutsik ikusteak kezka piztu du.
@@ -152,7 +152,7 @@ e) Ezinezkoa da urik gabe bizitzea.
 
 **A.3.4** a) aldatu zituen · b) aurreztuko dugu · c) beteko lirateke · d) urezta ditzakezu / ureztatu ahal dituzu · e) joaten ziren
 
-**A.3.5** -keta (aldaketa, lurrunketa) · -tegi (urtegi) · -te (lehorte) · -tza (nekazaritza, bizitza) · -tzaile (kontsumitzaile) · -ari (nekazari) · -kor (eraginkor) · -keria (zekenkeria) · -bide (konponbide)
+**A.3.5** -keta (aldaketa, lurrunketa) · -tegi (urtegi) · -te (lehorte) · -tza (nekazaritza, bizitza) · -tzaile (kontsumitzaile) · -ari (nekazari) · -kor (eraginkor) · -keria (zekenkeria) · -bide (konponbide) · -kizun (etorkizun) · -kunde (erakunde)
 
 **A.3.6** (proposamenak)
 a) Urik inoiz ez zaigula faltako uste izaten dugu.

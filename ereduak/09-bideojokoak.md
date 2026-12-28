@@ -58,7 +58,7 @@ c) Dirua jokoan jartzea, emaitza asmatuz gero gehiago irabazteko.
 d) Zerbait egitea edo erabiltzea galarazten duen agindua.
 e) Besteengandik bereizita edo bakartuta egotearen egoera.
 
-**A.3.5 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+**A.3.5 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 
 a) Bideojokoek ospe txarra izan dute aspalditik.
 b) Estrategia-jokoek plangintza eta erabakiak hartzeko trebetasuna sustatzen dute.
@@ -72,7 +72,7 @@ a) Bideojokoek ospe txarra izan dute aspalditik. (gaizki ikusita)
 b) Estrategia-jokoek plangintza eta erabakiak hartzeko trebetasuna sustatzen dute. (-i esker)
 c) Gakoa ez dago jokoan bertan, harekin dugun harremanean baizik. (ezpada)
 d) Arazoa sortzen da jokoak loa, ikasketak edo harremanak ordezkatzen dituenean. (baldin)
-e) Adituek debekuak baino gehiago elkarrizketa gomendatzen dute. (ordez)
+e) Adituek debekuak baino gehiago elkarrizketa gomendatzen dute. (nahiago)
 
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
 
@@ -124,7 +124,7 @@ a) Bideojokoak gaizki ikusita egon dira aspalditik.
 b) Estrategia-jokoei esker, plangintza eta erabakiak hartzeko trebetasuna garatzen dira.
 c) Gakoa ez dago jokoan bertan, ezpada harekin dugun harremanean.
 d) Jokoak loa, ikasketak edo harremanak ordezkatzen baldin baditu, arazoa sortzen da.
-e) Debekuen ordez, elkarrizketa gomendatzen dute adituek.
+e) Adituek nahiago dute elkarrizketa debekuak baino.
 
 **B.1** Derrigorrez: igorlea eta hartzailea, gai-lerroa, agurrak eta sinadura. Komeni da: idazteko arrazoia hasieran, eskaera edo hurrengo urratsa amaieran. Ideia posibleak: gaitasunak, diseinu harrapatzaileak, sari-kutxak, familiako mugak, tailerraren egitura (nori, noiz, zer).
 

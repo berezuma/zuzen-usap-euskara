@@ -114,11 +114,11 @@ c) Oinetako egokiak jantzi gabe abiatzen dira.
 d) Ezbeharren arrazoia ez da mendiaren zailtasuna, prestaketa falta baizik.
 e) Eguraldia okertuz gero, atzera egitea ez da porrota.
 
-**A.3.3** -tasun (mendizaletasun, zailtasun, edertasun) · -zale (mendizale) · -aldi (ibilaldi) · -pen (iragarpen) · -keta (prestaketa) · -di (landaredi) · -tzia (zuhurtzia)
+**A.3.3** -tasun (mendizaletasun, zailtasun, edertasun) · -zale (mendizale) · -aldi (ibilaldi) · -pen (iragarpen) · -keta (prestaketa) · -di (landaredi) · -tzia (zuhurtzia) · -garri (ikusgarri)
 
 **A.3.4** a) galdu zen · b) abiatuko gara · c) itzuliko ginateke · d) eraman dezakezue / eraman ahal duzue · e) kontatzen zizkigun
 
-**A.3.5** a) gehikuntza, hazkunde, gehitze, ugalketa · b) ekarri, bildu, limurtu, tentatu · c) hasi, irten, atera, joan · d) oroitarazi, gogora ekarri, burura ekarri · e) zentzu, zuhurtasun, kontu, ardura, prudentzia
+**A.3.5** a) gehikuntza, hazkunde, gehitze, ugaltze, gorakada · b) ekarri, bildu, limurtu, tentatu · c) hasi, hasten, irten, irteten, atera, joan, joaten · d) oroitarazi, gogora ekarri, burura ekarri · e) zentzu, zuhurtasun, ardura
 
 **A.3.6** (proposamenak)
 a) Medikuek naturan ibiltzea gomendatzen dute, bihotza indartzen duelako.

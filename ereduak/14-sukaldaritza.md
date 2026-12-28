@@ -69,7 +69,7 @@ a) ahuldu · b) erosotasun · c) ordain · d) onura · e) trebetasun
 a) Erosotasun horrek ordaina du: produktu horiek gatz gehiegi izan ohi dute. (izan ere)
 b) Elikadura txarra gaixotasun kroniko askoren atzean dago. (eragin)
 c) Sukaldatzen jakiteak, osasunaz gain, beste onura batzuk ere baditu. (ez ezik)
-d) Sukaldatzea ez da emakumeen zeregina. (dagokie)
+d) Sukaldatzea ez da emakumeen zeregina soilik. (dagokie)
 e) Ikasgai gutxik ematen dute halako saririk. (gehienek)
 
 ## B ATALA: TESTU-EKOIZPENA (5 puntu)
@@ -112,16 +112,16 @@ c) Ia beti, etxean prestatutako otorduak gutxiago kostatzen du.
 d) Gurasoen etxetik joaten denak bere burua elikatzen jakin behar du.
 e) Ikasle askok ez zuten inoiz patatarik zuritu.
 
-**A.3.3** -tasun (erosotasun, gaixotasun, trebetasun) · -garri (kontserbagarri) · -ista (nutrizionista) · -ari (sukaldari) · -pen (aurrezpen) · -tza (jakintza, sukaldaritza) · -dura (elikadura)
+**A.3.3** -tasun (erosotasun, gaixotasun, trebetasun) · -garri (kontserbagarri) · -ista (nutrizionista) · -ari (sukaldari, janari) · -pen (aurrezpen) · -tza (jakintza, sukaldaritza, eskaintza) · -dura (elikadura) · -tura (ohitura) · -aldi (belaunaldi)
 
 **A.3.4** a) irakatsi zidan · b) prestatuko dugu · c) prestatuko nuke · d) aukera ditzakete / aukeratu ahal dituzte · e) biltzen ziren
 
-**A.3.5** a) makaldu, indargabetu, moteldu, gutxitu · b) erraztasun, komoditate · c) prezio, kostu, truke · d) mesede, abantaila, etekin, alde on · e) gaitasun, abilezia, abilidade, trebezia
+**A.3.5** a) makaldu, indargabetu, moteldu · b) erraztasun · c) prezio, kostu · d) mesede, abantaila, etekin, alde on · e) gaitasun, abilezia, abilidade, trebezia
 
 **A.3.6** (proposamenak)
 a) Erosotasun horrek ordaina du; izan ere, produktu horiek gatz gehiegi izan ohi dute.
 b) Elikadura txarrak gaixotasun kroniko asko eragiten ditu.
-c) Sukaldatzen jakitea osasunerako ez ezik, beste gauza batzuetarako ere ona da.
+c) Sukaldatzen jakiteak, osasuna ez ezik, beste onura batzuk ere ekartzen ditu.
 d) Sukaldatzea ez dagokie emakumeei bakarrik.
 e) Ikasgai gehienek ez dute halako saririk ematen.
 

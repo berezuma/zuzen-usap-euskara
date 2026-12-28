@@ -24,8 +24,10 @@ export function picks(m, banks) {
 
 /** 2.1: aukera bakoitzak hiru ariketa ditu, 0,5 puntu bakoitza, EHUren ereduan bezala (A: 0, 1 eta 4; B: 2, 3 eta 5).
  *  Saiakera zaharrek (att.legacy) bi ariketa zituzten, 0,75 puntu bakoitza. tools/build-seo.py-n kopia bat dago. */
-export const blocksOf = (ch, att) => (ch === 0 || ch === 1 ? [ch * 2, ch * 2 + 1, ...(att?.legacy ? [] : [4 + ch])] : []);
-export const blockFactor = (att) => (att?.legacy ? 1.5 : 1);
+export const blocksOf = (ch, att) => (att?.v1 ? (att.v1.block == null ? [] : [att.v1.block]) : ch === 0 || ch === 1 ? [ch * 2, ch * 2 + 1, ...(att?.legacy ? [] : [4 + ch])] : []);
+export const blockFactor = (att) => (att?.v1 ? 3 : att?.legacy ? 1.5 : 1);
+/** 2026ko azaroko bertsioan amaitutakoek (att.v1) literaturako galdera bakarra zuten, 3 puntukoa. */
+export const openMax = (id, att) => (att?.v1 && att.v1.lit === id ? 3 : OPEN[id].max);
 
 /** 1.1: gidaren arabera, galdera-moten konbinazioa aldakorra da. Eredu-mota bakoitzak bi ariketa ditu (galderak, gaia, laburpena).
  *  Saiakera zaharrek hirurak zituzten. tools/build-seo.py-n kopia bat dago. */
@@ -108,6 +110,9 @@ export function loose(answer, accepted) {
   const a = norm(answer), b = norm(accepted);
   if (!a || !b) return false;
   if (a === b) return true;
+  // eratorriak ez dira forma deklinatuak: izu → izugarri, zentzu → zentzugabe, hasi → hasiera
+  if (a.startsWith(b) && /^(garri|gabe|kontari|keria|tasun|tsu|tiar|zale)/.test(a.slice(b.length))) return false;
+  if (/[aeiou]$/.test(b) && a.startsWith(b + 'era')) return false;
   return a.startsWith(stemOf(b)) && a.length <= b.length + 8;
 }
 
@@ -146,22 +151,26 @@ export function gradeAkatsak(block, rows) {
   });
 }
 
-/** A.3 eratorpena: atzizkia zerrendan egon, hitzak atzizkia izan, hitza testuan egon, atzizkia ez errepikatu. */
+/** A.3 eratorpena: atzizkia zerrendan egon, hitza atzizki horren hitzetako bat izan (deklinatuta ere bai), ezer ez errepikatu. */
 export function gradeEratorpena(block, rows, textNorm) {
-  const used = new Set();
+  const used = new Set(), words = new Set();
   return rows.map((row) => {
     const w = norm(row.word), s = norm(row.suf);
     if (!w && !s) return { state: 'empty' };
     const opt = block.options.find((o) => norm(o.suffix) === s);
     const inText = w.length >= 4 && textNorm.includes(w.slice(0, Math.max(4, w.length - 2)));
     const has = !!s && w.includes(s);
+    const hit = opt && opt.words.find((x) => loose(w, x));
     let reason = null;
-    if (!opt) reason = 'Atzizki hori ez dago zerrendan.';
+    if (!opt) reason = 'Atzizki hori ez dago gure zerrendan.';
     else if (!has) reason = 'Hitzak ez du atzizki hori.';
     else if (!inText) reason = 'Hitza ez dago testuan.';
+    else if (!hit) reason = 'Hitz hori ez dago gure zerrendan, atzizki horrekin.';
     else if (used.has(s)) reason = 'Atzizki bera bi aldiz.';
+    else if (words.has(hit)) reason = 'Hitz bera bi aldiz.';
     if (reason) return { state: 'bad', reason };
     used.add(s);
+    words.add(hit);
     return { state: 'ok' };
   });
 }
@@ -187,10 +196,12 @@ export function conventions(genre, text) {
   const first = lines[0] || '', last = lines[lines.length - 1] || '';
   const fw = countWords(first), lw = countWords(last);
   const g = norm(genre);
-  const greetRe = /(kaixo|aupa|epa|egun on|arratsalde on|estimatu|agurgarri|jaun|andre|maite)/i;
-  const byeRe = /(agur bero|agur bat|adeitasunez|besarkada|muxu|ondo izan|ikusi arte|laster arte|gero arte|zain geratzen|eskerrik asko|mila esker|zure zain)/i;
+  // agurra: «Kaixo…» erakoak lerro-hasieran, edo tratamendu-hitz bat eta bukaeran koma edo bi puntu
+  const greetRe = { test: (l) => /^(kaixo|aupa|epa|egun on|arratsalde on|gabon)(?!\p{L})/iu.test(l)
+    || (/[,:]$/.test(l) && /(^|[\s-])(estimatu|agurgarri|jaun|andre|maite|lagun|hori:|horri:)/i.test(l)) };
+  const byeRe = /(agur bero|agur bat|adeitasunez|besarkada|muxu|musu|erantzunaren zain|ondo izan|ikusi arte|laster arte|gero arte|zain geratzen|eskerrik asko|mila esker|zure zain)/i;
   const title = { label: 'Izenburua', ok: lines.length > 1 && fw > 0 && fw <= 12 && !/[.:;,]$/.test(first), hint: 'Lehen lerroan, puntu gabe.' };
-  const sign = { label: 'Sinadura', ok: lines.length > 2 && lw >= 1 && lw <= 4 && /^\p{Lu}[^\s.!?…,;:]*(\s+\p{Lu}[^\s!?…,;:]*)*$/u.test(last), hint: 'Azken lerroan, asmatutako izen batekin, adibidez «Maite Arregi».' };
+  const sign = { label: 'Sinadura', ok: lines.length > 2 && lw >= 1 && lw <= 4 && /^(\p{Lu}\.|\p{Lu}[^\s.!?…,;:]*)(\s+\p{Lu}[^\s!?…,;:]*)*$/u.test(last), hint: 'Azken lerroan, asmatutako izen batekin, adibidez «Maite Arregi».' };
   const greet = { label: 'Hasierako agurra', ok: lines.slice(0, 8).some((l) => greetRe.test(l) && !/^(nork|nori|gaia|igorlea|hartzailea)\s*:/i.test(l)), hint: 'Hartzaileari eta erregistroari egokitua.' };
   const bye = { label: 'Amaierako agurra', ok: lines.slice(-4).some((l) => byeRe.test(l)), hint: 'Adibidez «Adeitasunez» edo «Agur bero bat».' };
   if (g.includes('artikulu') || g.includes('azalpen') || g.includes('narrazio')) return [title, sign];
@@ -270,6 +281,19 @@ export function gradeA3(m, bi, ans, self = {}) {
   return { items, pts: Math.min(5, ok) * 0.1, pending };
 }
 
+/** 2026ko azaroko errubrikarekin egindako ebaluazioa (4 puntutik 2ra), edo null osatu gabe badago. */
+function essayV1(att, words, convPen) {
+  const r = att.self?.rub;
+  if (!att.v1 || !att.ans.b1.opt || !words || !r) return null;
+  if (r[0] === false) return 0;
+  const rub = Array.from({ length: 7 }, (_, i) => r[i]);
+  if (rub.some((x) => x == null)) return null;
+  const yes = rub.slice(1).filter(Boolean).length;
+  const lo = yes >= 6 ? 3 : yes >= 4 ? 2 : yes >= 2 ? 1 : 0, b = att.self.b1score;
+  const wp = words >= 150 ? 0 : words >= 139 ? 0.5 : words >= 129 ? 1 : words >= 119 ? 1.5 : 2.5;
+  return Math.max(0, (b >= lo && b <= lo + 1 ? b : lo + 0.5) - wp - convPen * 2) / 2;
+}
+
 /** 1.2 Idazlana: errubrika (4 × 0,5) ken hitz-kopurua eta derrigorrezko elementuak. */
 export function gradeEssay(m, att) {
   const s = att.self || {};
@@ -282,10 +306,12 @@ export function gradeEssay(m, att) {
   const conv = conventions(genre, text);
   const convPen = conv.every((c) => c.ok) || s.conv === true ? 0 : CONV_PENALTY;
   const off = vals[0] === 0; // eskatutakoari erantzun ez: ariketa osoa 0
-  const pending = words > 0 && !off && blocks.some((b) => b === null) ? 1 : 0;
+  // errubrika berria osatu arte, lehengo ebaluazioak balio du
+  const old = !off && blocks.some((b) => b === null) ? essayV1(att, words, convPen) : null;
+  const pending = words > 0 && !off && old === null && blocks.some((b) => b === null) ? 1 : 0;
   const base = blocks.reduce((a, b) => a + (b ?? 0), 0);
-  const pts = !words || off || pending ? 0 : round(Math.max(0, base - wp - convPen));
-  return { pts, pending, words, genre, vals, blocks, wp, conv, convPen, off, base };
+  const pts = old !== null ? old : !words || off || pending ? 0 : round(Math.max(0, base - wp - convPen));
+  return { pts, pending, words, genre, vals, blocks, wp, conv, convPen, off, base, old: old !== null };
 }
 
 /** Nota osoa, 2027ko egituran. */
@@ -318,7 +344,7 @@ export function score(m, att, banks) {
   const open = (id) => {
     const q = banks ? openQuestion(m, banks, a, id) : null;
     if (!q || !norm(a['t' + id])) return { pts: 0, pending: 0 };
-    const v = keyScore(s['k' + id], q.gakoak.length, OPEN[id].max);
+    const v = keyScore(s['k' + id], q.gakoak.length, openMax(id, att));
     return { pts: v ?? 0, pending: v === null ? 1 : 0 };
   };
   out.parts.s22 = { ...open('s22'), mode: 'self' };
@@ -330,6 +356,8 @@ export function score(m, att, banks) {
   out.pen = Math.min(2, ort + gram);
   const sum = SECTIONS.reduce((acc, sec) => acc + out.parts[sec.id].pts, 0);
   out.total = round(Math.max(0, Math.min(10, sum - out.pen)));
+  // ikasleak ezer berriz ebaluatu ez badu, lehen erakutsitako nota bera
+  if (att.v1 && att.v1.total != null && att.v1.sig === JSON.stringify(s)) out.total = att.v1.total;
   return out;
 }
 
@@ -354,7 +382,9 @@ const OLD_GENRES = { X: ['Iritzi-artikulua', 'Mezu elektronikoa'], Y: ['Iritzi-a
 const OLD_EXC = { '06B': 'Hitzaldia', '11B': 'Dekalogoa' };
 
 /** Saiakera zaharrak egitura berrira egokitu, erantzunik galdu gabe. */
-export const ATT_VERSION = 4;
+export const ATT_VERSION = 5;
+// egitura berria argitaratu zen unea: lehenago amaitutakoak azaroko bertsioan eginda daude
+const NEW_STRUCTURE = Date.UTC(2026, 11, 28, 12, 19);
 export function migrate(m, att) {
   const a = att.ans, s = att.self || (att.self = {});
   if (!SECTIONS.some((x) => x.id === att.section)) att.section = 's11';
@@ -365,6 +395,17 @@ export function migrate(m, att) {
   if ((att.v || 1) < 3) {
     if (att.finished || filled(a.a1) || filled(a.a2) || filled(a.a3)) att.legacy = true;
   }
+  // azaroko bertsioan amaitutakoak: ariketa bakarra 2.1 atalean eta galdera bakarra literaturan
+  if (att.finished && !att.v1 && 'ts3' in a) {
+    const lit = norm(a.ts3) ? (norm(a.ts31) ? 's31' : norm(a.ts32) ? 's32' : null) : null;
+    if ((att.v || 1) < 2) att.v1 = { block: a.ch21 ?? null, lit: a.chs3 === 0 ? 's32' : a.chs3 === 1 ? 's31' : null };
+    else if (att.legacy && att.finishedAt < NEW_STRUCTURE) {
+      // egitura berrian jada ireki direnak: aukeratutako ariketa erantzunetatik ondorioztatzen da
+      const pts = [0, 1].map((i) => (filled(a.a3[i]) ? gradeA3(m, i, a.a3[i], s.a3).pts : -1));
+      att.v1 = { block: a.ch21 === 0 && Math.max(...pts) >= 0 ? (pts[1] > pts[0] ? 1 : 0) : null, lit };
+    }
+  }
+  const total = att.v1 && (att.v || 1) < 2 && att.result && !att.result.pending ? att.result.total : null;
   if ((att.v || 1) < 2) {
     if (norm(a.b1.text) && a.b1.opt) a.b1.genre = OLD_EXC[m.num + a.b1.opt] || OLD_GENRES[m.mota][a.b1.opt === 'B' ? 1 : 0];
     // lehengo A eta B ariketak orain A aukeraren barruan daude
@@ -377,6 +418,7 @@ export function migrate(m, att) {
       a.chs3 = 0;
     }
   }
+  if (total != null) { att.v1.total = total; att.v1.sig = JSON.stringify(s); }
   att.v = ATT_VERSION;
   m.a3.forEach((b, i) => { if (!a.a3[i]) a.a3[i] = emptyBlock(b); });
   for (const k of ['ch21', 'chs22', 'chs3']) if (a[k] === undefined) a[k] = null;

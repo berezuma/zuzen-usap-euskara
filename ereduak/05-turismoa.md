@@ -58,7 +58,7 @@ c) Etxe edo lokal bat aldi batez erabiltzeagatik ordaintzen den dirua.
 d) Dendetan, salgaiak kalera begira jartzeko leihoa.
 e) Norbait bere lekutik edo etxetik bota.
 
-**A.3.5 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu bere horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
+**A.3.5 Berridazketak** (0,5 puntu). Testuko ideia hauek interesgarriak iruditu zaizkizu, baina ez dituzu beren horretan eman nahi. Berridatzi esaldiak zure hitzak erabiliz, esanahia aldatu gabe.
 
 a) Turismoak ekonomia biziberritu du hiri askotan, baina arrakastak bere itzalak ere baditu.
 b) Etxebizitza asko turistentzako apartamentu bihurtu dira, eta alokairuen prezioak izugarri igo dira.
