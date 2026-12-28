@@ -148,14 +148,15 @@ def parse_a3(head, key, text_plain):
 def parse_b(head, key):
     b1 = between(head, "### B.1", "### B.2")
     ctx = re.search(r"\*\*Testuingurua:\*\* (.+)", b1).group(1).strip()
-    opts = [{"label": m.group(1), "genre": m.group(2).strip(), "desc": m.group(3).strip()}
-            for m in re.finditer(r"^- \*\*([AB]) aukera — ([^*]+)\*\*:? (.+)$", b1, re.M)]
+    # 2027tik aurrera genero bakarra dago, aukerarik gabe
+    m = re.search(r"^- \*\*([^*]+)\*\*:? (.+)$", b1, re.M)
+    genre, desc = m.group(1).strip(), m.group(2).strip()
     notes = key_for(key, "B.1")
     b2 = between(head, "### B.2")
     intro = b2.strip().split("\n")[0].strip()
     lines = [l[1:].strip() for l in b2.split("\n") if l.startswith(">")]
     model = between(key, "**B.2 Eredu-erantzuna:**\n").strip()
-    return {"context": ctx, "options": opts, "notes": notes}, {"intro": intro, "lines": lines, "model": model}
+    return {"context": ctx, "genre": genre, "desc": desc, "notes": notes}, {"intro": intro, "lines": lines, "model": model}
 
 
 def main(src, out):
@@ -187,4 +188,4 @@ if __name__ == "__main__":
     ms = main(sys.argv[1], sys.argv[2])
     for m in ms:
         a3 = ", ".join(f"{x['kind']}:{len(x.get('items') or x.get('pairs') or x.get('options'))}" for x in m["a3"])
-        print(m["id"], m["mota"], m["a1"]["type"], len(m["a1"]["questions"]), "|", a3, "|", len(m["b1"]["options"]), "aukera,", len(m["b2"]["lines"]), "lerro")
+        print(m["id"], m["mota"], m["a1"]["type"], len(m["a1"]["questions"]), "|", a3, "|", m["b1"]["genre"], "|", len(m["b2"]["lines"]), "lerro")
